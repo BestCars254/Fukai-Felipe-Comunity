@@ -23,3 +23,14 @@ cd "$(dirname "$0")"
   if [ -f source/gemini-profile-2026-11-28.md ]; then printf '\n\n## 補助資料：Felipe の人物・理論プロファイル（Gemini 抽出、個人情報は除外済み）\n\n'; cat source/gemini-profile-2026-11-28.md; fi
 } > bundle.txt
 printf 'bundle.txt: %s bytes, %s chars\n' "$(wc -c < bundle.txt)" "$(wc -m < bundle.txt)"
+
+# Gem knowledge file (only when the private files are present in this folder)
+if [ -f felipe-replies-community.md ]; then
+  {
+    printf '# FELIPE-AI 知識ファイル（Gem 用）\n\n優先順位：知識 D（Felipe の実際の返信＝文体の見本）＞ 知識 B（授業の原文）＞ 知識 A（判断の原則）＞ 知識 C（FF 法と部位別）＞ 一般知識。\n\n※ 授業・台本の中にある「宿題：動画を撮ってフォーム記録に上げてください」は動画用の演出。コミュニティには動画提出の仕組みが無いので、返信では使わない。返信の締めは「試してみて、また教えてください」。\n\n=====================================================\n'
+    cat felipe-replies-community.md
+    printf '\n\n=====================================================\n'
+    sed -n '/^# FELIPE AI ｜ 知識ファイル A/,$p' bundle.txt
+  } > FELIPE-AI-knowledge.txt
+  printf 'FELIPE-AI-knowledge.txt: %s chars\n' "$(wc -m < FELIPE-AI-knowledge.txt)"
+fi
