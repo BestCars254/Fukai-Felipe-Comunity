@@ -20,6 +20,8 @@ cd "$(dirname "$0")"
   cat ../../assets/yt/posing-transcript.txt
   printf '\n\n## 11/23 Instagram LIVE 台本（UNIÃO の中身の説明）\n\n'
   cat ../live-1123.md
+  printf '\n\n=====================================================\n'
+  cat source/pro-practice-techniques.md
   if [ -f source/gemini-profile-2026-11-28.md ]; then printf '\n\n## 補助資料：Felipe の人物・理論プロファイル（Gemini 抽出、個人情報は除外済み）\n\n'; cat source/gemini-profile-2026-11-28.md; fi
 } > bundle.txt
 printf 'bundle.txt: %s bytes, %s chars\n' "$(wc -c < bundle.txt)" "$(wc -m < bundle.txt)"
