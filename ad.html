@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://ff-uniao.netlify.app/lp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preload" as="image" href="/assets/hero-felipe-1400.jpg" fetchpriority="high" />
+<link rel="preload" as="image" href="/assets/whop/lessons/lesson-sideraise.png" fetchpriority="high" />
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&family=Barlow+Condensed:wght@600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <style>
@@ -52,6 +52,9 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto S
 
 /* hero */
 .hero { padding: 40px 0 52px; text-align: center; }
+.hero.top { padding: 18px 0 6px; } .hero.top h1 { margin-bottom: 0; }
+.hero.mid { padding: 48px 0 52px; } .hero.mid .photo { margin: 30px auto 34px; max-width: 290px; }
+.s.first { padding-top: 22px; }
 .pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(185,58,56,.1); color: var(--red-h); font-family: 'Barlow Condensed', sans-serif; font-size: 15px; letter-spacing: .22em; font-weight: 700; padding: 10px 20px; border-radius: 999px; white-space: nowrap; }
 .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red-h); }
 .photo { position: relative; margin: 30px 26px 38px; border-radius: 28px; aspect-ratio: 4/5; max-height: 540px; }
@@ -228,21 +231,50 @@ fbq('track', 'ViewContent', {content_name: 'uniao-ad-lp'});
 </div></header>
 
 <div class="w">
-  <!-- 01 hero -->
-  <section class="hero">
+  <!-- 01 hero: headline first -->
+  <section class="hero top">
+    <h1>成長の差は、<br />トレーニングの<br /><mark>判断</mark>にある。</h1>
+  </section>
+</div>
+
+<!-- 02 free lesson -->
+<section class="s alt first" id="lesson"><div class="w">
+  <p class="eyebrow pc">FREE LESSON ｜ 登録不要・無料公開</p>
+  <h2 class="h2">実際の<em>徹底解説</em>を<br />見てください。</h2>
+  <p class="p pc">UNIÃO の授業サンプル｜ダンベルサイドレイズ 徹底解説</p>
+  <div class="card">
+    <div class="vid" id="vid" role="button" tabindex="0" aria-label="無料授業を再生">
+      <img src="/assets/whop/lessons/lesson-sideraise.png" alt="サイドレイズ 徹底解説" width="1600" height="900" fetchpriority="high" />
+      <div class="play"><b></b></div>
+    </div>
+    <p class="vcap">▶ タップで再生。広告用に短く編集した動画ではなく、メンバー向けの授業をそのまま公開しています。</p>
+    <h3>この授業で、分かること：</h3>
+    <ul class="chk">
+      <li><b>セットアップと、よくあるエラー</b><span>肩が上がる・反動を使う・軌道がズレる。原因と直し方。</span></li>
+      <li><b>重量を上げるタイミング</b><span>重くした時にフォームをどう確認するか。</span></li>
+      <li><b>マシンか、ケーブルか、ダンベルか</b><span>ダンベルがマシンやケーブルより劣る理由。</span></li>
+      <li><b>小指を上に向けない理由</b><span>「効かせる」つもりが肩を痛める動きになっていないか。</span></li>
+      <li><b>レップレンジと、骨盤の角度</b><span>種目の特性から決まる回数と姿勢。</span></li>
+    </ul>
+    <p class="note"><b>オープン時に公開した 7 本のうちの 1 本です。</b> 残り 6 本（背中 4 本・腕 1 本・アクティベーション）は、入会した日からすべて見られます。</p>
+  </div>
+  <div style="margin-top:22px"><a class="btn" href="#price" data-track="ToPrice">UNIÃO の内容・料金を見る<i>↓</i></a></div>
+</div></section>
+
+<div class="w">
+  <!-- 03 offer -->
+  <section class="hero mid">
     <span class="pill">IFBB PRO FELIPE FUKAI ・ UNIÃO</span>
     <div class="photo">
-      <img src="/assets/hero-felipe-1400.jpg" alt="Felipe Fukai" width="1400" height="2100" fetchpriority="high" />
+      <img src="/assets/hero-felipe-1400.jpg" alt="Felipe Fukai" width="1400" height="2100" loading="lazy" />
       <div class="badge b1"><i>PRO</i>現役 IFBB PRO が直接解説</div>
       <div class="badge b2"><i>∞</i>何度でも視聴</div>
       <div class="badge b3"><i>+1</i>毎週、新作を追加</div>
     </div>
-    <h1>成長の差は、<br />トレーニングの<br /><mark>判断</mark>にある。</h1>
     <p class="p lead">種目、フォーム、重量、強度。現役 IFBB PRO は、<strong>何を基準に判断しているのか。</strong>トレーニング歴 1 年以上で、さらなる成長を目指す方へ。</p>
     <p class="inc">今すぐ見られる授業 7 本 ＋ 毎週追加。先着 70 名は 5 大特典つき。</p>
     <a class="btn" href="/join" data-track="JoinClick">UNIÃO に入る<i>→</i></a>
     <div class="guarantee"><b>✓</b>3 DAY MONEY BACK GUARANTEE<small style="letter-spacing:0;font-family:'Noto Sans JP';font-size:12px">（月額プラン）</small></div>
-    <p class="cta-note">まずは無料の授業を見てから決めたい方は、このまま下へ ▼</p>
   </section>
 
   <section class="tr">
@@ -266,30 +298,6 @@ fbq('track', 'ViewContent', {content_name: 'uniao-ad-lp'});
     <ul><li><b>7</b><small>本 今すぐ視聴</small></li><li><b>33</b><small>本 公開予定</small></li><li><b>7</b><small>つの判断</small></li><li><b>∞</b><small>繰り返し視聴</small></li></ul>
   </section>
 </div>
-
-<!-- 02 free lesson -->
-<section class="s alt" id="lesson"><div class="w">
-  <p class="eyebrow pc">FREE LESSON ｜ 登録不要・無料公開</p>
-  <h2 class="h2">実際の<em>徹底解説</em>を<br />見てください。</h2>
-  <p class="p pc">UNIÃO の授業サンプル｜ダンベルサイドレイズ 徹底解説</p>
-  <div class="card">
-    <div class="vid" id="vid" role="button" tabindex="0" aria-label="無料授業を再生">
-      <img src="/assets/whop/lessons/lesson-sideraise.png" alt="サイドレイズ 徹底解説" width="1600" height="900" loading="lazy" />
-      <div class="play"><b></b></div>
-    </div>
-    <p class="vcap">▶ タップで再生。広告用に短く編集した動画ではなく、メンバー向けの授業をそのまま公開しています。</p>
-    <h3>この授業で、分かること：</h3>
-    <ul class="chk">
-      <li><b>セットアップと、よくあるエラー</b><span>肩が上がる・反動を使う・軌道がズレる。原因と直し方。</span></li>
-      <li><b>重量を上げるタイミング</b><span>重くした時にフォームをどう確認するか。</span></li>
-      <li><b>マシンか、ケーブルか、ダンベルか</b><span>ダンベルがマシンやケーブルより劣る理由。</span></li>
-      <li><b>小指を上に向けない理由</b><span>「効かせる」つもりが肩を痛める動きになっていないか。</span></li>
-      <li><b>レップレンジと、骨盤の角度</b><span>種目の特性から決まる回数と姿勢。</span></li>
-    </ul>
-    <p class="note"><b>オープン時に公開した 7 本のうちの 1 本です。</b> 残り 6 本（背中 4 本・腕 1 本・アクティベーション）は、入会した日からすべて見られます。</p>
-  </div>
-  <div style="margin-top:22px"><a class="btn" href="#price" data-track="ToPrice">UNIÃO の内容・料金を見る<i>↓</i></a></div>
-</div></section>
 
 <!-- reviews -->
 <section class="s" id="voice"><div class="w">
