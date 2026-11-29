@@ -47,6 +47,8 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto S
 .hd .w { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .hd .l { display: flex; align-items: center; gap: 10px; }
 .hd img { width: 42px; height: auto; }
+.hd .btn.sm { white-space: nowrap; flex: none; }
+@media (max-width: 380px) { .hd .btn.sm { font-size: 13px; padding: 6px 13px; } .hd .m small { letter-spacing: .18em; } }
 .hd .m { font-family: 'Playfair Display', serif; font-size: 22px; letter-spacing: .1em; line-height: 1; }
 .hd .m small { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 10px; letter-spacing: .3em; color: var(--gold); margin-top: 3px; }
 
@@ -240,7 +242,7 @@ fbq('track', 'ViewContent', {content_name: 'uniao-ad-lp'});
 <div class="cd" id="cd"><b>最大 31% OFF</b> 終了まで <span id="cd-t">--d --:--:--</span></div>
 <header class="hd"><div class="w">
   <div class="l"><img src="/assets/logo-ff-dark-sm.png" alt="FF" width="56" height="44" /><div class="m">UNIÃO<small>IFBB PRO FELIPE FUKAI</small></div></div>
-  <a class="btn sm" href="/join" data-track="JoinClick">UNIÃO に入る</a>
+  <a class="btn sm" href="#bonus" data-track="ToBonus">5 大特典を見る</a>
 </div></header>
 
 <div class="w">
