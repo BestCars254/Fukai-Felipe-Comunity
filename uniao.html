@@ -130,6 +130,18 @@ body.u { background: var(--bg); color: var(--ink); font-family: 'Noto Sans JP', 
 .tier li { font-size: 14px; line-height: 1.7; padding: 2px 0 2px 18px; position: relative; color: var(--ink-2); }
 .tier li::before { content: "・"; position: absolute; left: 0; color: var(--ink-3); }
 .tier.f li::before { color: var(--gold); }
+.tier .buy { display: block; position: relative; margin: 16px 0 0; text-align: center; font-weight: 900; font-size: 17px; padding: 16px 44px 16px 16px; border-radius: 10px; text-decoration: none; color: #fff; background: linear-gradient(180deg, #B93A38 0%, #9C302E 100%); border: 2px solid rgba(255,255,255,.22); box-shadow: 0 8px 22px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.18); }
+.tier .buy::after { content: ""; position: absolute; right: 18px; top: 50%; width: 12px; height: 12px; border: solid currentColor; border-width: 3px 3px 0 0; transform: translateY(-50%) rotate(45deg); }
+.tier.f .buy { background: linear-gradient(180deg, #E2BC63 0%, #D4A94F 100%); color: #16110F; border-color: rgba(255,255,255,.4); }
+.tier .buy:hover { filter: brightness(1.08); }
+.tier .buy:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.tier .buy-note { font-size: 12px; line-height: 1.7; color: var(--ink-3); margin: 8px 0 0; }
+.after { margin: 26px 0 0; }
+.after h3 { font-size: 18px; font-weight: 900; margin: 0 0 12px; }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+.steps li { counter-increment: s; position: relative; padding: 12px 12px 12px 54px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; font-size: 14px; line-height: 1.7; color: var(--ink-2); }
+.steps li::before { content: counter(s); position: absolute; left: 12px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: var(--red); color: #fff; font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps li b { color: var(--ink); }
 .incl { padding: 18px; border: 1px solid var(--line); border-radius: 10px; margin: 0 0 20px; }
 .incl h3 { font-size: 15px; font-weight: 900; margin: 0 0 10px; }
 .incl ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
@@ -327,7 +339,7 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
     <p class="badge">現役 IFBB PRO Felipe Fukai が直接解説</p>
     <div class="hvid" id="hvid" data-id="M1rwhaDaGqw" role="button" tabindex="0" aria-label="動画を再生"><img src="/assets/lp/video-poster.jpg" alt="UNIÃO 紹介動画" width="1280" height="720" fetchpriority="high" /></div>
     <p class="vcap">▶ まず、この動画を見てください。</p>
-    <a class="cta" href="/join">UNIÃO に入る</a>
+    <a class="cta" href="#price">UNIÃO に入る</a>
     <p class="cta-note">オープンしました。Founder（先着20名）・Early（先着50名）は定員に達し次第、終了します</p>
   </section>
 
@@ -489,6 +501,8 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
     <p class="eq">パーソナル <strong>2ヶ月分</strong> の金額で、<br />IFBB PRO の全種目解説が <strong>1年間</strong>。</p>
     <div class="tiers">
       <div class="tier f"><span class="lim">先着20名限定</span><p class="n">FOUNDING MEMBER</p><p class="pr">¥66,000<small>/ 年（税込・年額一括払い）</small></p><p class="per">月換算 ¥5,500 ・ 1日 約181円</p><ul><li>継続中は Founder 価格を維持</li><li>Founder ステータス付き</li></ul>
+        <a class="buy" data-plan="founder" href="https://buy.stripe.com/28E8wQ05weUCeWN7n14gg00">FOUNDER で入る</a>
+        <p class="buy-note">※年額一括払い。特別価格のため、お申し込み後の返金はできません。</p>
         <details>
           <summary>5大特典 ＋ 抽選特典を見る</summary>
           <div class="pd">
@@ -509,7 +523,9 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
           </div>
         </details>
       </div>
-      <div class="tier"><span class="lim">初期メンバー50名限定</span><p class="n">EARLY MEMBER</p><p class="pr">¥6,980<small>/ 月（税込）</small></p><p class="per">1日 約233円 ・ いつでも解約可</p><ul><li>継続中は同価格を維持</li><li>Founder 枠終了後に募集</li></ul>
+      <div class="tier"><span class="lim">初期メンバー50名限定</span><p class="n">EARLY MEMBER</p><p class="pr">¥6,980<small>/ 月（税込）</small></p><p class="per">1日 約233円 ・ いつでも解約可</p><ul><li>継続中は同価格を維持</li><li>いつでも解約できる</li></ul>
+        <a class="buy" data-plan="early" href="https://buy.stripe.com/cNidRabOe27Q01T0YD4gg01">EARLY で入る</a>
+        <p class="buy-note">※入会日を含む3日以内なら全額返金。毎月自動更新。</p>
         <details>
           <summary>5大特典 ＋ 抽選特典を見る</summary>
           <div class="pd">
@@ -530,11 +546,19 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
           </div>
         </details>
       </div>
-      <div class="tier"><span class="lim">通常価格</span><p class="n">STANDARD MEMBER</p><p class="pr">¥7,980<small>/ 月（税込）</small></p><p class="per">初期募集終了後</p><ul><li>月額払い</li></ul></div>
+      <div class="tier"><span class="lim">通常価格</span><p class="n">STANDARD MEMBER</p><p class="pr">¥7,980<small>/ 月（税込）</small></p><p class="per">Founder・Early の定員到達後に受付</p><ul><li>月額払い・特典／抽選なし</li></ul></div>
     </div>
     <div class="incl"><h3>すべてのプランに含まれる内容</h3><ul><li>種目の徹底解説動画</li><li>トレーニング原則・プログラム設計</li><li>定期フォームチェック</li><li>Q&amp;A・LIVE（月1回以上）</li><li>メンバーコミュニティ</li><li>新しい教材の継続追加</li></ul></div>
     <p class="p" style="margin-top:18px"><strong>最初の70名だけ</strong>、各プランの「特典を見る」に5大特典と抽選特典。抽選の方法は 11/23 の Instagram LIVE で説明しました（アーカイブは Instagram に）。</p>
-    <a class="cta" href="/join">UNIÃO に入る</a>
+    <div class="after">
+      <p class="eyebrow">AFTER PAYMENT</p>
+      <h3>決済のあと、3ステップで会員エリアへ。</h3>
+      <ol class="steps">
+        <li><b>決済する</b>（クレジットカード・Apple Pay・Google Pay）。Apple Pay は iPhone／Mac、Google Pay は Android／Chrome で表示されます。出ない場合はカード番号を直接入力してください</li>
+        <li><b>案内ページで「Whop で UNIÃO に参加する」を押す</b>。あなた専用・1回限りの参加リンクです</li>
+        <li><b>Whop アプリで UNIÃO を開く</b>。「はじめに」→ 種目徹底解説 の順に</li>
+      </ol>
+    </div>
     <ul class="legal">
       <li>※Founder は 66,000円の年額一括払いです。月額 5,500円での支払いではありません。</li>
       <li>※Founder・Early は先着順です。定員に達し次第、STANDARD（月額 7,980円）のみの受付になります。</li>
@@ -552,9 +576,9 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
     <details><summary>他のトレーニング動画やオンラインサロンと何が違いますか？</summary><p class="a">現役 IFBB PRO の Felipe 本人が直接解説します。解剖学や力学に基づいた理論に、PRO として積み上げてきた経験を重ね、科学的な根拠のある筋肥大への最短ルートを示します。見るだけで終わらせず、Q&amp;A や LIVE で直接質問できます。</p></details>
     <details><summary>途中から入会しても、過去の動画は見られますか？</summary><p class="a">見られます。ただし、入会した時点ですべてが一度に開くわけではありません。あなたが最初に見るべき動画から、順番に解放していきます。基礎から積み上げることで、理解に抜けが出ないようにするためです。</p></details>
     <details><summary>動画はいつでも見られますか？</summary><p class="a">はい。解放された動画は、在籍中いつでも何度でも見返せます。</p></details>
-    <details><summary>支払い方法は？</summary><p class="a">クレジットカードと Apple Pay に対応しています。</p></details>
-    <details><summary>返金は受け付けていますか？</summary><p class="a">月額プラン（Early・Standard）は、加入してから3日以内であれば返金を受け付けています。4日目以降の返金はできません。Founder（年額）は特別価格のため返金対象外です。申込前に内容をご確認ください。</p></details>
-    <details><summary>退会できますか？</summary><p class="a">月額プラン（Early・Standard）はいつでも退会でき、次回の請求から停止します。Founder は年額一括払いのため、更新・解約の条件は申込時にご確認ください。返金は月額プランのみ、加入から3日以内に限り受け付けています。</p></details>
+    <details><summary>支払い方法は？</summary><p class="a">クレジットカード（Visa・Mastercard・JCB・American Express）、Apple Pay、Google Pay に対応しています（決済は Stripe）。銀行振込には対応していません。</p></details>
+    <details><summary>返金は受け付けていますか？</summary><p class="a">EARLY・STANDARD（月額プラン）は、入会日を含む3日以内にお申し出があれば全額返金いたします。FOUNDER（年額プラン）は特別価格での提供のため、お申し込み後の返金はお受けできません。日割りでの返金はありません。</p></details>
+    <details><summary>退会できますか？</summary><p class="a">いつでも解約できます。次回更新日の前日までにメンバーシップの管理ページでお手続きいただければ、以降の請求は発生しません。解約後も、お支払い済みの期間の終了日までご利用いただけます。</p></details>
   </section>
 
   <!-- final -->
@@ -562,7 +586,7 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
     <p class="big">筋肉のデカさには、理由がある。<em>感覚でデカくなる時代は、もう終わり。</em></p>
     <p class="big" style="font-size:19px">感覚でやる から、理由を知ってやる へ。</p>
     <p class="mark">UNIÃO</p><p class="mark-sub">IFBB PRO FELIPE FUKAI ・ NOW OPEN</p>
-    <a class="cta" href="/join">UNIÃO に入る</a>
+    <a class="cta" href="#price">UNIÃO に入る</a>
     <p class="cta-note">Founder 20名・Early 50名は先着順。定員に達し次第、STANDARD（¥7,980/月）のみの受付になります。<br />入会後すぐに会員エリア（Whop）へ参加できます。</p>
     <p class="fine">※月額プランは入会日を含む3日以内であれば全額返金。Founder（年額）は返金対象外です。</p>
   </section>
@@ -573,19 +597,39 @@ fbq('track', 'ViewContent', {content_name: 'uniao-v4'});
   </footer>
 </div>
 
-<div class="bar" id="bar" aria-hidden="true"><a href="/join">UNIÃO に入る</a></div>
+<div class="bar" id="bar" aria-hidden="true"><a href="#price">UNIÃO に入る</a></div>
 
 <script>
   (function () {
     var reg = document.getElementById('register'), bar = document.getElementById('bar'), hero = document.querySelector('.hv');
-    var regVisible = false;
-    function update() { var show = hero.getBoundingClientRect().bottom < 0 && !regVisible; bar.classList.toggle('show', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true'); }
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { regVisible = es[0].isIntersecting; update(); }, { threshold: 0.05 }).observe(reg);
+    var price = document.getElementById('price'), seen = { register: false, price: false };
+    function update() { var show = hero.getBoundingClientRect().bottom < 0 && !seen.register && !seen.price; bar.classList.toggle('show', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true'); }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; }); update(); }, { threshold: 0 });
+      io.observe(reg); io.observe(price);
+    }
     window.addEventListener('scroll', update, { passive: true }); update();
 
     var v = document.getElementById('hvid');
     function play() { if (v.classList.contains('on')) return; v.classList.add('on'); var f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = '種目の徹底解説'; v.appendChild(f); if (window.fbq) fbq('trackCustom', 'PlayVideo', {content_name: 'uniao-v4'}); }
     v.addEventListener('click', play); v.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
+
+    /* Stripe buy buttons: ad attribution as client_reference_id (utm_source-utm_campaign-utm_content), and pixel */
+    var buys = document.querySelectorAll('a.buy[href^="https://buy.stripe.com/"]');
+    try {
+      var q = new URLSearchParams(location.search);
+      var parts = ['utm_source', 'utm_campaign', 'utm_content'].map(function (k) { return q.get(k) || ''; }).filter(Boolean);
+      if (parts.length) {
+        var ref = parts.join('-').replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 200);
+        buys.forEach(function (a) { a.href += (a.href.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(ref); });
+      }
+    } catch (e) {}
+    var VALUE = { founder: 66000, early: 6980 };
+    buys.forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (window.fbq) fbq('track', 'InitiateCheckout', { value: VALUE[a.dataset.plan] || 0, currency: 'JPY', content_name: 'uniao-' + a.dataset.plan });
+      });
+    });
 
   })();
 </script>
