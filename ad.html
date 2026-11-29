@@ -170,6 +170,19 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto S
 .gold .k { display: inline-block; font-weight: 900; font-size: 13px; color: var(--bg); background: var(--gold); padding: 5px 12px; border-radius: 6px; margin-bottom: 12px; }
 .gold h3 { font-size: 22px; font-weight: 900; margin: 0 0 6px; }
 .gold p { margin: 0 0 10px; font-size: 14px; color: var(--ink-2); }
+#bonus { scroll-margin-top: 60px; }
+.gold.bonus { padding: 24px 20px 8px; }
+.gold.bonus .sub { margin: 0 0 14px; }
+.bacc details { border-top: 1px solid rgba(212,169,79,.3); }
+.bacc summary { list-style: none; cursor: pointer; position: relative; padding: 15px 36px 15px 0; font-size: 16px; font-weight: 900; line-height: 1.45; }
+.bacc summary::-webkit-details-marker { display: none; }
+.bacc summary small { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 12px; letter-spacing: .2em; color: var(--gold); font-weight: 700; margin-bottom: 2px; }
+.bacc summary::after { content: "+"; position: absolute; right: 2px; top: 50%; transform: translateY(-50%); font-size: 24px; font-weight: 500; color: var(--gold); line-height: 1; }
+.bacc details[open] summary::after { content: "−"; }
+.bacc details p { margin: -4px 0 16px; font-size: 14px; color: var(--ink-2); line-height: 1.8; }
+.bacc details ul { list-style: none; margin: -4px 0 16px; padding: 0; }
+.bacc details li { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.7; padding: 4px 0; color: var(--ink-2); }
+.bacc details li b { color: var(--gold); white-space: nowrap; }
 
 /* pricing */
 .deadline { display: flex; align-items: center; gap: 12px; background: var(--red); border-radius: 12px; padding: 14px 16px; margin: 0 0 22px; }
@@ -258,7 +271,7 @@ fbq('track', 'ViewContent', {content_name: 'uniao-ad-lp'});
     </ul>
     <p class="note"><b>オープン時に公開した 7 本のうちの 1 本です。</b> 残り 6 本（背中 4 本・腕 1 本・アクティベーション）は、入会した日からすべて見られます。</p>
   </div>
-  <div style="margin-top:22px"><a class="btn" href="#price" data-track="ToPrice">UNIÃO の内容・料金を見る<i>↓</i></a></div>
+  <div style="margin-top:22px"><a class="btn" href="#bonus" data-track="ToBonus">先着 70 名の 5 大特典を見る<i>↓</i></a></div>
 </div></section>
 
 <div class="w">
@@ -395,18 +408,24 @@ fbq('track', 'ViewContent', {content_name: 'uniao-ad-lp'});
 </div></section>
 
 <!-- 08 bonus -->
-<section class="s alt"><div class="w">
-  <div class="gold">
-    <span class="k">先着 70 名限定</span>
+<section class="s alt" id="bonus"><div class="w">
+  <div class="gold bonus">
+    <span class="k">初期メンバー 先着 70 名限定</span>
     <h3>5 大入会特典</h3>
-    <p>トレーニング以外の、成長に必要な知識も学べる。</p>
-    <ul class="chk gold">
-      <li><b>サプリメントルーティン</b></li>
-      <li><b>トレーニングギアリスト</b></li>
-      <li><b>食事・PFC 管理</b></li>
-      <li><b>増量期の落とし穴</b></li>
-      <li><b>オンライン勉強会 LIVE</b></li>
-    </ul>
+    <p class="sub">トレーニング以外の、成長に必要な知識も学べる。</p>
+    <div class="bacc">
+      <details open><summary><small>特典 01</small>サプリメントルーティン</summary><p>Felipe のサプリメント摂取内容と、その目的・考え方をシェア。</p></details>
+      <details><summary><small>特典 02</small>トレーニングギア紹介</summary><p>実際に使用しているギアと、選び方・使い分けを解説。</p></details>
+      <details><summary><small>特典 03</small>食事内容・栄養管理</summary><p>1 日の食事内容や PFC バランス、食事管理に対する考え方をシェア。</p></details>
+      <details><summary><small>特典 04</small>増量期の落とし穴と対策</summary><p>Felipe 自身の経験をもとに、増量期の考え方や注意点を解説。</p></details>
+      <details><summary><small>特典 05</small>初期メンバー限定オンライン勉強会</summary><p>初期メンバーだけが参加できる特別勉強会を開催。</p></details>
+      <details><summary><small>PLUS</small>さらに抽選で 7 名様に</summary>
+        <ul><li>オンラインコーチング<b>1 名様</b></li><li>トレーニングフォームチェック<b>3 名様</b></li><li>個別トレーニングアドバイス<b>3 名様</b></li></ul>
+      </details>
+      <details><summary><small>FOUNDER</small>FOUNDER 限定・追加特典</summary>
+        <ul><li>FOUNDER 限定の少人数オンライン勉強会</li><li>事前に募集した質問への直接回答・深掘り解説</li><li>初期メンバー限定勉強会とは別開催</li></ul>
+      </details>
+    </div>
   </div>
 </div></section>
 
