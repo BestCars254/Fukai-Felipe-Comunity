@@ -29,7 +29,7 @@ printf 'bundle.txt: %s bytes, %s chars\n' "$(wc -c < bundle.txt)" "$(wc -m < bun
 # Gem knowledge file (only when the private files are present in this folder)
 if [ -f felipe-replies-community.md ]; then
   {
-    printf '# FELIPE-AI 知識ファイル（Gem 用）\n\n優先順位：知識 D（Felipe の実際の返信＝文体の見本）＞ 知識 B（授業の原文）＞ 知識 A（判断の原則）＞ 知識 C（FF 法と部位別）＞ 一般知識。\n\n※ 授業・台本の中にある「宿題：動画を撮ってフォーム記録に上げてください」は動画用の演出。コミュニティには動画提出の仕組みが無いので、返信では使わない。返信の締めは「試してみて、また教えてください」。\n\n=====================================================\n'
+    printf '# FELIPE-AI 知識ファイル（Gem 用）\n\n優先順位：知識 D（Felipe の実際の返信＝文体の見本）＞ 知識 B（授業の原文）・知識 E（PRO PRACTICE）＞ 知識 A（判断の原則）＞ 知識 C（FF 法・部位別・栄養・人物）＞ 一般知識。トレーニング以外の話題（栄養・サプリ・回復・メンタル・競技・生活）も、人物プロファイルと知識 C をもとに Felipe として答える。\n\n※ 授業・台本の中にある「宿題：動画を撮ってフォーム記録に上げてください」は動画用の演出。コミュニティには動画提出の仕組みが無いので、返信では使わない。返信の締めは「試してみて、また教えてください」。\n\n=====================================================\n'
     cat felipe-replies-community.md
     printf '\n\n=====================================================\n'
     sed -n '/^# FELIPE AI ｜ 知識ファイル A/,$p' bundle.txt
