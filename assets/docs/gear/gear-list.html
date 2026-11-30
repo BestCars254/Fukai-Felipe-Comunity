@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Felipe 愛用トレーニングギアリスト｜UNIÃO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --black: #0E0B0A;
+    --red: #9C302E;
+    --gold: #D4A94F;
+    --ink: #1B1716;
+    --sub: #6B6360;
+    --line: #E6E1DE;
+    --soft: #F6F3F1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--ink);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    font-feature-settings: "palt";
+  }
+  .en { font-family: 'Barlow Condensed', sans-serif; letter-spacing: .08em; }
+  a { color: inherit; text-decoration: none; }
+
+  .page {
+    width: 210mm; height: 297mm;
+    padding: 14mm 16mm 0;
+    position: relative; overflow: hidden;
+    page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+
+  /* top bar + footer (same frame as the member manual) */
+  .topbar { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 5mm; }
+  .topbar .brand { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: .18em; font-size: 12pt; }
+  .topbar .meta { font-family: 'Barlow Condensed', sans-serif; font-weight: 500; letter-spacing: .14em; font-size: 8pt; color: var(--sub); }
+  .footer {
+    position: absolute; left: 16mm; right: 16mm; bottom: 9mm;
+    display: flex; justify-content: space-between;
+    font-size: 6.5pt; color: var(--sub); border-top: 1px solid var(--line); padding-top: 2.5mm;
+  }
+  .footer b { color: var(--ink); font-family: 'Barlow Condensed', sans-serif; letter-spacing: .12em; }
+
+  /* ---------- cover ---------- */
+  .hero {
+    position: relative; height: 128mm; border-radius: 4mm; overflow: hidden;
+    background: var(--black); color: #fff;
+  }
+  .hero img {
+    position: absolute; right: 0; top: 0; height: 100%; width: 62%;
+    object-fit: cover; object-position: 50% 18%;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, var(--black) 38%, rgba(14,11,10,.75) 52%, rgba(14,11,10,0) 75%),
+                linear-gradient(0deg, rgba(14,11,10,.85) 0%, rgba(14,11,10,0) 30%);
+  }
+  .hero .txt { position: absolute; z-index: 2; left: 11mm; top: 12mm; bottom: 11mm; width: 105mm; display: flex; flex-direction: column; }
+  .hero .eyebrow { color: #E0605C; font-weight: 700; font-size: 9pt; letter-spacing: .04em; }
+  .hero .bonus { margin-top: 7mm; display: inline-flex; align-items: center; gap: 3mm; }
+  .hero .bonus .tag { background: var(--red); color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: .14em; font-size: 9pt; padding: 1.2mm 3mm; border-radius: 1mm; }
+  .hero .bonus .of { font-family: 'Barlow Condensed', sans-serif; letter-spacing: .14em; font-size: 9pt; color: #BDB5B1; }
+  .hero h1 { margin-top: 6mm; font-weight: 900; font-size: 34pt; line-height: 1.18; letter-spacing: .02em; }
+  .hero .entitle { margin-top: 4mm; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: .24em; font-size: 13pt; color: var(--gold); }
+  .hero .who { margin-top: auto; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .2em; font-size: 9pt; color: #D8D1CD; }
+  .hero .who b { display: block; font-size: 17pt; letter-spacing: .12em; color: #fff; margin-top: 1mm; }
+
+  .sec-rule { width: 30mm; height: 1.2mm; background: var(--red); margin: 9mm 0 3.5mm; }
+  .sec-title { font-weight: 900; font-size: 15pt; }
+  .sec-title .red { color: var(--red); }
+
+  table.quick { width: 100%; border-collapse: collapse; margin-top: 5mm; font-size: 8.6pt; }
+  table.quick th {
+    text-align: left; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .14em;
+    font-size: 7.5pt; color: var(--sub); padding: 0 2mm 2mm; border-bottom: 1.5px solid var(--ink);
+  }
+  table.quick td { padding: 2.1mm 2mm; border-bottom: 1px solid var(--line); vertical-align: middle; line-height: 1.5; }
+  table.quick td.no { width: 11mm; }
+  table.quick td.no span {
+    display: inline-flex; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: var(--black); color: #fff;
+    align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 9pt;
+  }
+  table.quick td.thumb { width: 15mm; }
+  table.quick td.thumb img { width: 11mm; height: 11mm; object-fit: cover; border-radius: 1.5mm; display: block; }
+  table.quick td.name { width: 47mm; font-weight: 700; }
+  table.quick td.name small { display: block; font-weight: 500; color: var(--sub); font-size: 7.5pt; }
+  table.quick td.when { color: #3B3533; }
+
+  /* ---------- gear item ---------- */
+  .items { flex: 1; display: flex; flex-direction: column; gap: 10mm; margin-bottom: 22mm; }
+  .item { flex: 1; display: flex; flex-direction: column; border-top: 1.5px solid var(--ink); padding-top: 6mm; }
+  .item-head { display: flex; align-items: flex-end; gap: 4mm; }
+  .item-head .num { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 40pt; line-height: .8; color: var(--red); }
+  .item-head .names { flex: 1; }
+  .item-head .ename { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .2em; font-size: 8.5pt; color: var(--sub); }
+  .item-head h2 { font-weight: 900; font-size: 21pt; line-height: 1.25; letter-spacing: .02em; }
+  .item-head h2 small { font-size: 11pt; font-weight: 700; color: var(--sub); }
+  .item-head .brand {
+    align-self: center; border: 1.2px solid var(--ink); border-radius: 10mm; padding: 1.5mm 3.5mm;
+    font-size: 8pt; font-weight: 700; white-space: nowrap;
+  }
+  .item-head .brand .en { font-weight: 700; letter-spacing: .1em; margin-left: 1.5mm; font-size: 8.5pt; }
+
+  .item-body { flex: 1; display: grid; grid-template-columns: 80mm 1fr; gap: 8mm; margin-top: 6mm; }
+  .photo { width: 80mm; height: 80mm; border-radius: 3mm; overflow: hidden; position: relative; }
+  .photo img { width: 100%; height: 100%; display: block; }
+  .photo.contain img { object-fit: contain; padding: 3mm; }
+  .photo.cover img { object-fit: cover; }
+  .photo .cap {
+    position: absolute; left: 2.5mm; bottom: 2.5mm; background: rgba(14,11,10,.85); color: #fff;
+    font-size: 6.5pt; font-weight: 700; padding: 1mm 2.2mm; border-radius: 1mm;
+  }
+
+  .facts { display: flex; flex-direction: column; }
+  .row { display: grid; grid-template-columns: 15mm 1fr; gap: 3mm; padding: 3mm 0; border-bottom: 1px solid var(--line); font-size: 10pt; line-height: 1.65; }
+  .row:first-child { padding-top: 0; }
+  .row .lb { font-weight: 700; color: var(--red); font-size: 8pt; padding-top: .3mm; }
+  .voice {
+    margin-top: 4.5mm; background: var(--soft); border-left: 1.2mm solid var(--red);
+    padding: 4mm 4.5mm; border-radius: 0 2mm 2mm 0;
+  }
+  .voice .lb { font-weight: 900; font-size: 8pt; color: var(--red); letter-spacing: .04em; }
+  .voice .lb .en { color: var(--sub); font-weight: 600; font-size: 7.5pt; margin-left: 2mm; letter-spacing: .16em; }
+  .voice p { margin-top: 1.5mm; font-size: 10.4pt; line-height: 1.75; font-weight: 500; }
+  .voice.honest { background: var(--black); color: #fff; }
+  .voice.honest .lb { color: #E0605C; }
+  .voice.honest .lb .en { color: #A79E9A; }
+
+  .link { margin-top: auto; padding-top: 5mm; display: flex; align-items: center; gap: 3mm; }
+  .link .btn {
+    display: inline-flex; align-items: center; gap: 2mm; background: var(--red); color: #fff;
+    font-weight: 700; font-size: 9.4pt; padding: 2.8mm 5.5mm; border-radius: 10mm;
+  }
+  .link .btn .arr { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; }
+  .link .url { font-size: 7pt; color: var(--sub); font-family: 'Barlow Condensed', sans-serif; letter-spacing: .06em; }
+  .note { font-size: 7pt; color: var(--sub); margin-top: 1.5mm; }
+
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 : COVER ================= -->
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">MEMBER BONUS 02 ／ 2026.11</span></div>
+
+  <div class="hero">
+    <img src="cover-felipe.jpg" alt="">
+    <div class="txt">
+      <div class="eyebrow">UNIÃO 5大特典</div>
+      <div class="bonus"><span class="tag">BONUS 02</span><span class="of">OF 05</span></div>
+      <h1>愛用<br>トレーニング<br>ギアリスト</h1>
+      <div class="entitle">TRAINING GEAR LIST</div>
+      <div class="who">IFBB PRO<b>FELIPE FUKAI</b></div>
+    </div>
+  </div>
+
+  <div class="sec-rule"></div>
+  <h2 class="sec-title">Felipe が使っている <span class="red">6</span> つのギア</h2>
+
+  <table class="quick">
+    <thead><tr><th>NO.</th><th></th><th>GEAR</th><th>使う時</th></tr></thead>
+    <tbody>
+      <tr><td class="no"><span>1</span></td><td class="thumb"><img src="gear-1-wrist-wrap.jpg" alt=""></td>
+        <td class="name">リストラップ<small>パワーハウスジム</small></td><td class="when">重たいプレス系種目の時</td></tr>
+      <tr><td class="no"><span>2</span></td><td class="thumb"><img src="gear-2-wrist-strap.jpg" alt=""></td>
+        <td class="name">リストストラップ<small>ALLOUT（オールアウト）</small></td><td class="when">デッドリフトなどの時（※基本的にはあまり使わず、握力に補助が必要と感じた時のみ）</td></tr>
+      <tr><td class="no"><span>3</span></td><td class="thumb"><img src="gear-3-belt.jpg" alt=""></td>
+        <td class="name">トレーニングベルト<small>ゴールドジム</small></td><td class="when">スクワット（SQ）のメインセットのみ</td></tr>
+      <tr><td class="no"><span>4</span></td><td class="thumb"><img src="gear-4-knee-sleeve.jpg" alt=""></td>
+        <td class="name">ニースリーブ<small>SBD</small></td><td class="when">スクワット（SQ）のメインセットのみ</td></tr>
+      <tr><td class="no"><span>5</span></td><td class="thumb"><img src="gear-5-elbow-sleeve.jpg" alt=""></td>
+        <td class="name">エルボースリーブ<small>パワーハウスジム</small></td><td class="when">プレス系種目のメインセットのみ</td></tr>
+      <tr><td class="no"><span>6</span></td><td class="thumb"><img src="gear-6-ankle-strap.jpg" alt=""></td>
+        <td class="name">アンクルストラップ<small>ALLOUT（オールアウト）</small></td><td class="when">ケーブルのYレイズ、ハンマーカールなど</td></tr>
+    </tbody>
+  </table>
+
+  <div class="footer"><span><b>UNIÃO</b>｜特典 02　Felipe 愛用トレーニングギアリスト</span><span>1 / 4</span></div>
+</section>
+
+<!-- ================= PAGE 2 : 01–02 ================= -->
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">TRAINING GEAR LIST ／ 01–02</span></div>
+  <div class="items">
+
+    <article class="item">
+      <div class="item-head">
+        <div class="num">01</div>
+        <div class="names"><div class="ename">WRIST WRAPS</div><h2>リストラップ</h2></div>
+        <div class="brand">パワーハウスジム<span class="en">POWERHOUSE GYM</span></div>
+      </div>
+      <div class="item-body">
+        <div class="photo cover" style="background:#F5F3EF"><img src="gear-1-wrist-wrap.jpg" alt="POWERHOUSE GYM リストラップ"></div>
+        <div class="facts">
+          <div class="row"><span class="lb">使う時</span><span>重たいプレス系種目の時</span></div>
+          <div class="row"><span class="lb">理由</span><span>手首の安定性を高めるため</span></div>
+          <div class="voice"><div class="lb">おすすめポイント<span class="en">FELIPE'S POINT</span></div>
+            <p>硬すぎず柔らかすぎない絶妙な使用感で、扱いやすい。</p></div>
+          <div class="link">
+            <a class="btn" href="https://shop.powerhousegym.jp/collections/_list-wrap/products/powerhouse-gym-classic-wrist-wraps">公式ショップで見る <span class="arr">→</span></a>
+            <span class="url">shop.powerhousegym.jp</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <div class="num">02</div>
+        <div class="names"><div class="ename">WRIST STRAPS</div><h2>リストストラップ</h2></div>
+        <div class="brand">オールアウト<span class="en">ALLOUT</span></div>
+      </div>
+      <div class="item-body">
+        <div class="photo contain" style="background:#EFEFEF"><img src="gear-2-wrist-strap.jpg" alt="ALLOUT リストストラップ"></div>
+        <div class="facts">
+          <div class="row"><span class="lb">使う時</span><span>デッドリフトなどの時（※基本的にはあまり使わず、握力に補助が必要と感じた時のみ）</span></div>
+          <div class="row"><span class="lb">理由</span><span>握力が先に疲れて追い込めなくなるのを防ぐため</span></div>
+          <div class="voice honest"><div class="lb">本音レビュー<span class="en">HONEST REVIEW</span></div>
+            <p>使い慣れてはいるものの、手が小さいため本音を言うと「もっと細くて長いタイプ」が好み。</p></div>
+          <div class="link">
+            <a class="btn" href="https://allout-official.com/products/aows_s">公式ショップで見る <span class="arr">→</span></a>
+            <span class="url">allout-official.com</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 02　Felipe 愛用トレーニングギアリスト</span><span>2 / 4</span></div>
+</section>
+
+<!-- ================= PAGE 3 : 03–04 ================= -->
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">TRAINING GEAR LIST ／ 03–04</span></div>
+  <div class="items">
+
+    <article class="item">
+      <div class="item-head">
+        <div class="num">03</div>
+        <div class="names"><div class="ename">TRAINING BELT</div><h2>トレーニングベルト</h2></div>
+        <div class="brand">ゴールドジム<span class="en">GOLD'S GYM</span></div>
+      </div>
+      <div class="item-body">
+        <div class="photo contain" style="background:#fff;border:1px solid var(--line)"><img src="gear-3-belt.jpg" alt="GOLD'S GYM トレーニングベルト"></div>
+        <div class="facts">
+          <div class="row"><span class="lb">使う時</span><span>スクワット（SQ）のメインセットのみ</span></div>
+          <div class="row"><span class="lb">理由</span><span>腹圧を高め、体幹を安定させるため</span></div>
+          <div class="voice"><div class="lb">おすすめポイント<span class="en">FELIPE'S POINT</span></div>
+            <p>硬すぎず柔らかすぎず、サイズ感も完璧。まさにボディメイクに適したベルト。</p></div>
+          <div class="link">
+            <a class="btn" href="https://ggmania.jp/collections/belt/products/152?variant=44782474363175">公式ショップで見る <span class="arr">→</span></a>
+            <span class="url">ggmania.jp</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <div class="num">04</div>
+        <div class="names"><div class="ename">KNEE SLEEVES</div><h2>ニースリーブ</h2></div>
+        <div class="brand"><span class="en" style="margin-left:0">SBD</span></div>
+      </div>
+      <div class="item-body">
+        <div class="photo cover"><img src="gear-4-knee-sleeve.jpg" alt="SBD ニースリーブ"></div>
+        <div class="facts">
+          <div class="row"><span class="lb">使う時</span><span>スクワット（SQ）のメインセットのみ</span></div>
+          <div class="row"><span class="lb">理由</span><span>膝関節の保護・安定のため</span></div>
+          <div class="voice"><div class="lb">おすすめポイント<span class="en">FELIPE'S POINT</span></div>
+            <p>ニースリーブは「SBD一択」と言えるほどの完成度。</p></div>
+          <div class="link">
+            <a class="btn" href="https://www.sbdapparel.jp/products/detail.php?product_id=233">公式ショップで見る <span class="arr">→</span></a>
+            <span class="url">sbdapparel.jp</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 02　Felipe 愛用トレーニングギアリスト</span><span>3 / 4</span></div>
+</section>
+
+<!-- ================= PAGE 4 : 05–06 ================= -->
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">TRAINING GEAR LIST ／ 05–06</span></div>
+  <div class="items">
+
+    <article class="item">
+      <div class="item-head">
+        <div class="num">05</div>
+        <div class="names"><div class="ename">ELBOW SLEEVES</div><h2>エルボースリーブ</h2></div>
+        <div class="brand">パワーハウスジム<span class="en">POWERHOUSE GYM</span></div>
+      </div>
+      <div class="item-body">
+        <div class="photo cover"><img src="gear-5-elbow-sleeve.jpg" alt="SBD エルボースリーブ"><span class="cap">おすすめ：SBD エルボースリーブ</span></div>
+        <div class="facts">
+          <div class="row"><span class="lb">使う時</span><span>プレス系種目のメインセットのみ</span></div>
+          <div class="row"><span class="lb">理由</span><span>肘関節の保護・サポートのため</span></div>
+          <div class="voice honest"><div class="lb">本音レビュー<span class="en">HONEST REVIEW</span></div>
+            <p>正直なところ使用感はそこまでめちゃくちゃ良いわけではない。これから選ぶならSBDの方がおすすめ。</p></div>
+          <div class="link">
+            <a class="btn" href="https://www.sbdapparel.jp/products/detail.php?product_id=237">SBD エルボースリーブを見る <span class="arr">→</span></a>
+            <span class="url">sbdapparel.jp</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="item-head">
+        <div class="num">06</div>
+        <div class="names"><div class="ename">ANKLE STRAPS</div><h2>アンクルストラップ <small>（手首用として代用）</small></h2></div>
+        <div class="brand">オールアウト<span class="en">ALLOUT</span></div>
+      </div>
+      <div class="item-body">
+        <div class="photo contain" style="background:#EFEFEF"><img src="gear-6-ankle-strap.jpg" alt="ALLOUT アンクルストラップ"></div>
+        <div class="facts">
+          <div class="row"><span class="lb">使う時</span><span>ケーブルのYレイズ、ハンマーカールなど</span></div>
+          <div class="row"><span class="lb">理由</span><span>手首に巻くことで前腕や握力を使わず、ターゲット部位にダイレクトに効かせるため</span></div>
+          <div class="voice honest"><div class="lb">本音レビュー<span class="en">HONEST REVIEW</span></div>
+            <p>本来は足首用（アンクルストラップ）を手首に巻いて代用中。手首専用で作れば絶対にもっと良い形にできるので、いつか自分で作ってみたいギア。</p></div>
+          <div class="link">
+            <a class="btn" href="https://allout-official.com/products/aoas">公式ショップで見る <span class="arr">→</span></a>
+            <span class="url">allout-official.com</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 02　Felipe 愛用トレーニングギアリスト</span><span>4 / 4</span></div>
+</section>
+
+</body>
+</html>
