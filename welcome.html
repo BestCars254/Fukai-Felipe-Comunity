@@ -64,7 +64,7 @@ fbq('init','2606382796526025');fbq('track','PageView');
   </div>
 </main>
 <script>
-(function(){var q=new URLSearchParams(location.search);var p=q.get('plan');var n={founder:'FOUNDER ・ 先着20名',early:'EARLY ・ 初期メンバー50名',standard:'STANDARD',test:'TEST'}[p];if(n)document.getElementById('plan').textContent=n;var sid=q.get('session_id');var j=document.getElementById('join');if(sid&&/^cs_/.test(sid)){j.href='https://uniao.whop.site/welcome?session_id='+encodeURIComponent(sid);}else{j.style.display='none';document.getElementById('nosid').style.display='block';}})();
+(function(){var q=new URLSearchParams(location.search);var p=q.get('plan');var n={founder:'FOUNDER',early:'EARLY',standard:'STANDARD',test:'TEST'}[p];if(n)document.getElementById('plan').textContent=n;var sid=q.get('session_id');var j=document.getElementById('join');if(sid&&/^cs_/.test(sid)){j.href='https://uniao.whop.site/welcome?session_id='+encodeURIComponent(sid);}else{j.style.display='none';document.getElementById('nosid').style.display='block';}})();
 </script>
 </body>
 </html>
