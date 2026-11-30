@@ -22,6 +22,14 @@ body{font-family:"B","NS",sans-serif;color:#fff;position:relative;background:rad
 .jp b{font-weight:500;color:#D4A94F}
 .note{font-family:"NS";font-weight:300;font-size:26px;letter-spacing:.1em;color:rgba(255,255,255,.55)}
 .go{top:1420px;font-family:"NS";font-weight:500;font-size:40px;letter-spacing:.12em;color:#D4A94F}
+body.brand{background:#0E0B0A}
+body.brand::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 70% 0%,rgba(156,48,46,.32),transparent 70%),radial-gradient(ellipse 60% 40% at 20% 100%,rgba(212,169,79,.10),transparent 70%)}
+body.brand::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:90px 90px;mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.2));-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.2));pointer-events:none}
+body.brand .c,body.brand .rule,body.brand #body{z-index:1}
+body.brand .big{color:#B93A38;font-weight:300}
+body.brand .rule{background:#B93A38}
+body.brand .go{white-space:nowrap;color:#fff;background:#9C302E;left:50%;right:auto;transform:translateX(-50%);padding:22px 64px;border-radius:12px;box-shadow:0 12px 40px rgba(156,48,46,.45);top:1440px}
+body.brand .max{color:#D4A94F;font-weight:500}
 </style></head><body>
 <p class="c brand">UNIÃO</p>
 <p class="c max" id="max"></p>
@@ -50,7 +58,7 @@ var V = {
   night: { max: '初期メンバー価格　終了まで', big: 'TONIGHT', small: 1, date: '23:59 <span>で終了します</span>',
         body: '<p class="c jp" style="top:950px">迷っている方へ。<br>メンバー向けの授業を <b>1 本</b>、<br>登録なしで公開しています。<br>見てから決めてください。</p>', go: '授業は下のリンクから' }
 };
-var v = V[new URLSearchParams(location.search).get('v') || 'd3'];
+var Q = new URLSearchParams(location.search); var v = V[Q.get('v') || 'd3']; if (Q.get('c') === 'brand') document.body.classList.add('brand');
 document.getElementById('max').textContent = v.max;
 var b = document.getElementById('big'); b.textContent = v.big; if (v.small) b.classList.add('s');
 document.getElementById('date').innerHTML = v.date;
