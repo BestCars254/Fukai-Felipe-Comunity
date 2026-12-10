@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>サプリメント・栄養摂取プロトコル｜UNIÃO</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>@page { size: A4; margin: 0; }
+:root { --black:#0E0B0A; --red:#9C302E; --gold:#D4A94F; --ink:#1B1716; --sub:#6B6360; --line:#E6E1DE; --soft:#F6F3F1; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { background:#fff; }
+body { font-family:'Noto Sans JP',sans-serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact; font-feature-settings:"palt"; }
+a { color:inherit; text-decoration:none; }
+.en, .lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; }
+
+.page { width:210mm; height:297mm; padding:14mm 16mm 0; position:relative; overflow:hidden; display:flex; flex-direction:column; break-after:page; }
+.page:last-child { break-after:auto; }
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding-bottom:5mm; }
+.topbar .brand { font-family:'Barlow Condensed',sans-serif; font-weight:800; letter-spacing:.18em; font-size:12pt; }
+.topbar .meta { font-family:'Barlow Condensed',sans-serif; font-weight:500; letter-spacing:.14em; font-size:8pt; color:var(--sub); }
+.footer { position:absolute; left:16mm; right:16mm; bottom:9mm; display:flex; justify-content:space-between; font-size:6.5pt; color:var(--sub); border-top:1px solid var(--line); padding-top:2.5mm; }
+.footer b { color:var(--ink); font-family:'Barlow Condensed',sans-serif; letter-spacing:.12em; }
+
+/* cover */
+.hero { position:relative; height:122mm; border-radius:4mm; overflow:hidden; background:var(--black); color:#fff; flex:none; }
+.hero img { position:absolute; right:0; top:0; height:100%; width:58%; object-fit:cover; object-position:50% 22%; }
+.hero::after { content:""; position:absolute; inset:0;
+  background:linear-gradient(90deg,var(--black) 42%,rgba(14,11,10,.75) 55%,rgba(14,11,10,0) 78%),
+             linear-gradient(0deg,rgba(14,11,10,.85) 0%,rgba(14,11,10,0) 30%); }
+.hero .txt { position:absolute; z-index:2; left:11mm; top:11mm; bottom:10mm; width:110mm; display:flex; flex-direction:column; }
+.hero .eyebrow { color:#E0605C; font-weight:700; font-size:9pt; letter-spacing:.04em; }
+.hero .bonus { margin-top:6mm; display:inline-flex; align-items:center; gap:3mm; }
+.hero .bonus .tag { background:var(--red); font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.14em; font-size:9pt; padding:1.2mm 3mm; border-radius:1mm; }
+.hero .bonus .of { font-family:'Barlow Condensed',sans-serif; letter-spacing:.14em; font-size:9pt; color:#BDB5B1; }
+.hero h1 { margin-top:5mm; font-weight:900; font-size:30pt; line-height:1.2; letter-spacing:.02em; }
+.hero .entitle { margin-top:4mm; font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.24em; font-size:12pt; color:var(--gold); }
+.hero .who { margin-top:auto; font-family:'Barlow Condensed',sans-serif; font-weight:600; letter-spacing:.2em; font-size:9pt; color:#D8D1CD; }
+.hero .who b { display:block; font-size:17pt; letter-spacing:.12em; color:#fff; margin-top:1mm; }
+.intro { margin-top:6mm; font-size:9pt; line-height:1.8; color:#3B3533; }
+
+.sec-rule { width:30mm; height:1.2mm; background:var(--red); margin:7mm 0 3.5mm; }
+.sec-title { font-weight:900; font-size:15pt; }
+.sec-title .red { color:var(--red); }
+.flow { list-style:none; margin-top:5mm; display:grid; grid-template-columns:repeat(4,1fr); gap:3mm; }
+.flow li { border:1.2px solid var(--line); border-radius:2.5mm; padding:3.5mm 4mm; display:flex; flex-direction:column; gap:.8mm; }
+.flow .n { font-family:'Barlow Condensed',sans-serif; font-weight:800; color:var(--red); font-size:15pt; line-height:1; }
+.flow .t { font-weight:900; font-size:10.5pt; }
+.flow .c { font-size:7.5pt; color:var(--sub); }
+.disclaimer { margin-top:auto; margin-bottom:21mm; background:var(--soft); border-left:1.2mm solid var(--red); padding:3.5mm 4.5mm; font-size:8.2pt; line-height:1.7; border-radius:0 2mm 2mm 0; }
+
+/* sections */
+.secs { display:flex; flex-direction:column; gap:6mm; padding-bottom:20mm; }
+.sec-head { display:flex; align-items:baseline; gap:3mm; border-bottom:1.5px solid var(--ink); padding-bottom:2.2mm; }
+.sec-head .num { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:24pt; line-height:.9; color:var(--red); }
+.sec-head .num.tot { font-family:'Noto Sans JP',sans-serif; font-size:18pt; }
+.sec-head h3 { font-weight:900; font-size:15pt; }
+.sec-head .en { font-weight:600; letter-spacing:.2em; font-size:8.5pt; color:var(--sub); }
+.sec-head .lead { margin-left:auto; font-size:8pt; color:var(--sub); }
+
+.tbl { width:100%; border-collapse:collapse; }
+.tbl th { text-align:left; font-size:7pt; font-weight:500; color:var(--sub); padding:2mm 2mm 1.5mm; border-bottom:1px solid var(--line); }
+.tbl td { padding:1.75mm 2mm; border-bottom:1px solid var(--line); font-size:10pt; vertical-align:middle; }
+.tbl tr:nth-child(even) td { background:#FBFAF9; }
+.tbl td.nm { font-weight:700; }
+.tbl td.nm.lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:11.5pt; letter-spacing:.03em; }
+.tbl .amt { text-align:right; width:30mm; white-space:nowrap; }
+.tbl td.amt { font-size:9pt; color:var(--sub); }
+.tbl td.amt b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:14pt; color:var(--ink); margin-right:.5mm; }
+.tbl .lk { width:52mm; text-align:right; }
+.tbl td.lk { white-space:nowrap; }
+.btn { display:inline-flex; align-items:center; gap:1.2mm; background:var(--red); color:#fff; font-weight:700; font-size:7.6pt; padding:1.3mm 3.2mm; border-radius:10mm; margin-left:1.5mm; }
+.btn .arr { font-family:'Barlow Condensed',sans-serif; }
+.pending { font-size:7.5pt; color:#B1A9A5; }
+.secnote { margin-top:2.5mm; font-size:8.2pt; font-weight:700; color:var(--red); }
+
+.totals .cols { display:grid; grid-template-columns:1fr 1fr; gap:6mm; }
+.tbl.small td { padding:1.0mm 2mm; font-size:9pt; }
+.tbl.small td.nm.lat { font-size:10.5pt; }
+.tbl.small td.amt b { font-size:12pt; }
+.tbl.small .amt { width:22mm; }
+.totals .secnote { color:var(--sub); font-weight:500; font-size:7.5pt; }
+</style></head><body>
+
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">MEMBER BONUS 01 ／ 2026.12</span></div>
+  <div class="hero">
+    <img src="cover-felipe.jpg" alt="">
+    <div class="txt">
+      <div class="eyebrow">UNIÃO 5大特典</div>
+      <div class="bonus"><span class="tag">BONUS 01</span><span class="of">OF 05</span></div>
+      <h1>サプリメント<br>栄養摂取<br>プロトコル</h1>
+      <div class="entitle">SUPPLEMENT PROTOCOL</div>
+      <div class="who">IFBB PRO<b>FELIPE FUKAI</b></div>
+    </div>
+  </div>
+  <p class="intro">全サプリメントの摂取タイミング・摂取量・商品リンクをまとめた一覧です。<br>Felipe本人の原文に基づき、商品名・摂取量は変更していません。</p>
+  <div class="sec-rule"></div>
+  <h2 class="sec-title">1日の流れ <span class="red">8</span> タイミング</h2>
+  <ol class="flow"><li><span class="n">01</span><span class="t">起床後</span><span class="c">10品目</span></li><li><span class="n">02</span><span class="t">1食目</span><span class="c">11品目</span></li><li><span class="n">03</span><span class="t">2・3・4食目</span><span class="c">3品目</span></li><li><span class="n">04</span><span class="t">プレワーク</span><span class="c">2品目</span></li><li><span class="n">05</span><span class="t">イントラ</span><span class="c">4品目</span></li><li><span class="n">06</span><span class="t">ポスト</span><span class="c">3品目</span></li><li><span class="n">07</span><span class="t">5食目</span><span class="c">7品目</span></li><li><span class="n">08</span><span class="t">就寝前</span><span class="c">1品目</span></li></ol>
+  <div class="disclaimer">※本資料はFelipe個人の摂取内容の記録であり、一般向けの推奨摂取量ではありません。</div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>1 / 4</span></div>
+</section>
+
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ 01–02</span></div>
+  <div class="secs">
+    <div class="sec">
+      <div class="sec-head"><span class="num">01</span><h3>起床後</h3><span class="en">WAKE UP</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">Tri-Gut Repair</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm lat">EAA</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>5</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>200</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">ピンクソルト</td><td class="amt"><b>1</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">雪塩</td><td class="amt"><b>1</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">アップルビネガー</td><td class="amt"><b>15</b>ml</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">レモン汁</td><td class="amt"><b>15</b>ml</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">生姜粉</td><td class="amt"><b>1</b>g づつ</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div>
+    <div class="sec">
+      <div class="sec-head"><span class="num">02</span><h3>1食目</h3><span class="en">MEAL 1</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>250</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Inflamm Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">MITO ROYAL</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">MITO LONGEVIDADE</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">RAPID AXIS</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">BLOOD AXIS</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>2 / 4</span></div>
+</section>
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ 03–06</span></div>
+  <div class="secs">
+    <div class="sec">
+      <div class="sec-head"><span class="num">03</span><h3>2・3・4食目</h3><span class="en">MEALS 2–4</span><span class="lead">各食事で以下を摂取。</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量（各食）</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>200</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div>
+    <div class="sec">
+      <div class="sec-head"><span class="num">04</span><h3>プレワーク</h3><span class="en">PRE-WORKOUT</span><span class="lead">トレーニング前</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">Hyper Pulse</td><td class="amt"><b>50</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Neuro COREX</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div>
+    <div class="sec">
+      <div class="sec-head"><span class="num">05</span><h3>イントラ</h3><span class="en">INTRA-WORKOUT</span><span class="lead">トレーニング中</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">EAA</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">HYDRA AXIS</td><td class="amt"><b>50</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">ピンクソルト＋雪塩</td><td class="amt"><b>2</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div>
+    <div class="sec">
+      <div class="sec-head"><span class="num">06</span><h3>ポスト</h3><span class="en">POST-WORKOUT</span><span class="lead">トレーニング後</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm">プロテイン/WPH</td><td class="amt"><b>40</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>3 / 4</span></div>
+</section>
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ 07–08</span></div>
+  <div class="secs">
+    <div class="sec">
+      <div class="sec-head"><span class="num">07</span><h3>5食目</h3><span class="en">MEAL 5</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>250</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Ultimate Sleep</td><td class="amt"><b>20</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+    </div>
+    <div class="sec">
+      <div class="sec-head"><span class="num">08</span><h3>就寝前</h3><span class="en">BEFORE BED</span></div>
+      <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
+      <tbody><tr><td class="nm lat">Neuro calm</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table><p class="secnote">※まだ興奮してる日のみ。</p>
+    </div>
+    <div class="sec totals">
+      <div class="sec-head"><span class="num tot">∑</span><h3>1日の合計摂取量</h3><span class="en">DAILY TOTAL</span>
+        <span class="lead">重複して摂取する商品も合算した一覧です。全27項目</span></div>
+      <div class="cols">
+        <table class="tbl small"><thead><tr><th>サプリメント・栄養素</th><th class="amt">1日合計</th></tr></thead><tbody><tr><td class="nm lat">Tri-Gut Repair</td><td class="amt"><b>1</b>錠</td></tr><tr><td class="nm lat">EAA</td><td class="amt"><b>20</b>g</td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>30</b>g</td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>15</b>g</td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>800</b>mg</td></tr><tr><td class="nm">ピンクソルト＋雪塩</td><td class="amt">合計4g</td></tr><tr><td class="nm">アップルビネガー</td><td class="amt"><b>15</b>ml</td></tr><tr><td class="nm">レモン汁</td><td class="amt"><b>15</b>ml</td></tr><tr><td class="nm">生姜粉</td><td class="amt"><b>1</b>g※</td></tr><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>5</b>錠</td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>2</b>錠</td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>4</b>錠</td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>500</b>mg</td></tr></tbody></table>
+        <table class="tbl small"><thead><tr><th>サプリメント・栄養素</th><th class="amt">1日合計</th></tr></thead><tbody><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>6</b>錠</td></tr><tr><td class="nm lat">Inflamm Axis</td><td class="amt"><b>3</b>錠</td></tr><tr><td class="nm lat">MITO ROYAL</td><td class="amt"><b>1</b>錠</td></tr><tr><td class="nm lat">MITO LONGEVIDADE</td><td class="amt"><b>1</b>錠</td></tr><tr><td class="nm lat">RAPID AXIS</td><td class="amt"><b>2</b>錠</td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>6</b>錠</td></tr><tr><td class="nm lat">BLOOD AXIS</td><td class="amt"><b>1</b>錠</td></tr><tr><td class="nm lat">Hyper Pulse</td><td class="amt"><b>50</b>g</td></tr><tr><td class="nm lat">Neuro COREX</td><td class="amt"><b>1</b>錠</td></tr><tr><td class="nm lat">HYDRA AXIS</td><td class="amt"><b>50</b>g</td></tr><tr><td class="nm">プロテイン/WPH</td><td class="amt"><b>40</b>g</td></tr><tr><td class="nm lat">Ultimate Sleep</td><td class="amt"><b>20</b>g</td></tr><tr><td class="nm lat">Neuro calm</td><td class="amt"><b>0〜1</b>錠</td></tr></tbody></table>
+      </div>
+      <p class="secnote">※生姜粉は原文の「1g づつ」を起床後1回として集計しています。</p>
+    </div></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>4 / 4</span></div>
+</section>
+</body></html>
