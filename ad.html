@@ -458,6 +458,9 @@ fbq('track', 'ViewContent', {content_name: 'uniao-ad-lp'});
 
   function track(name, params) { if (window.fbq) fbq('trackCustom', name, Object.assign({ content_name: 'uniao-ad-lp' }, params || {})); }
 
+  /* short links (/yt) land with ?go=lesson; scroll there if the hash was dropped */
+  try { if (/[?&]go=lesson/.test(location.search) && !location.hash) { var ls = document.getElementById('lesson'); if (ls) ls.scrollIntoView(); } } catch (e) {}
+
   /* ---------- UTM passthrough ---------- */
   var qs = location.search ? location.search.replace(/^\?/, '') : '';
   var utmOnly = qs.split('&').filter(function (p) { return /^utm_/.test(p); }).join('&');
