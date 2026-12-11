@@ -33,6 +33,19 @@
 # Form submissions land in: https://app.netlify.com/sites/[your-site]/forms
 # Free tier: 100 submissions/month (enough for Waitlist Phase 1)
 
+# Short links for YouTube descriptions: /yt and /yt/<video> open the free lesson with tracking
+[[redirects]]
+  from = "/yt"
+  to = "/?utm_source=youtube&utm_medium=video&utm_campaign=yt&go=lesson#lesson"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/yt/:video"
+  to = "/?utm_source=youtube&utm_medium=video&utm_campaign=:video&go=lesson#lesson"
+  status = 302
+  force = true
+
 # Home: official LP (free lesson → 7 decisions → pricing with Stripe links)
 [[redirects]]
   from = "/"
