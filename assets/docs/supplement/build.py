@@ -40,6 +40,19 @@ CARD_NOTE = {
 }
 LINKS = {n: [("商品ページ", SHOP + h)] for n, h in HANDLES.items()}
 
+# Items Felipe says any maker is fine (2026-12-15).
+AMAZON = "https://www.amazon.co.jp/s?k="
+LINKS.update({
+    "グルタミン": [("Amazonで探す", AMAZON + "グルタミン")],
+    "クレアチン": [("Amazonで探す", AMAZON + "クレアチン")],
+})
+NOTES = {
+    "EAA": "メーカー指定なし",
+    "グルタミン": "メーカー指定なし",
+    "クレアチン": "メーカー指定なし",
+    "ピンクソルト": "市販のものでOK",
+}
+
 SECTIONS = [
     ("01", "起床後", "WAKE UP", "摂取量", None, [
         ("Tri-Gut Repair", "1錠"), ("EAA", "10g"), ("グルタミン", "10g"), ("クレアチン", "5g"),
@@ -88,9 +101,10 @@ def is_latin(s):
 
 def link_cell(name):
     v = LINKS.get(name)
+    note = f'<span class="lnote">{e(NOTES[name])}</span>' if name in NOTES else ""
     if not v:
-        return '<span class="pending">—</span>'
-    return "".join(
+        return note or '<span class="pending">—</span>'
+    return note + "".join(
         f'<a class="btn" href="{e(url)}">{e(label)} <span class="arr">→</span></a>' for label, url in v)
 
 
@@ -231,4 +245,4 @@ doc = f'''<!doctype html>
 </body></html>'''
 (HERE / "supplement-protocol.html").write_text(doc)
 names = {n for s_ in SECTIONS for n, _a in s_[5]}
-print("built; no link:", sorted(names - set(HANDLES)))
+print("built; no link or note:", sorted(names - set(LINKS) - set(NOTES)))
