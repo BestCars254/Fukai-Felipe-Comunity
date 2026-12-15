@@ -85,3 +85,5 @@ a { color:inherit; text-decoration:none; }
 .card .tag { font-size:6pt; color:var(--sub); background:var(--soft); border-radius:1mm; padding:.4mm 1.2mm; }
 .card .btn.sm { margin:auto 2.3mm 0; align-self:flex-start; font-size:6.8pt; padding:1mm 2.6mm; }
 .lnote { font-size:7.6pt; color:var(--sub); font-weight:500; }
+.coupon { display:inline-block; font-size:7pt; color:var(--sub); border:1px dashed var(--gold); border-radius:1mm; padding:.6mm 1.8mm; }
+.coupon b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:9pt; color:var(--ink); letter-spacing:.06em; margin-left:.8mm; }

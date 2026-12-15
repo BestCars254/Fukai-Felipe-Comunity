@@ -47,7 +47,9 @@ LINKS.update({
     "クレアチン": [("Amazonで探す", AMAZON + "クレアチン")],
     "雪塩": [("Amazon", "https://amzn.asia/d/03dAdsPd")],
     "ピンクソルト＋雪塩": [("雪塩 Amazon", "https://amzn.asia/d/03dAdsPd")],
+    "プロテイン/WPH": [("商品ページ", "https://www.suplinx.com/shop/g/g478-23336/")],
 })
+COUPONS = {"プロテイン/WPH": "FEFUKAI2025"}
 NOTES = {
     "EAA": "メーカー指定なし",
     "グルタミン": "メーカー指定なし",
@@ -108,6 +110,8 @@ def is_latin(s):
 def link_cell(name):
     v = LINKS.get(name)
     note = f'<span class="lnote">{e(NOTES[name])}</span>' if name in NOTES else ""
+    if name in COUPONS:
+        note += f'<span class="coupon">クーポン <b>{e(COUPONS[name])}</b></span>'
     if not v:
         return note or '<span class="pending">—</span>'
     return note + "".join(
