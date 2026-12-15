@@ -45,12 +45,18 @@ AMAZON = "https://www.amazon.co.jp/s?k="
 LINKS.update({
     "グルタミン": [("Amazonで探す", AMAZON + "グルタミン")],
     "クレアチン": [("Amazonで探す", AMAZON + "クレアチン")],
+    "雪塩": [("Amazon", "https://amzn.asia/d/03dAdsPd")],
+    "ピンクソルト＋雪塩": [("雪塩 Amazon", "https://amzn.asia/d/03dAdsPd")],
 })
 NOTES = {
     "EAA": "メーカー指定なし",
     "グルタミン": "メーカー指定なし",
     "クレアチン": "メーカー指定なし",
     "ピンクソルト": "市販のものでOK",
+    "ピンクソルト＋雪塩": "ピンクソルトは市販品",
+    "アップルビネガー": "市販のものでOK（純リンゴ酢など）",
+    "レモン汁": "市販の100%のもの",
+    "生姜粉": "市販のものでOK",
 }
 
 SECTIONS = [
@@ -178,7 +184,7 @@ def cover():
       <div class="who">IFBB PRO<b>FELIPE FUKAI</b></div>
     </div>
   </div>
-  <p class="intro">全サプリメントの摂取タイミング・摂取量・商品リンクをまとめた一覧です。<br>Felipe本人の原文に基づき、商品名・摂取量は変更していません。</p>
+  <p class="intro">全サプリメントの摂取タイミング・摂取量・商品リンクをまとめた一覧です。<br>Felipe本人の原文に基づき、商品名・摂取量は変更していません。<br>市販品の具体的な商品が気になる方には、コミュニティでリンクをお送りします。</p>
   <div class="sec-rule"></div>
   <h2 class="sec-title">1日の流れ <span class="red">8</span> タイミング</h2>
   <ol class="flow">{steps}</ol>
