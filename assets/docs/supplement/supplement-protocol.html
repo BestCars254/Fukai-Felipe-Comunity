@@ -71,11 +71,23 @@ a { color:inherit; text-decoration:none; }
 .secnote { margin-top:2.5mm; font-size:8.2pt; font-weight:700; color:var(--red); }
 
 .totals .cols { display:grid; grid-template-columns:1fr 1fr; gap:6mm; }
-.tbl.small td { padding:1.0mm 2mm; font-size:9pt; }
+.tbl.small td { padding:.9mm 2mm; font-size:9pt; }
 .tbl.small td.nm.lat { font-size:10.5pt; }
 .tbl.small td.amt b { font-size:12pt; }
 .tbl.small .amt { width:22mm; }
 .totals .secnote { color:var(--sub); font-weight:500; font-size:7.5pt; }
+
+/* product catalog page */
+.catalog { margin-top:4.5mm; display:grid; grid-template-columns:repeat(5,1fr); grid-auto-rows:56mm; gap:3.2mm 3mm; }
+.card { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:2.5mm; overflow:hidden; padding-bottom:2.3mm; }
+.card .ph { height:29mm; flex:none; overflow:hidden; }
+.card .ph img { width:100%; height:100%; object-fit:contain; display:block; }
+.card .cn { padding:1.8mm 2.3mm 0; font-weight:900; font-size:8.6pt; line-height:1.2; }
+.card .cn.lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:10.5pt; letter-spacing:.02em; }
+.card .cnote { padding:0 2.5mm; font-size:6.3pt; color:var(--sub); }
+.card .tags { padding:1.2mm 2.5mm 0; display:flex; flex-wrap:wrap; gap:1mm; }
+.card .tag { font-size:6pt; color:var(--sub); background:var(--soft); border-radius:1mm; padding:.4mm 1.2mm; }
+.card .btn.sm { margin:auto 2.3mm 0; align-self:flex-start; font-size:6.8pt; padding:1mm 2.6mm; }
 </style></head><body>
 
 <section class="page">
@@ -95,7 +107,7 @@ a { color:inherit; text-decoration:none; }
   <h2 class="sec-title">1日の流れ <span class="red">8</span> タイミング</h2>
   <ol class="flow"><li><span class="n">01</span><span class="t">起床後</span><span class="c">10品目</span></li><li><span class="n">02</span><span class="t">1食目</span><span class="c">11品目</span></li><li><span class="n">03</span><span class="t">2・3・4食目</span><span class="c">3品目</span></li><li><span class="n">04</span><span class="t">プレワーク</span><span class="c">2品目</span></li><li><span class="n">05</span><span class="t">イントラ</span><span class="c">4品目</span></li><li><span class="n">06</span><span class="t">ポスト</span><span class="c">3品目</span></li><li><span class="n">07</span><span class="t">5食目</span><span class="c">7品目</span></li><li><span class="n">08</span><span class="t">就寝前</span><span class="c">1品目</span></li></ol>
   <div class="disclaimer">※本資料はFelipe個人の摂取内容の記録であり、一般向けの推奨摂取量ではありません。</div>
-  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>1 / 4</span></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>1 / 5</span></div>
 </section>
 
 <section class="page">
@@ -104,14 +116,14 @@ a { color:inherit; text-decoration:none; }
     <div class="sec">
       <div class="sec-head"><span class="num">01</span><h3>起床後</h3><span class="en">WAKE UP</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">Tri-Gut Repair</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm lat">EAA</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>5</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>200</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">ピンクソルト</td><td class="amt"><b>1</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">雪塩</td><td class="amt"><b>1</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">アップルビネガー</td><td class="amt"><b>15</b>ml</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">レモン汁</td><td class="amt"><b>15</b>ml</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">生姜粉</td><td class="amt"><b>1</b>g づつ</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm lat">Tri-Gut Repair</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm lat">EAA</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>5</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>200</b>mg</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/magnesium-glycinate-200mg-tablet">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm">ピンクソルト</td><td class="amt"><b>1</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">雪塩</td><td class="amt"><b>1</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">アップルビネガー</td><td class="amt"><b>15</b>ml</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">レモン汁</td><td class="amt"><b>15</b>ml</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">生姜粉</td><td class="amt"><b>1</b>g づつ</td><td class="lk"><span class="pending">—</span></td></tr></tbody></table>
     </div>
     <div class="sec">
       <div class="sec-head"><span class="num">02</span><h3>1食目</h3><span class="en">MEAL 1</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>250</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Inflamm Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">MITO ROYAL</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">MITO LONGEVIDADE</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">RAPID AXIS</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">BLOOD AXIS</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/r-alpha-lopo-acid-chrome-120capsules">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/berberine-hcl">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>2</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/gulta-axis">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>250</b>mg</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/tudca">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/kidney-axis">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Inflamm Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/inflamm-axis">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">MITO ROYAL</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/mito-royal">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">MITO LONGEVIDADE</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/mito-longevity">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">RAPID AXIS</td><td class="amt"><b>2</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/rapid-axis-bergamot-polyphenolic-fraction">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>2</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/omega-3">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">BLOOD AXIS</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/blood-axis">商品ページ <span class="arr">→</span></a></td></tr></tbody></table>
     </div></div>
-  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>2 / 4</span></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>2 / 5</span></div>
 </section>
 <section class="page">
   <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ 03–06</span></div>
@@ -119,24 +131,24 @@ a { color:inherit; text-decoration:none; }
     <div class="sec">
       <div class="sec-head"><span class="num">03</span><h3>2・3・4食目</h3><span class="en">MEALS 2–4</span><span class="lead">各食事で以下を摂取。</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量（各食）</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>200</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/r-alpha-lopo-acid-chrome-120capsules">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/omega-3">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Magnesium glycinate</td><td class="amt"><b>200</b>mg</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/magnesium-glycinate-200mg-tablet">商品ページ <span class="arr">→</span></a></td></tr></tbody></table>
     </div>
     <div class="sec">
       <div class="sec-head"><span class="num">04</span><h3>プレワーク</h3><span class="en">PRE-WORKOUT</span><span class="lead">トレーニング前</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">Hyper Pulse</td><td class="amt"><b>50</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Neuro COREX</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm lat">Hyper Pulse</td><td class="amt"><b>50</b>g</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/hyper-pulse">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Neuro COREX</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/neuro-core-x">商品ページ <span class="arr">→</span></a></td></tr></tbody></table>
     </div>
     <div class="sec">
       <div class="sec-head"><span class="num">05</span><h3>イントラ</h3><span class="en">INTRA-WORKOUT</span><span class="lead">トレーニング中</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">EAA</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">HYDRA AXIS</td><td class="amt"><b>50</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">ピンクソルト＋雪塩</td><td class="amt"><b>2</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm lat">EAA</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm lat">HYDRA AXIS</td><td class="amt"><b>50</b>g</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/hydra-axis">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm">ピンクソルト＋雪塩</td><td class="amt"><b>2</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">—</span></td></tr></tbody></table>
     </div>
     <div class="sec">
       <div class="sec-head"><span class="num">06</span><h3>ポスト</h3><span class="en">POST-WORKOUT</span><span class="lead">トレーニング後</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm">プロテイン/WPH</td><td class="amt"><b>40</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm">プロテイン/WPH</td><td class="amt"><b>40</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">グルタミン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">—</span></td></tr><tr><td class="nm">クレアチン</td><td class="amt"><b>10</b>g</td><td class="lk"><span class="pending">—</span></td></tr></tbody></table>
     </div></div>
-  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>3 / 4</span></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>3 / 5</span></div>
 </section>
 <section class="page">
   <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ 07–08</span></div>
@@ -144,12 +156,12 @@ a { color:inherit; text-decoration:none; }
     <div class="sec">
       <div class="sec-head"><span class="num">07</span><h3>5食目</h3><span class="en">MEAL 5</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>2</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>250</b>mg</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr><tr><td class="nm lat">Ultimate Sleep</td><td class="amt"><b>20</b>g</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table>
+      <tbody><tr><td class="nm lat">R+ALA CROME</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/r-alpha-lopo-acid-chrome-120capsules">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Gluta Axis</td><td class="amt"><b>2</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/gulta-axis">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm">オメガ3</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/omega-3">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">TUDCA</td><td class="amt"><b>250</b>mg</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/tudca">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">BERBERINE HCL</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/berberine-hcl">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Kidney Axis</td><td class="amt"><b>3</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/kidney-axis">商品ページ <span class="arr">→</span></a></td></tr><tr><td class="nm lat">Ultimate Sleep</td><td class="amt"><b>20</b>g</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/ultimate-sleep">商品ページ <span class="arr">→</span></a></td></tr></tbody></table>
     </div>
     <div class="sec">
       <div class="sec-head"><span class="num">08</span><h3>就寝前</h3><span class="en">BEFORE BED</span></div>
       <table class="tbl"><thead><tr><th>商品名</th><th class="amt">摂取量</th><th class="lk">商品リンク</th></tr></thead>
-      <tbody><tr><td class="nm lat">Neuro calm</td><td class="amt"><b>1</b>錠</td><td class="lk"><span class="pending">リンク準備中</span></td></tr></tbody></table><p class="secnote">※まだ興奮してる日のみ。</p>
+      <tbody><tr><td class="nm lat">Neuro calm</td><td class="amt"><b>1</b>錠</td><td class="lk"><a class="btn" href="https://new-era-bio.myshopify.com/products/neuro-calm">商品ページ <span class="arr">→</span></a></td></tr></tbody></table><p class="secnote">※まだ興奮してる日のみ。</p>
     </div>
     <div class="sec totals">
       <div class="sec-head"><span class="num tot">∑</span><h3>1日の合計摂取量</h3><span class="en">DAILY TOTAL</span>
@@ -160,6 +172,82 @@ a { color:inherit; text-decoration:none; }
       </div>
       <p class="secnote">※生姜粉は原文の「1g づつ」を起床後1回として集計しています。</p>
     </div></div>
-  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>4 / 4</span></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>4 / 5</span></div>
+</section>
+
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ PRODUCTS</span></div>
+  <div class="sec-head"><span class="num">★</span><h3>商品一覧</h3><span class="en">PRODUCT LIST</span>
+    <span class="lead">NEW ERA BIO の商品ページにリンクしています</span></div>
+  <div class="catalog"><a class="card" href="https://new-era-bio.myshopify.com/products/magnesium-glycinate-200mg-tablet">
+      <div class="ph" style="background:#FEFEFE"><img src="img/magnesium-glycinate-200mg-tablet.jpg" alt="Magnesium glycinate"></div>
+      <div class="cn lat">Magnesium glycinate</div>
+      <div class="tags"><span class="tag">01 起床後</span><span class="tag">03 2・3・4食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/r-alpha-lopo-acid-chrome-120capsules">
+      <div class="ph" style="background:#FDE2ED"><img src="img/r-alpha-lopo-acid-chrome-120capsules.jpg" alt="R+ALA CROME"></div>
+      <div class="cn lat">R+ALA CROME</div>
+      <div class="tags"><span class="tag">02 1食目</span><span class="tag">03 2・3・4食目</span><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/berberine-hcl">
+      <div class="ph" style="background:#FDFDFD"><img src="img/berberine-hcl.jpg" alt="BERBERINE HCL"></div>
+      <div class="cn lat">BERBERINE HCL</div>
+      <div class="tags"><span class="tag">02 1食目</span><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/gulta-axis">
+      <div class="ph" style="background:#1F1F20"><img src="img/gulta-axis.jpg" alt="Gluta Axis"></div>
+      <div class="cn lat">Gluta Axis</div>
+      <div class="tags"><span class="tag">02 1食目</span><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/tudca">
+      <div class="ph" style="background:#0F120D"><img src="img/tudca.jpg" alt="TUDCA"></div>
+      <div class="cn lat">TUDCA</div>
+      <div class="tags"><span class="tag">02 1食目</span><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/kidney-axis">
+      <div class="ph" style="background:#017E76"><img src="img/kidney-axis.jpg" alt="Kidney Axis"></div>
+      <div class="cn lat">Kidney Axis</div>
+      <div class="tags"><span class="tag">02 1食目</span><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/inflamm-axis">
+      <div class="ph" style="background:#FCFCFC"><img src="img/inflamm-axis.jpg" alt="Inflamm Axis"></div>
+      <div class="cn lat">Inflamm Axis</div>
+      <div class="tags"><span class="tag">02 1食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/mito-royal">
+      <div class="ph" style="background:#FCE0EC"><img src="img/mito-royal.jpg" alt="MITO ROYAL"></div>
+      <div class="cn lat">MITO ROYAL</div>
+      <div class="tags"><span class="tag">02 1食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/mito-longevity">
+      <div class="ph" style="background:#FCE1ED"><img src="img/mito-longevity.jpg" alt="MITO LONGEVIDADE"></div>
+      <div class="cn lat">MITO LONGEVIDADE</div><span class="cnote">ショップ表記：MITO LONGEVITY</span>
+      <div class="tags"><span class="tag">02 1食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/rapid-axis-bergamot-polyphenolic-fraction">
+      <div class="ph" style="background:#FCFCFC"><img src="img/rapid-axis-bergamot-polyphenolic-fraction.jpg" alt="RAPID AXIS"></div>
+      <div class="cn lat">RAPID AXIS</div>
+      <div class="tags"><span class="tag">02 1食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/omega-3">
+      <div class="ph" style="background:#E3E6CC"><img src="img/omega-3.jpg" alt="オメガ3"></div>
+      <div class="cn">オメガ3</div>
+      <div class="tags"><span class="tag">02 1食目</span><span class="tag">03 2・3・4食目</span><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/blood-axis">
+      <div class="ph" style="background:#038271"><img src="img/blood-axis.jpg" alt="BLOOD AXIS"></div>
+      <div class="cn lat">BLOOD AXIS</div>
+      <div class="tags"><span class="tag">02 1食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/hyper-pulse">
+      <div class="ph" style="background:#100F0C"><img src="img/hyper-pulse.jpg" alt="Hyper Pulse"></div>
+      <div class="cn lat">Hyper Pulse</div>
+      <div class="tags"><span class="tag">04 プレワーク</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/neuro-core-x">
+      <div class="ph" style="background:#FCFCFC"><img src="img/neuro-core-x.jpg" alt="Neuro COREX"></div>
+      <div class="cn lat">Neuro COREX</div>
+      <div class="tags"><span class="tag">04 プレワーク</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/hydra-axis">
+      <div class="ph" style="background:#3F493F"><img src="img/hydra-axis.jpg" alt="HYDRA AXIS"></div>
+      <div class="cn lat">HYDRA AXIS</div>
+      <div class="tags"><span class="tag">05 イントラ</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/ultimate-sleep">
+      <div class="ph" style="background:#03826F"><img src="img/ultimate-sleep.jpg" alt="Ultimate Sleep"></div>
+      <div class="cn lat">Ultimate Sleep</div>
+      <div class="tags"><span class="tag">07 5食目</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a><a class="card" href="https://new-era-bio.myshopify.com/products/neuro-calm">
+      <div class="ph" style="background:#DEE3E7"><img src="img/neuro-calm.jpg" alt="Neuro calm"></div>
+      <div class="cn lat">Neuro calm</div>
+      <div class="tags"><span class="tag">08 就寝前</span></div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 01　サプリメント・栄養摂取プロトコル</span><span>5 / 5</span></div>
 </section>
 </body></html>

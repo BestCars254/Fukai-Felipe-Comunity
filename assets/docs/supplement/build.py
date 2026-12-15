@@ -1,7 +1,8 @@
 """Build supplement-protocol.html (UNIÃO bonus 01) from the data below.
 
-Fill product links in LINKS, then run:
-  python3 build.py && node render.js   (see README in commit message)
+Add product links in HANDLES (NEW ERA BIO) or LINKS, then run
+  python3 build.py   and print supplement-protocol.html to PDF with Chromium
+  (A4, print backgrounds).
 Product names and amounts are Felipe's original text; do not edit them.
 """
 import html
@@ -9,38 +10,35 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 
-# name -> list of (button label, url). Empty list = link not ready yet.
-# "HOLD" = not listed (掲載保留).
-LINKS = {
-    "Tri-Gut Repair": "HOLD",
-    "EAA": [],
-    "グルタミン": [],
-    "クレアチン": [],
-    "Magnesium glycinate": [],
-    "ピンクソルト": [],
-    "雪塩": [],
-    "アップルビネガー": [],
-    "レモン汁": [],
-    "生姜粉": [],
-    "R+ALA CROME": [],          # two links: ("60錠", url), ("120錠", url)
-    "BERBERINE HCL": [],
-    "Gluta Axis": [],
-    "TUDCA": [],
-    "Kidney Axis": [],
-    "Inflamm Axis": [],
-    "MITO ROYAL": [],
-    "MITO LONGEVIDADE": [],
-    "RAPID AXIS": [],
-    "オメガ3": [],
-    "BLOOD AXIS": [],
-    "Hyper Pulse": [],
-    "Neuro COREX": [],
-    "HYDRA AXIS": [],
-    "ピンクソルト＋雪塩": [],
-    "プロテイン/WPH": [],
-    "Ultimate Sleep": [],
-    "Neuro calm": [],
+SHOP = "https://new-era-bio.myshopify.com/products/"
+
+# Felipe's product name -> NEW ERA BIO product handle (matched to the
+# screenshots in the Drive folder "UNIÃO サプリ" and the shop catalog).
+# Products not listed here have no link yet (Tri-Gut Repair: 掲載保留).
+HANDLES = {
+    "Magnesium glycinate": "magnesium-glycinate-200mg-tablet",
+    "R+ALA CROME": "r-alpha-lopo-acid-chrome-120capsules",
+    "BERBERINE HCL": "berberine-hcl",
+    "Gluta Axis": "gulta-axis",
+    "TUDCA": "tudca",
+    "Kidney Axis": "kidney-axis",
+    "Inflamm Axis": "inflamm-axis",
+    "MITO ROYAL": "mito-royal",
+    "MITO LONGEVIDADE": "mito-longevity",
+    "RAPID AXIS": "rapid-axis-bergamot-polyphenolic-fraction",
+    "オメガ3": "omega-3",
+    "BLOOD AXIS": "blood-axis",
+    "Hyper Pulse": "hyper-pulse",
+    "Neuro COREX": "neuro-core-x",
+    "HYDRA AXIS": "hydra-axis",
+    "Ultimate Sleep": "ultimate-sleep",
+    "Neuro calm": "neuro-calm",
 }
+# small note under the catalog card where the shop's name/size differs
+CARD_NOTE = {
+    "MITO LONGEVIDADE": "ショップ表記：MITO LONGEVITY",
+}
+LINKS = {n: [("商品ページ", SHOP + h)] for n, h in HANDLES.items()}
 
 SECTIONS = [
     ("01", "起床後", "WAKE UP", "摂取量", None, [
@@ -79,6 +77,7 @@ TOTALS = [
 
 # which sections go on which page (cover is page 1)
 PAGES = [["01", "02"], ["03", "04", "05", "06"], ["07", "08", "TOTALS"]]
+CATALOG_PAGE = True
 
 e = html.escape
 
@@ -88,11 +87,9 @@ def is_latin(s):
 
 
 def link_cell(name):
-    v = LINKS.get(name, [])
-    if v == "HOLD":
-        return '<span class="pending">—</span>'
+    v = LINKS.get(name)
     if not v:
-        return '<span class="pending">リンク準備中</span>'
+        return '<span class="pending">—</span>'
     return "".join(
         f'<a class="btn" href="{e(url)}">{e(label)} <span class="arr">→</span></a>' for label, url in v)
 
@@ -142,7 +139,7 @@ def totals():
     </div>'''
 
 
-NPAGES = 1 + len(PAGES)
+NPAGES = 1 + len(PAGES) + (1 if CATALOG_PAGE else 0)
 
 
 def footer(n):
@@ -189,6 +186,39 @@ def page(keys, n):
 </section>'''
 
 
+def catalog(n):
+    import json
+    bg = json.loads((HERE / "img" / "bg.json").read_text())
+    order, when = [], {}
+    for no, jp, *_r, rows in SECTIONS:
+        for name, _a in rows:
+            if name in HANDLES:
+                if name not in when:
+                    order.append(name)
+                    when[name] = []
+                if no not in when[name]:
+                    when[name].append(no)
+    jp_of = {s[0]: s[1] for s in SECTIONS}
+    cards = []
+    for name in order:
+        h = HANDLES[name]
+        tags = "".join(f'<span class="tag">{no} {e(jp_of[no])}</span>' for no in when[name])
+        note = f'<span class="cnote">{e(CARD_NOTE[name])}</span>' if name in CARD_NOTE else ""
+        cards.append(f'''<a class="card" href="{e(SHOP + h)}">
+      <div class="ph" style="background:{bg[h]}"><img src="img/{h}.jpg" alt="{e(name)}"></div>
+      <div class="cn{" lat" if is_latin(name) else ""}">{e(name)}</div>{note}
+      <div class="tags">{tags}</div>
+      <span class="btn sm">商品ページ <span class="arr">→</span></span></a>''')
+    return f'''
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ PRODUCTS</span></div>
+  <div class="sec-head"><span class="num">★</span><h3>商品一覧</h3><span class="en">PRODUCT LIST</span>
+    <span class="lead">NEW ERA BIO の商品ページにリンクしています</span></div>
+  <div class="catalog">{"".join(cards)}</div>
+  {footer(n)}
+</section>'''
+
+
 css = (HERE / "style.css").read_text()
 doc = f'''<!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
@@ -197,7 +227,8 @@ doc = f'''<!doctype html>
 <style>{css}</style></head><body>
 {cover()}
 {"".join(page(k, i + 2) for i, k in enumerate(PAGES))}
+{catalog(NPAGES) if CATALOG_PAGE else ""}
 </body></html>'''
 (HERE / "supplement-protocol.html").write_text(doc)
-missing = [n for n, v in LINKS.items() if v == []]
-print(f"built; {len(missing)} products without a link yet")
+names = {n for s_ in SECTIONS for n, _a in s_[5]}
+print("built; no link:", sorted(names - set(HANDLES)))
