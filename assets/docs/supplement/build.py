@@ -50,6 +50,16 @@ LINKS.update({
     "プロテイン/WPH": [("商品ページ", "https://www.suplinx.com/shop/g/g478-23336/")],
 })
 COUPONS = {"プロテイン/WPH": "FEFUKAI2025"}
+LINKS["Tri-Gut Repair"] = [("商品ページ", "https://cuttingpharma.myshopify.com/products/tri-gut-repair")]
+# caution shown under the product name (Felipe, 2026-12-15)
+NAME_NOTES = {"Tri-Gut Repair": "※ナチュラルにはおすすめしません"}
+
+# catalog cards for products outside NEW ERA BIO: name -> (image slug, shop label)
+EXTRA_CARDS = {
+    "Tri-Gut Repair": ("tri-gut-repair", "Cutting Pharma"),
+    "雪塩": ("yukishio", "Amazon"),
+    "プロテイン/WPH": ("protein-wph", "SUPLINX"),
+}
 NOTES = {
     "EAA": "メーカー指定なし",
     "グルタミン": "メーカー指定なし",
@@ -118,6 +128,10 @@ def link_cell(name):
         f'<a class="btn" href="{e(url)}">{e(label)} <span class="arr">→</span></a>' for label, url in v)
 
 
+def name_note(n):
+    return f'<span class="nnote">{e(NAME_NOTES[n])}</span>' if n in NAME_NOTES else ""
+
+
 def amount(a):
     # split number from unit for typographic emphasis, keep text identical
     i = 0
@@ -131,7 +145,7 @@ def amount(a):
 def section(sec):
     no, jp, en, amt_head, lead, rows = sec
     body = "".join(
-        f'<tr><td class="nm{" lat" if is_latin(n) else ""}">{e(n)}</td>'
+        f'<tr><td class="nm{" lat" if is_latin(n) else ""}">{e(n)}{name_note(n)}</td>'
         f'<td class="amt">{amount(a)}</td><td class="lk">{link_cell(n)}</td></tr>'
         for n, a in rows)
     lead_html = f'<span class="lead">{e(lead)}</span>' if lead else ""
@@ -216,7 +230,7 @@ def catalog(n):
     order, when = [], {}
     for no, jp, *_r, rows in SECTIONS:
         for name, _a in rows:
-            if name in HANDLES:
+            if name in HANDLES or name in EXTRA_CARDS:
                 if name not in when:
                     order.append(name)
                     when[name] = []
@@ -225,11 +239,19 @@ def catalog(n):
     jp_of = {s[0]: s[1] for s in SECTIONS}
     cards = []
     for name in order:
-        h = HANDLES[name]
+        if name in HANDLES:
+            img, shop, url = HANDLES[name], "NEW ERA BIO", SHOP + HANDLES[name]
+        else:
+            img, shop = EXTRA_CARDS[name]
+            url = LINKS[name][0][1]
         tags = "".join(f'<span class="tag">{no} {e(jp_of[no])}</span>' for no in when[name])
         note = f'<span class="cnote">{e(CARD_NOTE[name])}</span>' if name in CARD_NOTE else ""
-        cards.append(f'''<a class="card" href="{e(SHOP + h)}">
-      <div class="ph" style="background:{bg[h]}"><img src="img/{h}.jpg" alt="{e(name)}"></div>
+        if name in NAME_NOTES:
+            note += f'<span class="cnote warn">{e(NAME_NOTES[name])}</span>'
+        if name in COUPONS:
+            note += f'<span class="cnote"><span class="coupon">クーポン <b>{e(COUPONS[name])}</b></span></span>'
+        cards.append(f'''<a class="card" href="{e(url)}">
+      <div class="ph" style="background:{bg[img]}"><img src="img/{img}.jpg" alt="{e(name)}"><span class="shop">{e(shop)}</span></div>
       <div class="cn{" lat" if is_latin(name) else ""}">{e(name)}</div>{note}
       <div class="tags">{tags}</div>
       <span class="btn sm">商品ページ <span class="arr">→</span></span></a>''')
@@ -237,7 +259,7 @@ def catalog(n):
 <section class="page">
   <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SUPPLEMENT PROTOCOL ／ PRODUCTS</span></div>
   <div class="sec-head"><span class="num">★</span><h3>商品一覧</h3><span class="en">PRODUCT LIST</span>
-    <span class="lead">NEW ERA BIO の商品ページにリンクしています</span></div>
+    <span class="lead">各商品の購入ページにリンクしています</span></div>
   <div class="catalog">{"".join(cards)}</div>
   {footer(n)}
 </section>'''
