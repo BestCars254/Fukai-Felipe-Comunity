@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>オーバーワークサイン・セルフチェック｜UNIÃO</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>@page { size: A4; margin: 0; }
+:root { --black:#0E0B0A; --red:#9C302E; --gold:#D4A94F; --ink:#1B1716; --sub:#6B6360; --line:#E6E1DE; --soft:#F6F3F1; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { background:#fff; }
+body { font-family:'Noto Sans JP',sans-serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact; font-feature-settings:"palt"; }
+a { color:inherit; text-decoration:none; }
+.en, .lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; }
+
+.page { width:210mm; height:297mm; padding:14mm 16mm 0; position:relative; overflow:hidden; display:flex; flex-direction:column; break-after:page; }
+.page:last-child { break-after:auto; }
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding-bottom:5mm; }
+.topbar .brand { font-family:'Barlow Condensed',sans-serif; font-weight:800; letter-spacing:.18em; font-size:12pt; }
+.topbar .meta { font-family:'Barlow Condensed',sans-serif; font-weight:500; letter-spacing:.14em; font-size:8pt; color:var(--sub); }
+.footer { position:absolute; left:16mm; right:16mm; bottom:9mm; display:flex; justify-content:space-between; font-size:6.5pt; color:var(--sub); border-top:1px solid var(--line); padding-top:2.5mm; }
+.footer b { color:var(--ink); font-family:'Barlow Condensed',sans-serif; letter-spacing:.12em; }
+
+/* cover */
+.hero { position:relative; height:122mm; border-radius:4mm; overflow:hidden; background:var(--black); color:#fff; flex:none; }
+.hero img { position:absolute; right:0; top:0; height:100%; width:58%; object-fit:cover; object-position:50% 22%; }
+.hero::after { content:""; position:absolute; inset:0;
+  background:linear-gradient(90deg,var(--black) 42%,rgba(14,11,10,.75) 55%,rgba(14,11,10,0) 78%),
+             linear-gradient(0deg,rgba(14,11,10,.85) 0%,rgba(14,11,10,0) 30%); }
+.hero .txt { position:absolute; z-index:2; left:11mm; top:11mm; bottom:10mm; width:110mm; display:flex; flex-direction:column; }
+.hero .eyebrow { color:#E0605C; font-weight:700; font-size:9pt; letter-spacing:.04em; }
+.hero .bonus { margin-top:6mm; display:inline-flex; align-items:center; gap:3mm; }
+.hero .bonus .tag { background:var(--red); font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.14em; font-size:9pt; padding:1.2mm 3mm; border-radius:1mm; }
+.hero .bonus .of { font-family:'Barlow Condensed',sans-serif; letter-spacing:.14em; font-size:9pt; color:#BDB5B1; }
+.hero h1 { margin-top:5mm; font-weight:900; font-size:30pt; line-height:1.2; letter-spacing:.02em; }
+.hero .entitle { margin-top:4mm; font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.24em; font-size:12pt; color:var(--gold); }
+.hero .who { margin-top:auto; font-family:'Barlow Condensed',sans-serif; font-weight:600; letter-spacing:.2em; font-size:9pt; color:#D8D1CD; }
+.hero .who b { display:block; font-size:17pt; letter-spacing:.12em; color:#fff; margin-top:1mm; }
+.intro { margin-top:6mm; font-size:9pt; line-height:1.8; color:#3B3533; }
+
+.sec-rule { width:30mm; height:1.2mm; background:var(--red); margin:7mm 0 3.5mm; }
+.sec-title { font-weight:900; font-size:15pt; }
+.sec-title .red { color:var(--red); }
+.flow { list-style:none; margin-top:5mm; display:grid; grid-template-columns:repeat(4,1fr); gap:3mm; }
+.flow li { border:1.2px solid var(--line); border-radius:2.5mm; padding:3.5mm 4mm; display:flex; flex-direction:column; gap:.8mm; }
+.flow .n { font-family:'Barlow Condensed',sans-serif; font-weight:800; color:var(--red); font-size:15pt; line-height:1; }
+.flow .t { font-weight:900; font-size:10.5pt; }
+.flow .c { font-size:7.5pt; color:var(--sub); }
+.disclaimer { margin-top:auto; margin-bottom:21mm; background:var(--soft); border-left:1.2mm solid var(--red); padding:3.5mm 4.5mm; font-size:8.2pt; line-height:1.7; border-radius:0 2mm 2mm 0; }
+
+/* sections */
+.secs { display:flex; flex-direction:column; gap:6mm; padding-bottom:20mm; }
+.sec-head { display:flex; align-items:baseline; gap:3mm; border-bottom:1.5px solid var(--ink); padding-bottom:2.2mm; }
+.sec-head .num { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:24pt; line-height:.9; color:var(--red); }
+.sec-head .num.tot { font-family:'Noto Sans JP',sans-serif; font-size:18pt; }
+.sec-head h3 { font-weight:900; font-size:15pt; }
+.sec-head .en { font-weight:600; letter-spacing:.2em; font-size:8.5pt; color:var(--sub); }
+.sec-head .lead { margin-left:auto; font-size:8pt; color:var(--sub); }
+
+.tbl { width:100%; border-collapse:collapse; }
+.tbl th { text-align:left; font-size:7pt; font-weight:500; color:var(--sub); padding:2mm 2mm 1.5mm; border-bottom:1px solid var(--line); }
+.tbl td { padding:1.6mm 2mm; border-bottom:1px solid var(--line); font-size:10pt; vertical-align:middle; }
+.tbl tr:nth-child(even) td { background:#FBFAF9; }
+.tbl td.nm { font-weight:700; }
+.tbl td.nm.lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:11.5pt; letter-spacing:.03em; }
+.tbl .amt { text-align:right; width:30mm; white-space:nowrap; }
+.tbl td.amt { font-size:9pt; color:var(--sub); }
+.tbl td.amt b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:14pt; color:var(--ink); margin-right:.5mm; }
+.tbl .lk { width:52mm; text-align:right; }
+.tbl td.lk { white-space:nowrap; }
+.btn { display:inline-flex; align-items:center; gap:1.2mm; background:var(--red); color:#fff; font-weight:700; font-size:7.6pt; padding:1.3mm 3.2mm; border-radius:10mm; margin-left:1.5mm; }
+.btn .arr { font-family:'Barlow Condensed',sans-serif; }
+.pending { font-size:7.5pt; color:#B1A9A5; }
+.secnote { margin-top:2.5mm; font-size:8.2pt; font-weight:700; color:var(--red); }
+
+.totals .cols { display:grid; grid-template-columns:1fr 1fr; gap:6mm; }
+.tbl.small td { padding:.9mm 2mm; font-size:9pt; }
+.tbl.small td.nm.lat { font-size:10.5pt; }
+.tbl.small td.amt b { font-size:12pt; }
+.tbl.small .amt { width:22mm; }
+.totals .secnote { color:var(--sub); font-weight:500; font-size:7.5pt; }
+
+/* product catalog page */
+.catalog { margin-top:4.5mm; display:grid; grid-template-columns:repeat(5,1fr); grid-auto-rows:56mm; gap:3.2mm 3mm; }
+.card { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:2.5mm; overflow:hidden; padding-bottom:2.3mm; }
+.card .ph { height:29mm; flex:none; overflow:hidden; }
+.card .ph img { width:100%; height:100%; object-fit:contain; display:block; }
+.card .cn { padding:1.8mm 2.3mm 0; font-weight:900; font-size:8.6pt; line-height:1.2; }
+.card .cn.lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:10.5pt; letter-spacing:.02em; }
+.card .cnote { padding:0 2.5mm; font-size:6.3pt; color:var(--sub); }
+.card .tags { padding:1.2mm 2.5mm 0; display:flex; flex-wrap:wrap; gap:1mm; }
+.card .tag { font-size:6pt; color:var(--sub); background:var(--soft); border-radius:1mm; padding:.4mm 1.2mm; }
+.card .btn.sm { margin:auto 2.3mm 0; align-self:flex-start; font-size:6.8pt; padding:1mm 2.6mm; }
+.lnote { font-size:7.6pt; color:var(--sub); font-weight:500; }
+.coupon { display:inline-block; font-size:7pt; color:var(--sub); border:1px dashed var(--gold); border-radius:1mm; padding:.6mm 1.8mm; }
+.coupon b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:9pt; color:var(--ink); letter-spacing:.06em; margin-left:.8mm; }
+.nnote { display:block; font-family:'Noto Sans JP',sans-serif; font-size:7.4pt; font-weight:700; color:var(--red); letter-spacing:0; margin-top:.3mm; }
+.card .ph { position:relative; }
+.card .shop { position:absolute; left:1.5mm; top:1.5mm; background:rgba(14,11,10,.78); color:#fff; font-family:'Barlow Condensed',sans-serif; font-weight:600; letter-spacing:.08em; font-size:6pt; padding:.4mm 1.4mm; border-radius:.8mm; }
+.card .cnote.warn { color:var(--red); font-weight:700; }
+.card .coupon { font-size:6pt; padding:.3mm 1.2mm; margin-top:.5mm; }
+.card .coupon b { font-size:7.5pt; }
+
+/* ---- overwork self-check ---- */
+body { word-break:auto-phrase; line-break:strict; }
+:root { --ok:#2F7D4F; --warn:#C99A3A; }
+.ic { width:100%; height:100%; display:block; }
+.hero { height:70mm; }
+.hero img { width:50%; object-position:50% 18%; }
+.hero::after { background:linear-gradient(90deg,var(--black) 48%,rgba(14,11,10,.7) 60%,rgba(14,11,10,0) 82%); }
+.hero .txt { top:9mm; bottom:8mm; width:125mm; }
+.hero h1 { margin-top:4mm; font-size:24pt; line-height:1.3; }
+.hero .entitle { margin-top:3mm; font-size:11pt; }
+
+.howto { margin-top:5mm; display:flex; flex-direction:column; gap:1mm; }
+.howto p { font-weight:900; font-size:10.5pt; }
+.howto .sub { font-size:7.6pt; color:var(--sub); }
+
+.cats { margin-top:4.5mm; display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.cat { border:1.2px solid var(--line); border-radius:3mm; padding:4mm 4.5mm 3.5mm; }
+.cat-h { display:flex; align-items:center; gap:2.2mm; border-bottom:1.5px solid var(--ink); padding-bottom:2.2mm; }
+.cic { width:9mm; height:9mm; color:var(--red); flex:none; }
+.cat-h .cn { font-weight:900; font-size:13pt; color:var(--red); }
+.cat-h h3 { font-weight:900; font-size:10.8pt; line-height:1.3; }
+.items { list-style:none; margin-top:2mm; }
+.items li { display:grid; grid-template-columns:6.2mm 1fr; gap:2.6mm; align-items:start; padding:2mm 0; border-bottom:1px dashed var(--line); }
+.items li:last-child { border-bottom:0; }
+.cb { width:6.2mm; height:6.2mm; border:1.6px solid var(--ink); border-radius:1.2mm; background:#fff; margin-top:.2mm; }
+.items p { font-size:9.2pt; font-weight:500; line-height:1.6; }
+.alarm { display:inline-flex; align-items:center; gap:.8mm; margin-left:1.5mm; vertical-align:1px; background:var(--red); color:#fff; font-size:6.6pt; font-weight:700; padding:.3mm 1.6mm .3mm 1.2mm; border-radius:1mm; white-space:nowrap; }
+.alarm .ic { width:3mm; height:3mm; }
+
+.tally { margin-top:5mm; background:var(--black); color:#fff; border-radius:3mm; padding:4.5mm 6mm; display:grid; grid-template-columns:auto 16mm auto auto 1fr; grid-template-rows:auto auto; align-items:center; column-gap:3mm; row-gap:2mm; }
+.tl { font-weight:900; font-size:11pt; }
+.tbox { height:11mm; border-radius:1.5mm; background:#fff; }
+.tu { font-weight:900; font-size:11pt; }
+.tarrow { color:var(--gold); font-weight:900; font-size:14pt; }
+.tscale { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5mm; }
+.tscale span { border-radius:1.5mm; padding:1.6mm 2mm; font-size:7.4pt; font-weight:700; display:flex; flex-direction:column; line-height:1.3; }
+.tscale b { font-size:10pt; font-weight:900; }
+.tscale .g { background:var(--ok); } .tscale .y { background:var(--warn); color:var(--ink); } .tscale .r { background:var(--red); }
+.tnext { grid-column:1 / -1; text-align:right; font-size:7.6pt; color:#BDB5B1; }
+
+/* page 2 */
+.sec-head { margin-top:4mm; }
+.sec-head .num { font-size:16pt; }
+.gauge { margin-top:7mm; }
+.gl { font-weight:900; font-size:9pt; color:var(--sub); }
+.gbar { margin-top:1.5mm; display:grid; grid-template-columns:repeat(12,1fr); gap:1mm; }
+.gs { height:11mm; display:flex; align-items:center; justify-content:center; font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:14pt; color:#fff; border-radius:1mm; }
+.gs.g { background:var(--ok); } .gs.y { background:var(--warn); color:var(--ink); } .gs.r { background:var(--red); }
+.glab { margin-top:1.2mm; display:grid; grid-template-columns:2fr 2fr 8fr; gap:1mm; font-size:7.6pt; font-weight:700; }
+.glab .g { color:var(--ok); } .glab .y { color:#9A7322; } .glab .r { color:var(--red); }
+
+.levels { margin-top:7mm; display:flex; flex-direction:column; gap:5mm; }
+.lv { border-radius:3mm; overflow:hidden; border:1.6px solid; }
+.lv-h { display:flex; align-items:center; gap:3mm; padding:4.2mm 6mm; color:#fff; }
+.lv-h .ck { width:8mm; height:8mm; flex:none; }
+.lv-h .cnt { font-weight:900; font-size:20pt; }
+.lv-h .lbl { font-weight:900; font-size:16pt; }
+.lv-h .en { margin-left:auto; font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.2em; font-size:11pt; opacity:.8; }
+.lv-b { padding:5mm 7mm 5.5mm; }
+.lead { font-size:11.6pt; font-weight:700; line-height:1.7; }
+.acts { list-style:none; margin-top:4mm; display:flex; flex-direction:column; gap:3mm; }
+.acts li { position:relative; padding-left:6mm; font-size:10.8pt; line-height:1.65; }
+.acts li::before { content:""; position:absolute; left:.6mm; top:2.9mm; width:2.6mm; height:2.6mm; border-radius:50%; }
+.acts .ck { display:inline-block; width:4.2mm; height:4.2mm; vertical-align:-.8mm; color:var(--ok); margin:0 .3mm; }
+.lnote { display:flex; align-items:center; gap:1.8mm; font-size:10pt; font-weight:900; color:var(--red); margin-bottom:2.2mm; }
+.lnote .ic { width:4.5mm; height:4.5mm; flex:none; }
+.lv.g { border-color:var(--ok); } .lv.g .lv-h { background:var(--ok); } .lv.g .lv-b { background:#EEF6F0; }
+.lv.y { border-color:var(--warn); } .lv.y .lv-h { background:var(--warn); color:var(--ink); } .lv.y .lv-b { background:#FBF5E8; }
+.lv.y .acts li::before { background:var(--warn); }
+.lv.r { border-color:var(--red); } .lv.r .lv-h { background:var(--red); } .lv.r .lv-b { background:#FBEDEC; }
+.lv.r .acts li::before { background:var(--red); }
+.disc { margin-top:auto; margin-bottom:20mm; font-size:7.6pt; color:var(--sub); }
+</style></head><body>
+
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SELF CHECK ／ OVERWORK SIGNS</span></div>
+  <div class="hero">
+    <img src="cover-felipe.jpg" alt="">
+    <div class="txt">
+      <div class="eyebrow">UNIÃO｜Felipe流 コンディション管理</div>
+      <h1>オーバーワークサイン・<br>セルフチェック</h1>
+      <div class="entitle">OVERWORK SELF-CHECK</div>
+      <div class="who">IFBB PRO<b>FELIPE FUKAI</b></div>
+    </div>
+  </div>
+  <div class="howto">
+    <p>※過去1週間で当てはまる項目の「□」を「✅」に変えてください（複数可）</p>
+    <span class="sub">PDFのチェック欄はタップ／クリックでチェックできます。印刷して使うこともできます。</span>
+  </div>
+  <div class="cats"><div class="cat">
+          <div class="cat-h"><span class="cic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M44 44A20 20 0 0 1 26 10a22 22 0 1 0 28 28 20 20 0 0 1-10 6z"/><path d="M44 12h8l-8 8h8"/></svg></span><span class="cn">①</span><h3>睡眠・自律神経のサイン</h3></div>
+          <ul class="items"><li><span class="cb" data-id="q01"></span><p>寝つきが悪い / 夜中に何度も目が覚める（中途覚醒）</p></li><li><span class="cb" data-id="q02"></span><p>朝起きた瞬間から体が重く、疲れが抜けていない</p></li><li><span class="cb" data-id="q03"></span><p>朝の安静時心拍数が普段より高い（＋5〜10bpm以上）/ 寝汗をかく<span class="alarm"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8l26 46H6z"/><path d="M32 26v12M32 46h.1"/></svg>この項目だけで警報</span></p></li></ul></div><div class="cat">
+          <div class="cat-h"><span class="cic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M26 6v10c0 6-14 8-14 24 0 12 10 18 20 18s22-6 22-18c0-10-8-14-14-12-6 2-6 8-10 8"/><path d="M22 40c3 4 9 6 14 4"/></svg></span><span class="cn">②</span><h3>胃腸・内臓・食欲のサイン</h3></div>
+          <ul class="items"><li><span class="cb" data-id="q04"></span><p>下痢・軟便が続く、または急に便秘になった</p></li><li><span class="cb" data-id="q05"></span><p>食後の強い胃もたれ・腹部膨満感がある</p></li><li><span class="cb" data-id="q06"></span><p>食欲が落ちている、または異常に甘いもの・ジャンクを欲する</p></li></ul></div><div class="cat">
+          <div class="cat-h"><span class="cic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26v12M12 20v24M18 22v20M46 22v20M52 20v24M58 26v12M18 32h28"/></svg></span><span class="cn">③</span><h3>パフォーマンス・筋肉・関節のサイン</h3></div>
+          <ul class="items"><li><span class="cb" data-id="q07"></span><p>ウォームアップの時点でバーやダンベルが異常に重く感じる</p></li><li><span class="cb" data-id="q08"></span><p>パンプ感が得られない / 筋肉に張りがなくなっている</p></li><li><span class="cb" data-id="q09"></span><p>関節や腱に違和感・痛みがある<span class="alarm"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8l26 46H6z"/><path d="M32 26v12M32 46h.1"/></svg>この項目だけで警報</span></p></li></ul></div><div class="cat">
+          <div class="cat-h"><span class="cic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6l22 8v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="M32 22v16M24 30h16"/></svg></span><span class="cn">④</span><h3>メンタル・免疫のサイン</h3></div>
+          <ul class="items"><li><span class="cb" data-id="q10"></span><p>トレーニングが「義務感」になり、セット中の集中力が続かない</p></li><li><span class="cb" data-id="q11"></span><p>日中の強い眠気・理由のないイライラ・口内炎や風邪症状がある</p></li></ul></div></div>
+  <div class="tally">
+    <div class="tl">チェック数</div>
+    <div class="tbox" data-id="count"></div><div class="tu">個</div>
+    <div class="tarrow">→</div>
+    <div class="tscale"><span class="g">0〜1個<b>良好</b></span><span class="y">2〜3個<b>要注意</b></span><span class="r">4個以上<b>警報</b></span></div>
+    <div class="tnext">判定と対処法は次のページへ</div>
+  </div>
+  <div class="footer"><span><b>UNIÃO</b>｜Felipeのオーバーワークサイン・セルフチェック</span><span>1 / 2</span></div>
+</section>
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">SELF CHECK ／ OVERWORK SIGNS</span></div>
+  <div class="sec-head"><span class="num">▼</span><h3>チェック数ごとの判定と対処法</h3><span class="en">RESULT &amp; ACTION</span></div>
+  <div class="gauge"><div class="gl">チェック数</div><div class="gbar"><span class="gs g">0</span><span class="gs g">1</span><span class="gs y">2</span><span class="gs y">3</span><span class="gs r">4</span><span class="gs r">5</span><span class="gs r">6</span><span class="gs r">7</span><span class="gs r">8</span><span class="gs r">9</span><span class="gs r">10</span><span class="gs r">11</span></div>
+    <div class="glab"><span class="g">良好</span><span class="y">要注意</span><span class="r">オーバーワーク警報</span></div></div>
+  <div class="levels"><div class="lv g">
+          <div class="lv-h"><span class="ck"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M21 33l7 7 15-16"/></svg></span><span class="cnt">0〜1個</span>
+            <span class="lbl">良好</span><span class="en">GOOD</span></div>
+          <div class="lv-b"><p class="lead">回復が追いついています。現在のトレーニング・食事プランをそのまま継続してください。</p>
+            </div></div><div class="lv y">
+          <div class="lv-h"><span class="ck"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M21 33l7 7 15-16"/></svg></span><span class="cnt">2〜3個</span>
+            <span class="lbl">疲労蓄積・要注意</span><span class="en">CAUTION</span></div>
+          <div class="lv-b"><p class="lead">中枢神経や胃腸に疲労が溜まり始めています。</p>
+            <ul class="acts"><li>トレーニングのセット数を2〜3割減らす（限界手前で止める）</li><li>睡眠時間を普段より30〜60分多く確保する</li><li>胃腸系に<span class="ck"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M21 33l7 7 15-16"/></svg></span>がついた場合は、脂質やタンパク質を一時的に控え、消化の良い食事で内臓を休ませる</li></ul></div></div><div class="lv r">
+          <div class="lv-h"><span class="ck"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M21 33l7 7 15-16"/></svg></span><span class="cnt">4個以上</span>
+            <span class="lbl">オーバーワーク警報</span><span class="en">ALERT</span></div>
+          <div class="lv-b"><div class="lnote"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8l26 46H6z"/><path d="M32 26v12M32 46h.1"/></svg><span>（※または「関節の痛み」「朝の心拍数上昇」に該当する場合も同様）</span></div><p class="lead">交感神経の過剰興奮・回復限界のサインです。このまま追い込むと怪我や停滞につながります。</p>
+            <ul class="acts"><li>1〜2日間の完全休養を取る、または1週間のディロード（重量を60〜70%に落としセット数を半減）を入れる</li><li>睡眠・水分・ミネラル補給と消化に優しい食事を最優先し、神経系と内臓をリフレッシュさせる</li></ul></div></div></div>
+  <div class="disc">※ 強い痛みや体調不良が続く場合は、自己判断せず医療機関に相談してください。</div>
+  <div class="footer"><span><b>UNIÃO</b>｜Felipeのオーバーワークサイン・セルフチェック</span><span>2 / 2</span></div>
+</section>
+</body></html>
