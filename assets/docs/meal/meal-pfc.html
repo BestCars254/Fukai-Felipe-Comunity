@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>Felipeの1日の食事内容 / PFCバランス｜UNIÃO</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>@page { size: A4; margin: 0; }
+:root { --black:#0E0B0A; --red:#9C302E; --gold:#D4A94F; --ink:#1B1716; --sub:#6B6360; --line:#E6E1DE; --soft:#F6F3F1; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { background:#fff; }
+body { font-family:'Noto Sans JP',sans-serif; color:var(--ink); -webkit-print-color-adjust:exact; print-color-adjust:exact; font-feature-settings:"palt"; }
+a { color:inherit; text-decoration:none; }
+.en, .lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; }
+
+.page { width:210mm; height:297mm; padding:14mm 16mm 0; position:relative; overflow:hidden; display:flex; flex-direction:column; break-after:page; }
+.page:last-child { break-after:auto; }
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding-bottom:5mm; }
+.topbar .brand { font-family:'Barlow Condensed',sans-serif; font-weight:800; letter-spacing:.18em; font-size:12pt; }
+.topbar .meta { font-family:'Barlow Condensed',sans-serif; font-weight:500; letter-spacing:.14em; font-size:8pt; color:var(--sub); }
+.footer { position:absolute; left:16mm; right:16mm; bottom:9mm; display:flex; justify-content:space-between; font-size:6.5pt; color:var(--sub); border-top:1px solid var(--line); padding-top:2.5mm; }
+.footer b { color:var(--ink); font-family:'Barlow Condensed',sans-serif; letter-spacing:.12em; }
+
+/* cover */
+.hero { position:relative; height:122mm; border-radius:4mm; overflow:hidden; background:var(--black); color:#fff; flex:none; }
+.hero img { position:absolute; right:0; top:0; height:100%; width:58%; object-fit:cover; object-position:50% 22%; }
+.hero::after { content:""; position:absolute; inset:0;
+  background:linear-gradient(90deg,var(--black) 42%,rgba(14,11,10,.75) 55%,rgba(14,11,10,0) 78%),
+             linear-gradient(0deg,rgba(14,11,10,.85) 0%,rgba(14,11,10,0) 30%); }
+.hero .txt { position:absolute; z-index:2; left:11mm; top:11mm; bottom:10mm; width:110mm; display:flex; flex-direction:column; }
+.hero .eyebrow { color:#E0605C; font-weight:700; font-size:9pt; letter-spacing:.04em; }
+.hero .bonus { margin-top:6mm; display:inline-flex; align-items:center; gap:3mm; }
+.hero .bonus .tag { background:var(--red); font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.14em; font-size:9pt; padding:1.2mm 3mm; border-radius:1mm; }
+.hero .bonus .of { font-family:'Barlow Condensed',sans-serif; letter-spacing:.14em; font-size:9pt; color:#BDB5B1; }
+.hero h1 { margin-top:5mm; font-weight:900; font-size:30pt; line-height:1.2; letter-spacing:.02em; }
+.hero .entitle { margin-top:4mm; font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.24em; font-size:12pt; color:var(--gold); }
+.hero .who { margin-top:auto; font-family:'Barlow Condensed',sans-serif; font-weight:600; letter-spacing:.2em; font-size:9pt; color:#D8D1CD; }
+.hero .who b { display:block; font-size:17pt; letter-spacing:.12em; color:#fff; margin-top:1mm; }
+.intro { margin-top:6mm; font-size:9pt; line-height:1.8; color:#3B3533; }
+
+.sec-rule { width:30mm; height:1.2mm; background:var(--red); margin:7mm 0 3.5mm; }
+.sec-title { font-weight:900; font-size:15pt; }
+.sec-title .red { color:var(--red); }
+.flow { list-style:none; margin-top:5mm; display:grid; grid-template-columns:repeat(4,1fr); gap:3mm; }
+.flow li { border:1.2px solid var(--line); border-radius:2.5mm; padding:3.5mm 4mm; display:flex; flex-direction:column; gap:.8mm; }
+.flow .n { font-family:'Barlow Condensed',sans-serif; font-weight:800; color:var(--red); font-size:15pt; line-height:1; }
+.flow .t { font-weight:900; font-size:10.5pt; }
+.flow .c { font-size:7.5pt; color:var(--sub); }
+.disclaimer { margin-top:auto; margin-bottom:21mm; background:var(--soft); border-left:1.2mm solid var(--red); padding:3.5mm 4.5mm; font-size:8.2pt; line-height:1.7; border-radius:0 2mm 2mm 0; }
+
+/* sections */
+.secs { display:flex; flex-direction:column; gap:6mm; padding-bottom:20mm; }
+.sec-head { display:flex; align-items:baseline; gap:3mm; border-bottom:1.5px solid var(--ink); padding-bottom:2.2mm; }
+.sec-head .num { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:24pt; line-height:.9; color:var(--red); }
+.sec-head .num.tot { font-family:'Noto Sans JP',sans-serif; font-size:18pt; }
+.sec-head h3 { font-weight:900; font-size:15pt; }
+.sec-head .en { font-weight:600; letter-spacing:.2em; font-size:8.5pt; color:var(--sub); }
+.sec-head .lead { margin-left:auto; font-size:8pt; color:var(--sub); }
+
+.tbl { width:100%; border-collapse:collapse; }
+.tbl th { text-align:left; font-size:7pt; font-weight:500; color:var(--sub); padding:2mm 2mm 1.5mm; border-bottom:1px solid var(--line); }
+.tbl td { padding:1.6mm 2mm; border-bottom:1px solid var(--line); font-size:10pt; vertical-align:middle; }
+.tbl tr:nth-child(even) td { background:#FBFAF9; }
+.tbl td.nm { font-weight:700; }
+.tbl td.nm.lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:11.5pt; letter-spacing:.03em; }
+.tbl .amt { text-align:right; width:30mm; white-space:nowrap; }
+.tbl td.amt { font-size:9pt; color:var(--sub); }
+.tbl td.amt b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:14pt; color:var(--ink); margin-right:.5mm; }
+.tbl .lk { width:52mm; text-align:right; }
+.tbl td.lk { white-space:nowrap; }
+.btn { display:inline-flex; align-items:center; gap:1.2mm; background:var(--red); color:#fff; font-weight:700; font-size:7.6pt; padding:1.3mm 3.2mm; border-radius:10mm; margin-left:1.5mm; }
+.btn .arr { font-family:'Barlow Condensed',sans-serif; }
+.pending { font-size:7.5pt; color:#B1A9A5; }
+.secnote { margin-top:2.5mm; font-size:8.2pt; font-weight:700; color:var(--red); }
+
+.totals .cols { display:grid; grid-template-columns:1fr 1fr; gap:6mm; }
+.tbl.small td { padding:.9mm 2mm; font-size:9pt; }
+.tbl.small td.nm.lat { font-size:10.5pt; }
+.tbl.small td.amt b { font-size:12pt; }
+.tbl.small .amt { width:22mm; }
+.totals .secnote { color:var(--sub); font-weight:500; font-size:7.5pt; }
+
+/* product catalog page */
+.catalog { margin-top:4.5mm; display:grid; grid-template-columns:repeat(5,1fr); grid-auto-rows:56mm; gap:3.2mm 3mm; }
+.card { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:2.5mm; overflow:hidden; padding-bottom:2.3mm; }
+.card .ph { height:29mm; flex:none; overflow:hidden; }
+.card .ph img { width:100%; height:100%; object-fit:contain; display:block; }
+.card .cn { padding:1.8mm 2.3mm 0; font-weight:900; font-size:8.6pt; line-height:1.2; }
+.card .cn.lat { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:10.5pt; letter-spacing:.02em; }
+.card .cnote { padding:0 2.5mm; font-size:6.3pt; color:var(--sub); }
+.card .tags { padding:1.2mm 2.5mm 0; display:flex; flex-wrap:wrap; gap:1mm; }
+.card .tag { font-size:6pt; color:var(--sub); background:var(--soft); border-radius:1mm; padding:.4mm 1.2mm; }
+.card .btn.sm { margin:auto 2.3mm 0; align-self:flex-start; font-size:6.8pt; padding:1mm 2.6mm; }
+.lnote { font-size:7.6pt; color:var(--sub); font-weight:500; }
+.coupon { display:inline-block; font-size:7pt; color:var(--sub); border:1px dashed var(--gold); border-radius:1mm; padding:.6mm 1.8mm; }
+.coupon b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:9pt; color:var(--ink); letter-spacing:.06em; margin-left:.8mm; }
+.nnote { display:block; font-family:'Noto Sans JP',sans-serif; font-size:7.4pt; font-weight:700; color:var(--red); letter-spacing:0; margin-top:.3mm; }
+.card .ph { position:relative; }
+.card .shop { position:absolute; left:1.5mm; top:1.5mm; background:rgba(14,11,10,.78); color:#fff; font-family:'Barlow Condensed',sans-serif; font-weight:600; letter-spacing:.08em; font-size:6pt; padding:.4mm 1.4mm; border-radius:.8mm; }
+.card .cnote.warn { color:var(--red); font-weight:700; }
+.card .coupon { font-size:6pt; padding:.3mm 1.2mm; margin-top:.5mm; }
+.card .coupon b { font-size:7.5pt; }
+
+/* ---- bonus 03: meals & PFC ---- */
+:root { --cp:#9C302E; --cf:#C99A3A; --cc:#2B6E9E; }
+.hero h1 .sub { font-size:20pt; color:#E8E1DD; }
+.sec-title .muted { font-size:10pt; color:var(--sub); font-weight:500; }
+
+.tiles { margin-top:4.5mm; display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr; gap:3mm; }
+.tile { border:1.2px solid var(--line); border-radius:2.5mm; padding:3.5mm 4mm; display:flex; flex-direction:column; gap:1mm; border-top:1.4mm solid var(--ink); }
+.tile.p { border-top-color:var(--cp); } .tile.f { border-top-color:var(--cf); } .tile.c { border-top-color:var(--cc); }
+.tile .k { font-size:7.5pt; color:var(--sub); font-weight:700; }
+.tile .v { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:22pt; line-height:1; }
+.tile.kcal .v { font-size:20pt; }
+.tile .v small { font-size:10pt; color:var(--sub); margin-left:.8mm; font-weight:600; }
+
+.ratio { margin-top:5mm; }
+.ratio-h { font-size:7.5pt; color:var(--sub); font-weight:700; margin-bottom:1.5mm; }
+.bar, .cbar { display:flex; gap:2px; }
+.bar .seg { height:7mm; display:flex; align-items:center; padding-left:2mm; color:#fff; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:9pt; letter-spacing:.04em; white-space:nowrap; overflow:hidden; }
+.seg.p { background:var(--cp); } .seg.f { background:var(--cf); } .seg.c { background:var(--cc); }
+.bar .seg:first-child, .cbar .seg:first-child { border-radius:1.2mm 0 0 1.2mm; }
+.bar .seg:last-child, .cbar .seg:last-child { border-radius:0 1.2mm 1.2mm 0; }
+.seg.f span { color:var(--ink); }
+.train { margin-top:5mm; font-size:9pt; font-weight:700; }
+
+.sec-head.mt { margin-top:9mm; }
+.strats { margin-top:4mm; display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.strat { background:var(--soft); border-radius:2.5mm; padding:5mm 5mm; border-top:1.4mm solid var(--cc); }
+.strat.cut { background:var(--black); color:#fff; border-top-color:var(--cp); }
+.strat .sh { display:flex; align-items:baseline; gap:2.5mm; }
+.strat .sh b { font-size:13pt; font-weight:900; }
+.strat .sh .en { font-size:8pt; letter-spacing:.2em; color:var(--sub); font-weight:600; }
+.strat.cut .sh .en { color:#A79E9A; }
+.strat p { margin-top:2.5mm; font-size:9.8pt; line-height:1.8; font-weight:500; }
+
+.chart { margin-top:4mm; }
+.legend { display:flex; gap:5mm; align-items:center; font-size:7.8pt; font-weight:700; margin-bottom:3mm; }
+.legend i { display:inline-block; width:3mm; height:3mm; border-radius:.6mm; margin-right:1.2mm; vertical-align:-.3mm; }
+.legend i.p { background:var(--cp); } .legend i.f { background:var(--cf); } .legend i.c { background:var(--cc); }
+.legend .lnote { margin-left:auto; font-weight:500; color:var(--sub); }
+.crow { display:grid; grid-template-columns:30mm 1fr 20mm; align-items:center; gap:3mm; padding:2.2mm 0; border-bottom:1px solid var(--line); }
+.clab { font-size:8.5pt; }
+.clab b { font-family:'Barlow Condensed',sans-serif; font-size:12pt; margin-right:1mm; }
+.clab small { display:block; color:var(--sub); font-size:7pt; }
+.cbar .seg { height:8mm; display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:8pt; white-space:nowrap; overflow:hidden; min-width:0; }
+.cval { text-align:right; font-size:8pt; color:var(--sub); }
+.cval b { font-family:'Barlow Condensed',sans-serif; font-size:13pt; color:var(--ink); }
+.trainrow { border-bottom:1px solid var(--line); padding:1.4mm 0; }
+.trainrow .ctrack span { display:block; text-align:center; font-size:7.5pt; font-weight:700; color:var(--sub); background:repeating-linear-gradient(135deg,#F1EDEA 0 2mm,#fff 2mm 4mm); border-radius:1mm; padding:1mm 0; }
+
+.meals { margin-top:4mm; display:flex; flex-direction:column; gap:4mm; }
+.meal { display:grid; grid-template-columns:34mm 1fr 34mm; gap:5mm; border:1.2px solid var(--line); border-radius:3mm; padding:5mm; }
+.mtime { display:flex; flex-direction:column; border-right:1px solid var(--line); padding-right:4mm; }
+.mtime .t { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:28pt; line-height:.95; color:var(--red); }
+.mtime .mn { margin-top:2mm; font-family:'Barlow Condensed',sans-serif; font-weight:700; letter-spacing:.18em; font-size:9pt; }
+.mtime .ml { margin-top:1mm; font-weight:900; font-size:11pt; }
+.foods { list-style:none; display:flex; flex-direction:column; justify-content:center; }
+.foods li { display:flex; justify-content:space-between; gap:3mm; padding:1.5mm 0; border-bottom:1px dashed var(--line); font-size:10pt; font-weight:500; }
+.foods li:last-child { border-bottom:none; }
+.foods li b { font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:700; font-size:11pt; }
+.macros { display:grid; grid-template-columns:1fr 1fr; gap:1.5mm; align-content:center; }
+.macros .m { border-radius:1.5mm; padding:1.6mm 2mm; background:var(--soft); display:flex; align-items:baseline; gap:.8mm; }
+.macros .m span { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:8pt; margin-right:.5mm; }
+.macros .m b { font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:13pt; line-height:1; }
+.macros .m small { font-size:7pt; color:var(--sub); }
+.macros .kcal { grid-column:1 / -1; background:var(--black); color:#fff; }
+.macros .kcal b { font-size:17pt; } .macros .kcal small { color:#BDB5B1; }
+.macros .p { box-shadow:inset 1mm 0 0 var(--cp); } .macros .f { box-shadow:inset 1mm 0 0 var(--cf); } .macros .c { box-shadow:inset 1mm 0 0 var(--cc); }
+.macros .c { grid-column:1 / -1; }
+
+.trainband { display:flex; align-items:center; justify-content:center; gap:3mm; font-weight:900; font-size:10pt; letter-spacing:.06em;
+  background:repeating-linear-gradient(135deg,var(--black) 0 3mm,#1E1917 3mm 6mm); color:#fff; border-radius:2mm; padding:3mm; }
+.trainband span { font-family:'Barlow Condensed',sans-serif; color:var(--gold); font-size:12pt; letter-spacing:.1em; }
+
+.points { list-style:none; margin-top:4mm; display:flex; flex-direction:column; gap:3mm; }
+.points li { display:grid; grid-template-columns:12mm 1fr; gap:3mm; background:var(--soft); border-radius:2.5mm; padding:4mm 5mm; }
+.points .pn { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:20pt; color:var(--red); line-height:1; }
+.points p { font-size:9.6pt; line-height:1.8; font-weight:500; }
+
+/* fill pages */
+.page .hero { height:146mm; }
+.hero h1 { font-size:34pt; } .hero h1 .sub { font-size:22pt; }
+.tiles { margin-top:5mm; } .tile { padding:5mm 4.5mm; } .tile .v { font-size:26pt; } .tile.kcal .v { font-size:23pt; }
+.bar .seg { height:9mm; font-size:10pt; }
+.strat { padding:6mm; } .strat p { font-size:10.6pt; line-height:1.85; }
+.sec-head.mt { margin-top:11mm; }
+.crow { padding:3.6mm 0; } .cbar .seg { height:11mm; font-size:9pt; }
+.clab { font-size:9.5pt; } .clab b { font-size:14pt; } .clab small { font-size:7.8pt; }
+.meals.stretch { flex:1; margin-bottom:20mm; } .meals.stretch .meal { flex:1; }
+.points.stretch { flex:1; margin-bottom:20mm; } .points.stretch li { flex:1; align-items:center; }
+.points p { font-size:10.4pt; line-height:1.9; }
+.spacer { flex:1; }
+.crow { padding:5mm 0; } .cbar .seg { height:12mm; font-size:9.5pt; }
+.strats { margin-top:5mm; }
+</style></head><body>
+
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">MEMBER BONUS 03 ／ 2026.12</span></div>
+  <div class="hero">
+    <img src="cover-felipe.jpg" alt="">
+    <div class="txt">
+      <div class="eyebrow">UNIÃO 5大特典</div>
+      <div class="bonus"><span class="tag">BONUS 03</span><span class="of">OF 05</span></div>
+      <h1>Felipeの<br>1日の食事内容<br><span class="sub">PFCバランス</span></h1>
+      <div class="entitle">MEALS &amp; MACROS</div>
+      <div class="who">IFBB PRO<b>FELIPE FUKAI</b></div>
+    </div>
+  </div>
+  <div class="sec-rule"></div>
+  <h2 class="sec-title">1日トータル <span class="muted">（オフシーズン例）</span></h2>
+  <div class="tiles"><div class="tile kcal"><span class="k">総カロリー</span><span class="v">約 3,185<small>kcal</small></span></div><div class="tile p"><span class="k">P｜タンパク質</span><span class="v">163.4<small>g</small></span></div><div class="tile f"><span class="k">F｜脂質</span><span class="v">57.1<small>g</small></span></div><div class="tile c"><span class="k">C｜炭水化物</span><span class="v">507.4<small>g</small></span></div></div>
+  <div class="ratio"><div class="ratio-h">カロリー比（概算）</div><div class="bar"><div class="seg p" style="width:20.44%"><span>P 20%</span></div><div class="seg f" style="width:16.07%"><span>F 16%</span></div><div class="seg c" style="width:63.48%"><span>C 63%</span></div></div></div>
+  <p class="train">※トレーニング時間：13:00〜15:00頃</p>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 03　Felipeの1日の食事内容 / PFCバランス</span><span>1 / 4</span></div>
+</section>
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">MEALS &amp; MACROS ／ STRATEGY</span></div>
+  <div class="sec-head"><span class="num">01</span><h3>オフシーズン vs 減量期のタンパク質戦略</h3></div>
+  <div class="strats"><div class="strat "><div class="sh"><b>オフシーズン</b><span class="en">OFF SEASON</span></div><p>胃腸が弱いため、総カロリー・糖質量が多い時期は消化負担を抑える目的であえて低タンパク（約163g）に設定。</p></div><div class="strat cut"><div class="sh"><b>減量期</b><span class="en">CUT</span></div><p>摂取カロリーが下がるタイミングでは、筋分解を防ぐためにオフシーズンの約2倍（体重 × 約2.7g）までタンパク質量を引き上げる。</p></div></div>
+  <div class="sec-head mt"><span class="num">02</span><h3>食事ごとのPFC</h3><span class="en">PER MEAL</span></div>
+  <div class="chart"><div class="legend"><span><i class="p"></i>P タンパク質</span><span><i class="f"></i>F 脂質</span><span><i class="c"></i>C 炭水化物</span><span class="lnote">バーの長さ＝1食のカロリー</span></div><div class="crow"><div class="clab"><b>8:00</b> Meal 1<small>朝食</small></div>
+        <div class="ctrack"><div class="cbar" style="width:93.47%"><div class="seg p" style="width:22.30%"><span>P 39.1g</span></div><div class="seg f" style="width:33.37%"><span>F 26.0g</span></div><div class="seg c" style="width:44.32%"><span>C 77.7g</span></div></div></div>
+        <div class="cval"><b>701</b> kcal</div></div><div class="crow"><div class="clab"><b>11:00</b> Meal 2<small>トレ2時間前</small></div>
+        <div class="ctrack"><div class="cbar" style="width:100.00%"><div class="seg p" style="width:13.60%"><span>P 25.5g</span></div><div class="seg f" style="width:16.80%"><span>F 14.0g</span></div><div class="seg c" style="width:69.60%"><span>C 130.5g</span></div></div></div>
+        <div class="cval"><b>750</b> kcal</div></div><div class="crow trainrow"><div class="clab"></div><div class="ctrack"><span>13:00〜15:00 トレーニング</span></div><div class="cval"></div></div><div class="crow"><div class="clab"><b>15:00</b> Meal 3<small>トレ直後</small></div>
+        <div class="ctrack"><div class="cbar" style="width:60.67%"><div class="seg p" style="width:32.59%"><span>P 37.1g</span></div><div class="seg f" style="width:4.94%"><span>F 2.5g</span></div><div class="seg c" style="width:62.46%"><span>C 71.1g</span></div></div></div>
+        <div class="cval"><b>455</b> kcal</div></div><div class="crow"><div class="clab"><b>17:30</b> Meal 4<small>トレ後2食目</small></div>
+        <div class="ctrack"><div class="cbar" style="width:92.00%"><div class="seg p" style="width:15.94%"><span>P 27.5g</span></div><div class="seg f" style="width:3.52%"><span>F 2.7g</span></div><div class="seg c" style="width:80.54%"><span>C 139.0g</span></div></div></div>
+        <div class="cval"><b>690</b> kcal</div></div><div class="crow"><div class="clab"><b>20:30</b> Meal 5<small>最終食</small></div>
+        <div class="ctrack"><div class="cbar" style="width:78.53%"><div class="seg p" style="width:22.79%"><span>P 34.2g</span></div><div class="seg f" style="width:17.84%"><span>F 11.9g</span></div><div class="seg c" style="width:59.37%"><span>C 89.1g</span></div></div></div>
+        <div class="cval"><b>589</b> kcal</div></div></div>
+  <div class="spacer"></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 03　Felipeの1日の食事内容 / PFCバランス</span><span>2 / 4</span></div>
+</section>
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">MEALS &amp; MACROS ／ MEAL 1–3</span></div>
+  <div class="sec-head"><span class="num">03</span><h3>1日の食事内容</h3><span class="en">DAILY MEALS</span><span class="lead">オフシーズン例</span></div>
+  <div class="meals stretch">
+    <article class="meal">
+      <div class="mtime"><span class="t">8:00</span><span class="mn">MEAL 1</span><span class="ml">朝食</span></div>
+      <ul class="foods"><li><span>オートミール</span><b>70g</b></li><li><span>全卵</span><b>3個</b></li><li><span>納豆</span><b>1パック</b></li><li><span>バナナ</span><b>100g</b></li></ul>
+      <div class="macros">
+        <div class="m kcal"><b>701</b><small>kcal</small></div>
+        <div class="m p"><span>P</span><b>39.1</b><small>g</small></div>
+        <div class="m f"><span>F</span><b>26.0</b><small>g</small></div>
+        <div class="m c"><span>C</span><b>77.7</b><small>g</small></div>
+      </div>
+    </article>
+    <article class="meal">
+      <div class="mtime"><span class="t">11:00</span><span class="mn">MEAL 2</span><span class="ml">トレ2時間前</span></div>
+      <ul class="foods"><li><span>白米</span><b>300g</b></li><li><span>赤身牛肉</span><b>75g</b></li><li><span>オリーブオイル</span><b>10ml</b></li><li><span>レタス</span><b>50g</b></li><li><span>トマト</span><b>50g</b></li><li><span>ビーツ</span><b>50g</b></li><li><span>パイナップル</span><b>75g</b></li></ul>
+      <div class="macros">
+        <div class="m kcal"><b>750</b><small>kcal</small></div>
+        <div class="m p"><span>P</span><b>25.5</b><small>g</small></div>
+        <div class="m f"><span>F</span><b>14.0</b><small>g</small></div>
+        <div class="m c"><span>C</span><b>130.5</b><small>g</small></div>
+      </div>
+    </article><div class="trainband"><span>13:00〜15:00</span>トレーニング</div>
+    <article class="meal">
+      <div class="mtime"><span class="t">15:00</span><span class="mn">MEAL 3</span><span class="ml">トレ直後</span></div>
+      <ul class="foods"><li><span>無糖コーンフレーク</span><b>70g</b></li><li><span>ブルーベリー</span><b>75g</b></li><li><span>ホエイプロテイン</span><b>40g</b></li></ul>
+      <div class="macros">
+        <div class="m kcal"><b>455</b><small>kcal</small></div>
+        <div class="m p"><span>P</span><b>37.1</b><small>g</small></div>
+        <div class="m f"><span>F</span><b>2.5</b><small>g</small></div>
+        <div class="m c"><span>C</span><b>71.1</b><small>g</small></div>
+      </div>
+    </article></div>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 03　Felipeの1日の食事内容 / PFCバランス</span><span>3 / 4</span></div>
+</section>
+<section class="page">
+  <div class="topbar"><span class="brand">UNIÃO</span><span class="meta">MEALS &amp; MACROS ／ MEAL 4–5</span></div>
+  <div class="meals">
+    <article class="meal">
+      <div class="mtime"><span class="t">17:30</span><span class="mn">MEAL 4</span><span class="ml">トレ後2食目</span></div>
+      <ul class="foods"><li><span>白米</span><b>300g</b></li><li><span>鶏胸肉</span><b>75g</b></li><li><span>かぼちゃ</span><b>100g</b></li><li><span>パパイヤ</span><b>75g</b></li></ul>
+      <div class="macros">
+        <div class="m kcal"><b>690</b><small>kcal</small></div>
+        <div class="m p"><span>P</span><b>27.5</b><small>g</small></div>
+        <div class="m f"><span>F</span><b>2.7</b><small>g</small></div>
+        <div class="m c"><span>C</span><b>139.0</b><small>g</small></div>
+      </div>
+    </article>
+    <article class="meal">
+      <div class="mtime"><span class="t">20:30</span><span class="mn">MEAL 5</span><span class="ml">最終食</span></div>
+      <ul class="foods"><li><span>パスタ（乾麺時）</span><b>100g</b></li><li><span>サーモン</span><b>75g</b></li><li><span>ほうれん草</span><b>50g</b></li><li><span>きのこ類</span><b>50g</b></li><li><span>無脂肪ヨーグルト</span><b>100g</b></li><li><span>冷凍いちご</span><b>75g</b></li></ul>
+      <div class="macros">
+        <div class="m kcal"><b>589</b><small>kcal</small></div>
+        <div class="m p"><span>P</span><b>34.2</b><small>g</small></div>
+        <div class="m f"><span>F</span><b>11.9</b><small>g</small></div>
+        <div class="m c"><span>C</span><b>89.1</b><small>g</small></div>
+      </div>
+    </article></div>
+  <div class="sec-head mt"><span class="num">04</span><h3>食事設計のポイント</h3><span class="en">KEY POINTS</span></div>
+  <ol class="points stretch"><li><span class="pn">01</span><p>1日の中で「フルーツ5種（バナナ・パイナップル・ブルーベリー・パパイヤ・いちご）」と「野菜・きのこ類6種（レタス・トマト・ビーツ・かぼちゃ・ほうれん草・きのこ類）」を取り入れ、様々な種類の食物繊維・消化酵素・ビタミンミネラルを摂取することで腸内環境と消化吸収効率を高めている。</p></li><li><span class="pn">02</span><p>胃腸への負担を最小限にするため、オフシーズンは「低タンパク・ハイカーボ・ローファット（炭水化物500g超・脂質約57g）」で構成し、1食あたりの動物性タンパク質も75g前後に分散。</p></li><li><span class="pn">03</span><p>11:00のトレ前食でビーツ（血流・NOサポート）と白米300gを摂取し、15:00のトレ直後〜17:30は脂質を2g台まで削って超高速で栄養を筋肉へ送り込む設計。</p></li></ol>
+  <div class="footer"><span><b>UNIÃO</b>｜特典 03　Felipeの1日の食事内容 / PFCバランス</span><span>4 / 4</span></div>
+</section>
+</body></html>
