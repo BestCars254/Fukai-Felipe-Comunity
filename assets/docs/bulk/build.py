@@ -36,6 +36,10 @@ ICONS = {
     "check": '<circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/>',
     "cross": '<circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/>',
     "flame": '<path d="M32 58c-12 0-20-8-20-20 0-12 12-18 10-32 10 6 14 14 14 20 4-2 6-6 6-10 6 6 10 14 10 22 0 12-8 20-20 20z"/>',
+    "stairs": '<path d="M6 56h12V44h12V32h12V20h16"/><path d="M50 8l8 4-8 4M50 8v12"/>',
+    "fuel": '<rect x="10" y="10" width="28" height="46" rx="4"/><path d="M10 28h28M16 18h16"/><path d="M38 24l10 8v16a4 4 0 0 0 8 0V26l-6-6"/>',
+    "factory": '<path d="M6 56V30l14 8v-8l14 8v-8l14 8V14h10v42z"/><path d="M14 48h6M28 48h6M42 48h6"/>',
+    "coin": '<ellipse cx="32" cy="18" rx="20" ry="8"/><path d="M12 18v12c0 4 9 8 20 8s20-4 20-8V18M12 30v12c0 4 9 8 20 8s20-4 20-8V30"/>',
     "cycle": '<path d="M50 24A20 20 0 0 0 14 22M14 40a20 20 0 0 0 36 2"/><path d="M14 10v12h12M50 54V42H38"/>',
 }
 
@@ -114,8 +118,66 @@ P = [
         ],
     },
 ]
+# ---------- 「たとえば」: examples based on Felipe's approach (drafts, not his quotes) ----------
+EX = [
+    {
+        "icon": "stairs",
+        "analogy": "増量は**「階段」**。一段ずつ上がれば最後まで登り切れるけど、一気に飛ぼうとすると**足を踏み外す**。",
+        "note": "例：減量末期が 1日2,000kcal の場合",
+        "ng": {"chips": ["2,000kcal", "→", "大会翌日から 4,000kcal"],
+               "text": "弱った胃腸がさばききれず、吸収されないまま脂肪ばかりが増えていく。"},
+        "ok": {"chips": ["2,000", "→", "2,400", "→", "2,700", "→", "3,000…"],
+               "text": "まず＋20%。体重が1週間安定したら＋300kcal、を繰り返していく。"},
+    },
+    {
+        "icon": "camera",
+        "analogy": "体重計が教えてくれるのは**「量」**だけ。写真は**「中身」**を教えてくれる。同じ＋2kgでも、筋肉か脂肪かで意味はまったく違う。",
+        "note": "例：4週間の増量ペース",
+        "ng": {"chips": ["週 ＋1kg", "×", "4週", "＝", "＋4kg"],
+               "text": "数字の伸びに満足。でも写真を並べると、お腹まわりがぼやけてきている。"},
+        "ok": {"chips": ["週 ＋300g", "×", "4週", "＝", "約＋1.2kg"],
+               "text": "カーボが増えて張り感は増したけれど、皮膚の薄さは同じ。"},
+    },
+    {
+        "icon": "flow",
+        "analogy": "心肺機能は、筋肉へ栄養を届ける**「道路」**。道が細くなれば、どれだけ食べても**荷物（栄養）は筋肉まで届かない**。",
+        "note": "例：オフシーズンの1週間",
+        "ng": {"chips": ["有酸素 0分", "→", "体重だけ増加"],
+               "text": "身体が重くなり、可動域も狭くなる。セットの後半で動けず、トレーニングの質が落ちる。"},
+        "ok": {"chips": ["20分", "×", "週4回"],
+               "text": "体重が増えても動ける身体のまま。フォームと可動域をキープして質の高いトレーニングを続ける。"},
+    },
+    {
+        "icon": "coin",
+        "analogy": "疲労は**「借金」**。返さずに追い込み続けると、利息（ケガ・パフォーマンス低下）がどんどんふくらむ。ディロードは**計画的な「返済」**。",
+        "note": "例：使用重量が伸びている時期",
+        "ng": {"chips": ["追い込み", "→", "追い込み", "→", "追い込み", "→", "ケガ・停滞"],
+               "text": "眠りが浅い、集中できない、パンプしない…そのサインを無視して突き進む。"},
+        "ok": {"chips": ["トレーニング", "→", "ディロード", "→", "次の成長サイクル"],
+               "text": "サインが出たら、ケガをする前に重量やセット数を落とす回復週を入れる。"},
+    },
+    {
+        "icon": "factory",
+        "analogy": "胃腸は**「工場」**。処理能力を超えて原料を運び込んでも、製品（筋肉）は増えず、**さばけない在庫（不調・脂肪）**が積み上がるだけ。",
+        "note": "例：1日のタンパク質が200gの場合",
+        "ng": {"chips": ["2食", "×", "100g"],
+               "text": "1回で詰め込んで胃もたれ・膨満感。消化しきれず、栄養が筋肉に届かない。"},
+        "ok": {"chips": ["5食", "×", "40g"],
+               "text": "均等に分散して、野菜・フルーツも多品目で。「しっかり消化・吸収できる量」を積み上げる。"},
+    },
+    {
+        "icon": "fuel",
+        "analogy": "ジャンクフードで増やすのは、高性能なエンジンに**粗悪な燃料**を入れるようなもの。走りはするけど、**調子は確実に落ちていく**。",
+        "note": "例：同じくらいのカロリーを摂るなら",
+        "ng": {"chips": ["ハンバーガー", "＋", "ポテト", "＋", "甘いジュース"],
+               "text": "脂質と精製糖質が過剰。炎症やインスリン感受性の悪化で、脂肪ばかりがつきやすい。"},
+        "ok": {"chips": ["白米", "＋", "良質なタンパク源", "＋", "野菜・フルーツ"],
+               "text": "消化しやすく栄養価が高い。栄養がしっかり筋肉へ運ばれる。"},
+    },
+]
+
 CIRCLED = "①②③④⑤⑥"
-TOTAL_SLIDES = 2 + 2 * len(P) + 1
+TOTAL_SLIDES = 2 + 3 * len(P) + 1
 
 
 def chrome(n, dark):
@@ -148,7 +210,7 @@ def s_cover():
 def s_index(n):
     cards = "".join(
         f'<div class="icard"><div class="iic">{icon(p["icon"])}</div><div class="inum">落とし穴{CIRCLED[i]}</div>'
-        f'<p>{e(p["title"])}</p><span class="ipg">P.{3 + 2 * i:02d}</span></div>'
+        f'<p>{e(p["title"])}</p><span class="ipg">P.{3 + 3 * i:02d}</span></div>'
         for i, p in enumerate(P))
     return f'''
 <section class="slide light">
@@ -249,6 +311,35 @@ def s_fix(i, n):
 </section>'''
 
 
+def rich(t):
+    out = e(t).split("**")
+    return "".join(f"<em>{x}</em>" if k % 2 else x for k, x in enumerate(out))
+
+
+def chips(items):
+    return '<div class="chips">' + "".join(
+        f'<span class="ar">{e(c)}</span>' if c in ("→", "×", "＝", "＋") else f'<span class="chip">{e(c)}</span>'
+        for c in items) + '</div>'
+
+
+def s_example(i, n):
+    x = EX[i]
+    return f'''
+<section class="slide light example">
+  {chrome(n, False)}
+  <div class="shead"><span class="kicker">落とし穴{CIRCLED[i]}　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic">{icon(x["icon"])}</div><p>{rich(x["analogy"])}</p></div>
+    <div class="cases">
+      <div class="exn">{e(x["note"])}</div>
+      <div class="case cng"><div class="case-h">{icon("cross", "sm")}よくある失敗</div>{chips(x["ng"]["chips"])}<p>{e(x["ng"]["text"])}</p></div>
+      <div class="case cok"><div class="case-h">{icon("check", "sm")}Felipe流だと</div>{chips(x["ok"]["chips"])}<p>{e(x["ok"]["text"])}</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
+</section>'''
+
+
 def s_close(n):
     return f'''
 <section class="slide dark closing">
@@ -267,8 +358,8 @@ def s_close(n):
 slides = [s_cover(), s_index(2)]
 n = 3
 for i in range(len(P)):
-    slides += [s_problem(i, n), s_fix(i, n + 1)]
-    n += 2
+    slides += [s_problem(i, n), s_fix(i, n + 1), s_example(i, n + 2)]
+    n += 3
 slides.append(s_close(n))
 
 css = (HERE / "slides.css").read_text()

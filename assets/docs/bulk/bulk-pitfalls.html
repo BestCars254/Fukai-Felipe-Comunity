@@ -180,6 +180,30 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
 .cf { background:#fff; border-radius:16px; padding:18px 8px 14px; display:flex; flex-direction:column; align-items:center; gap:8px; }
 .cf .ic { width:72px; height:72px; color:var(--ink); }
 .cf span { font-weight:700; font-size:19px; text-align:center; }
+
+/* example slides (たとえば) */
+.ex { margin-top:46px; display:grid; grid-template-columns:660px 1fr; gap:44px; height:calc(100% - 190px); }
+.an { background:var(--black); color:#fff; border-radius:28px; padding:110px 54px 52px; display:flex; flex-direction:column; justify-content:center; position:relative; overflow:hidden; }
+.an::after { content:"“"; position:absolute; right:30px; top:-30px; font-family:Georgia,serif; font-size:260px; color:rgba(212,169,79,.12); line-height:1; }
+.anl { position:absolute; left:54px; top:52px; font-weight:900; font-size:28px; color:var(--gold); letter-spacing:.08em; }
+.anic { width:160px; height:160px; color:var(--gold); margin:0 0 34px; }
+.an p { font-size:40px; font-weight:700; line-height:1.65; }
+.an em { font-style:normal; color:var(--red2); }
+.cases { display:flex; flex-direction:column; gap:22px; }
+.exn { font-weight:900; font-size:26px; color:var(--sub); }
+.case { flex:1; border-radius:24px; padding:30px 36px; border:3px solid; display:flex; flex-direction:column; justify-content:center; }
+.case.cng { border-color:var(--red); background:#FBEDEC; }
+.case.cok { border-color:var(--ok); background:#EEF6F0; }
+.case-h { font-weight:900; font-size:30px; display:flex; align-items:center; }
+.case.cng .case-h { color:var(--red); } .case.cok .case-h { color:var(--ok); }
+.chips { margin-top:20px; display:flex; align-items:center; flex-wrap:wrap; gap:10px 12px; }
+.chip { background:#fff; border-radius:14px; padding:10px 20px; font-family:'Barlow Condensed','Noto Sans JP',sans-serif; font-weight:800; font-size:32px; line-height:1.3; box-shadow:0 2px 0 rgba(0,0,0,.06); }
+.case.cng .chip { color:var(--red); } .case.cok .chip { color:var(--ok); }
+.case.cng .chip:last-child { background:var(--red); color:#fff; }
+.case.cok .chip:last-child { background:var(--ok); color:#fff; }
+.chips .ar { font-size:30px; font-weight:900; color:var(--sub); }
+.case p { margin-top:18px; font-size:28px; font-weight:700; line-height:1.6; }
+.exfoot { position:absolute; left:110px; bottom:40px; font-size:18px; color:var(--sub); }
 </style></head><body>
 
 <section class="slide dark cover">
@@ -195,12 +219,12 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   </div>
 </section>
 <section class="slide light">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">02 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">02 / 21</div>
   <div class="shead"><span class="kicker">INDEX</span><h2>増量期の落とし穴　6つ</h2></div>
-  <div class="igrid"><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="38" r="18"/><circle cx="32" cy="38" r="10"/><path d="M8 12v14a4 4 0 0 0 8 0V12M12 12v40M52 12c-5 3-6 10-6 16h6v24"/><path d="M24 14l2-6M32 12V5M40 14l-2-6"/></svg></div><div class="inum">落とし穴①</div><p>減量明け（大会後）に一気に食べる・カロリーを急上昇させる</p><span class="ipg">P.03</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="48" height="46" rx="10"/><path d="M20 26a12 12 0 0 1 24 0z"/><path d="M32 26l5-7"/><path d="M20 44h24"/></svg></div><div class="inum">落とし穴②</div><p>増量ペースが速すぎる・見た目を確認せず体重だけで判断する</p><span class="ipg">P.05</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26v12M12 20v24M18 22v20M46 22v20M52 20v24M58 26v12M18 32h28"/><path d="M28 8c2 4 6 4 8 0M30 12l2 4 2-4" /></svg></div><div class="inum">落とし穴③</div><p>急激な体重増加や有酸素カットで「トレーニングの質」を落とす</p><span class="ipg">P.07</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="20" width="46" height="24" rx="5"/><path d="M52 28h5v8h-5"/><rect x="11" y="25" width="8" height="14" rx="2" class="fill"/><path d="M30 6l-4 10h8l-4 10"/></svg></div><div class="inum">落とし穴④</div><p>疲労管理・ディロード（休養）を軽視して追い込み続ける</p><span class="ipg">P.09</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M26 6v10c0 6-14 8-14 24 0 12 10 18 20 18s22-6 22-18c0-10-8-14-14-12-6 2-6 8-10 8"/><path d="M22 40c3 4 9 6 14 4"/></svg></div><div class="inum">落とし穴⑤</div><p>消化吸収（胃腸のコンディション）を無視して無理に詰め込む</p><span class="ipg">P.11</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30c0-12 10-20 22-20s22 8 22 20z"/><path d="M8 36h48M10 42c4 3 8-3 12 0s8-3 12 0 8-3 12 0 8-3 10 0"/><path d="M10 48h44v2a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"/><path d="M22 20h.1M32 17h.1M42 20h.1"/></svg></div><div class="inum">落とし穴⑥</div><p>「カロリーさえ足りればOK」とジャンクフードに頼りすぎる</p><span class="ipg">P.13</span></div></div>
+  <div class="igrid"><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="38" r="18"/><circle cx="32" cy="38" r="10"/><path d="M8 12v14a4 4 0 0 0 8 0V12M12 12v40M52 12c-5 3-6 10-6 16h6v24"/><path d="M24 14l2-6M32 12V5M40 14l-2-6"/></svg></div><div class="inum">落とし穴①</div><p>減量明け（大会後）に一気に食べる・カロリーを急上昇させる</p><span class="ipg">P.03</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="48" height="46" rx="10"/><path d="M20 26a12 12 0 0 1 24 0z"/><path d="M32 26l5-7"/><path d="M20 44h24"/></svg></div><div class="inum">落とし穴②</div><p>増量ペースが速すぎる・見た目を確認せず体重だけで判断する</p><span class="ipg">P.06</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26v12M12 20v24M18 22v20M46 22v20M52 20v24M58 26v12M18 32h28"/><path d="M28 8c2 4 6 4 8 0M30 12l2 4 2-4" /></svg></div><div class="inum">落とし穴③</div><p>急激な体重増加や有酸素カットで「トレーニングの質」を落とす</p><span class="ipg">P.09</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="20" width="46" height="24" rx="5"/><path d="M52 28h5v8h-5"/><rect x="11" y="25" width="8" height="14" rx="2" class="fill"/><path d="M30 6l-4 10h8l-4 10"/></svg></div><div class="inum">落とし穴④</div><p>疲労管理・ディロード（休養）を軽視して追い込み続ける</p><span class="ipg">P.12</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M26 6v10c0 6-14 8-14 24 0 12 10 18 20 18s22-6 22-18c0-10-8-14-14-12-6 2-6 8-10 8"/><path d="M22 40c3 4 9 6 14 4"/></svg></div><div class="inum">落とし穴⑤</div><p>消化吸収（胃腸のコンディション）を無視して無理に詰め込む</p><span class="ipg">P.15</span></div><div class="icard"><div class="iic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30c0-12 10-20 22-20s22 8 22 20z"/><path d="M8 36h48M10 42c4 3 8-3 12 0s8-3 12 0 8-3 12 0 8-3 10 0"/><path d="M10 48h44v2a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"/><path d="M22 20h.1M32 17h.1M42 20h.1"/></svg></div><div class="inum">落とし穴⑥</div><p>「カロリーさえ足りればOK」とジャンクフードに頼りすぎる</p><span class="ipg">P.18</span></div></div>
 </section>
 <section class="slide dark problem">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">03 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">03 / 21</div>
   <div class="pl">
     <div class="pnum"><span>落とし穴</span><b>①</b></div>
     <h2>減量明け（大会後）に一気に食べる・カロリーを急上昇させる</h2>
@@ -209,13 +233,26 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   <div class="pr"><div class="bigic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="38" r="18"/><circle cx="32" cy="38" r="10"/><path d="M8 12v14a4 4 0 0 0 8 0V12M12 12v40M52 12c-5 3-6 10-6 16h6v24"/><path d="M24 14l2-6M32 12V5M40 14l-2-6"/></svg></div><div class="bign">01</div></div>
 </section>
 <section class="slide light fix">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">04 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">04 / 21</div>
   <div class="shead"><span class="kicker">落とし穴①　対策</span><h2>Felipe流の対策・移行ステップ</h2></div>
   <div class="fix0"><div class="stairs"><div class="stair"><div class="blk" style="height:22%"><span class="bn">1</span><span class="bt">体脂肪率を戻す</span></div></div><div class="stair"><div class="blk" style="height:36%"><span class="bn">2</span><span class="bt">P 最小限 → C 追加</span></div></div><div class="stair"><div class="blk" style="height:52%"><span class="bn">3</span><span class="bt">＋20%</span></div></div><div class="stair"><div class="blk" style="height:68%"><span class="bn">4</span><span class="bt">＋300kcal</span></div></div><div class="stair"><div class="blk" style="height:84%"><span class="bn">5</span><span class="bt">＋300kcal を繰り返す</span></div></div>
           <div class="axis"><span>減量末期</span><span class="arr">→</span><span>オフシーズン</span></div></div><ol class="steps five"><li><span class="sn">1</span><p>まずは自分が元気に過ごせる健康的な体脂肪率（目安：8〜12%、または15%程度）まで戻す。</p></li><li><span class="sn">2</span><p>減量末期は甲状腺機能が落ちているケースが多いため、タンパク源は最小限（体重 × 1.6g程度）に抑え、その分を炭水化物（カーボ）の追加に充てて代謝の回復を促す。</p></li><li><span class="sn">3</span><p>減量末期のカロリーから「＋20%程度」上げて、体重が1週間安定するまで継続する（有酸素運動をしていた場合はいきなりカットせず、減らして継続）。</p></li><li><span class="sn">4</span><p>体重が安定してから「やや減り気味」になったタイミングでカロリーを「＋300kcal」追加する。</p></li><li><span class="sn">5</span><p>その後も「安定してやや減りそうなタイミング」で＋300kcalアップを繰り返し、有酸素運動も5〜10分ずつ減らしながら徐々にオフシーズンへ持っていく。</p></li></ol></div>
 </section>
+<section class="slide light example">
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">05 / 21</div>
+  <div class="shead"><span class="kicker">落とし穴①　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 56h12V44h12V32h12V20h16"/><path d="M50 8l8 4-8 4M50 8v12"/></svg></div><p>増量は<em>「階段」</em>。一段ずつ上がれば最後まで登り切れるけど、一気に飛ぼうとすると<em>足を踏み外す</em>。</p></div>
+    <div class="cases">
+      <div class="exn">例：減量末期が 1日2,000kcal の場合</div>
+      <div class="case cng"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>よくある失敗</div><div class="chips"><span class="chip">2,000kcal</span><span class="ar">→</span><span class="chip">大会翌日から 4,000kcal</span></div><p>弱った胃腸がさばききれず、吸収されないまま脂肪ばかりが増えていく。</p></div>
+      <div class="case cok"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>Felipe流だと</div><div class="chips"><span class="chip">2,000</span><span class="ar">→</span><span class="chip">2,400</span><span class="ar">→</span><span class="chip">2,700</span><span class="ar">→</span><span class="chip">3,000…</span></div><p>まず＋20%。体重が1週間安定したら＋300kcal、を繰り返していく。</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
+</section>
 <section class="slide dark problem">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">05 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">06 / 21</div>
   <div class="pl">
     <div class="pnum"><span>落とし穴</span><b>②</b></div>
     <h2>増量ペースが速すぎる・見た目を確認せず体重だけで判断する</h2>
@@ -224,7 +261,7 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   <div class="pr"><div class="bigic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="48" height="46" rx="10"/><path d="M20 26a12 12 0 0 1 24 0z"/><path d="M32 26l5-7"/><path d="M20 44h24"/></svg></div><div class="bign">02</div></div>
 </section>
 <section class="slide light fix">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">06 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">07 / 21</div>
   <div class="shead"><span class="kicker">落とし穴②　対策</span><h2>Felipe流の対策・管理基準</h2></div>
   <div class="fix2">
           <div class="col"><ol class="steps "><li><span class="sn">1</span><p>カロリーアップは、実際にオフシーズンに入ってから「体重が完全に停滞したタイミング」で行う。</p></li><li><span class="sn">2</span><p>体重の増加ペースは「週単位で300g程度」が理想（多くても500gまで）。4週間比較で多少脂肪がつくのは仕方ないが、急激な増加は避ける。</p></li></ol><div class="pace">
@@ -238,8 +275,21 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
               <div class="ph out"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="52" height="36" rx="6"/><path d="M22 18l4-8h12l4 8"/><circle cx="32" cy="36" r="10"/></svg><div class="ph-t"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>アウト</div><p>「週ごとの比較で体脂肪が増えたと分かる」状態</p></div>
             </div></div></div>
 </section>
+<section class="slide light example">
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">08 / 21</div>
+  <div class="shead"><span class="kicker">落とし穴②　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="52" height="36" rx="6"/><path d="M22 18l4-8h12l4 8"/><circle cx="32" cy="36" r="10"/></svg></div><p>体重計が教えてくれるのは<em>「量」</em>だけ。写真は<em>「中身」</em>を教えてくれる。同じ＋2kgでも、筋肉か脂肪かで意味はまったく違う。</p></div>
+    <div class="cases">
+      <div class="exn">例：4週間の増量ペース</div>
+      <div class="case cng"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>よくある失敗</div><div class="chips"><span class="chip">週 ＋1kg</span><span class="ar">×</span><span class="chip">4週</span><span class="ar">＝</span><span class="chip">＋4kg</span></div><p>数字の伸びに満足。でも写真を並べると、お腹まわりがぼやけてきている。</p></div>
+      <div class="case cok"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>Felipe流だと</div><div class="chips"><span class="chip">週 ＋300g</span><span class="ar">×</span><span class="chip">4週</span><span class="ar">＝</span><span class="chip">約＋1.2kg</span></div><p>カーボが増えて張り感は増したけれど、皮膚の薄さは同じ。</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
+</section>
 <section class="slide dark problem">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">07 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">09 / 21</div>
   <div class="pl">
     <div class="pnum"><span>落とし穴</span><b>③</b></div>
     <h2>急激な体重増加や有酸素カットで「トレーニングの質」を落とす</h2>
@@ -248,7 +298,7 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   <div class="pr"><div class="bigic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26v12M12 20v24M18 22v20M46 22v20M52 20v24M58 26v12M18 32h28"/><path d="M28 8c2 4 6 4 8 0M30 12l2 4 2-4" /></svg></div><div class="bign">03</div></div>
 </section>
 <section class="slide light fix">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">08 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">10 / 21</div>
   <div class="shead"><span class="kicker">落とし穴③　対策</span><h2>Felipe流の対策・基準</h2></div>
   <div class="fixn"><div class="col"><ol class="steps "><li><span class="sn">1</span><p>「体重が完全に停滞してから」カロリーを足し、その時々の体型に身体を慣らしながらフォームと可動域を維持する。</p></li><li><span class="sn">2</span><p>オフシーズンでも有酸素運動を完全にやめない。ランナーのような持久力は不要だが、心肺機能・ミトコンドリア・酸素と栄養の運搬・インスリン感受性を良い状態に保つため、最低でも「20分 × 週4回」は継続する。</p></li></ol></div><div class="col vis"><div class="cardio">
           <div class="cbig"><b>20</b><small>分</small><i>×</i><span>週</span><b>4</b><small>回</small></div>
@@ -256,8 +306,21 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
           <div class="week"><span class="d on">月</span><span class="d ">火</span><span class="d on">水</span><span class="d ">木</span><span class="d on">金</span><span class="d ">土</span><span class="d on">日</span></div>
           <div class="benes"><div class="bene"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 54S8 40 8 24a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 16-24 30-24 30z"/><path d="M14 32h10l4-8 6 16 4-8h12"/></svg><span>心肺機能</span></div><div class="bene"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="32" rx="24" ry="16"/><path d="M14 32c4-8 8 8 12 0s8 8 12 0 8 8 12 0"/></svg><span>ミトコンドリア</span></div><div class="bene"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22c10-8 20 8 30 0s14-6 22 0M6 42c10-8 20 8 30 0s14-6 22 0"/><circle cx="20" cy="22" r="3" class="fill"/><circle cx="40" cy="42" r="3" class="fill"/></svg><span>酸素と栄養の運搬</span></div><div class="bene"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="32" r="10"/><path d="M30 32h26M48 32v8M56 32v6"/></svg><span>インスリン感受性</span></div></div></div></div></div>
 </section>
+<section class="slide light example">
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">11 / 21</div>
+  <div class="shead"><span class="kicker">落とし穴③　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22c10-8 20 8 30 0s14-6 22 0M6 42c10-8 20 8 30 0s14-6 22 0"/><circle cx="20" cy="22" r="3" class="fill"/><circle cx="40" cy="42" r="3" class="fill"/></svg></div><p>心肺機能は、筋肉へ栄養を届ける<em>「道路」</em>。道が細くなれば、どれだけ食べても<em>荷物（栄養）は筋肉まで届かない</em>。</p></div>
+    <div class="cases">
+      <div class="exn">例：オフシーズンの1週間</div>
+      <div class="case cng"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>よくある失敗</div><div class="chips"><span class="chip">有酸素 0分</span><span class="ar">→</span><span class="chip">体重だけ増加</span></div><p>身体が重くなり、可動域も狭くなる。セットの後半で動けず、トレーニングの質が落ちる。</p></div>
+      <div class="case cok"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>Felipe流だと</div><div class="chips"><span class="chip">20分</span><span class="ar">×</span><span class="chip">週4回</span></div><p>体重が増えても動ける身体のまま。フォームと可動域をキープして質の高いトレーニングを続ける。</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
+</section>
 <section class="slide dark problem">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">09 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">12 / 21</div>
   <div class="pl">
     <div class="pnum"><span>落とし穴</span><b>④</b></div>
     <h2>疲労管理・ディロード（休養）を軽視して追い込み続ける</h2>
@@ -266,7 +329,7 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   <div class="pr"><div class="bigic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="20" width="46" height="24" rx="5"/><path d="M52 28h5v8h-5"/><rect x="11" y="25" width="8" height="14" rx="2" class="fill"/><path d="M30 6l-4 10h8l-4 10"/></svg></div><div class="bign">04</div></div>
 </section>
 <section class="slide light fix">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">10 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">13 / 21</div>
   <div class="shead"><span class="kicker">落とし穴④　対策</span><h2>Felipe流の対策・基準</h2></div>
   <div class="fixn"><div class="col"><ol class="steps "><li><span class="sn">1</span><p>睡眠の質やトレーニングの集中力・パンプ感が落ちてきたら、疲労蓄積のサインとして受け止める。</p></li><li><span class="sn">2</span><p>怪我をする前に計画的なディロード（重量やセット数を落とす回復週）を取り入れ、神経系と関節をリフレッシュさせてから次の成長サイクルに入る。</p></li></ol></div><div class="col vis"><div class="fatigue">
           <div class="sigs"><div class="sig"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M44 44A20 20 0 0 1 26 10a22 22 0 1 0 28 28 20 20 0 0 1-10 6z"/><path d="M44 12h8l-8 8h8"/></svg><span>睡眠の質</span><em>↓</em></div><div class="sig"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="4" class="fill"/></svg><span>集中力</span><em>↓</em></div><div class="sig"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 46c0-14 6-24 14-28 4-2 6 2 4 6l-4 6c8-4 22-2 26 8 4 10-4 16-14 16H18c-4 0-6-4-6-8z"/><path d="M30 40c4-2 10-2 14 2"/></svg><span>パンプ感</span><em>↓</em></div></div>
@@ -275,8 +338,21 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
             <div class="c2"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 24A20 20 0 0 0 14 22M14 40a20 20 0 0 0 36 2"/><path d="M14 10v12h12M50 54V42H38"/></svg>ディロード<small>重量やセット数を落とす回復週</small></div><span>→</span>
             <div class="c3"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 58c-12 0-20-8-20-20 0-12 12-18 10-32 10 6 14 14 14 20 4-2 6-6 6-10 6 6 10 14 10 22 0 12-8 20-20 20z"/></svg>次の成長サイクル</div></div></div></div></div>
 </section>
+<section class="slide light example">
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">14 / 21</div>
+  <div class="shead"><span class="kicker">落とし穴④　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="18" rx="20" ry="8"/><path d="M12 18v12c0 4 9 8 20 8s20-4 20-8V18M12 30v12c0 4 9 8 20 8s20-4 20-8V30"/></svg></div><p>疲労は<em>「借金」</em>。返さずに追い込み続けると、利息（ケガ・パフォーマンス低下）がどんどんふくらむ。ディロードは<em>計画的な「返済」</em>。</p></div>
+    <div class="cases">
+      <div class="exn">例：使用重量が伸びている時期</div>
+      <div class="case cng"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>よくある失敗</div><div class="chips"><span class="chip">追い込み</span><span class="ar">→</span><span class="chip">追い込み</span><span class="ar">→</span><span class="chip">追い込み</span><span class="ar">→</span><span class="chip">ケガ・停滞</span></div><p>眠りが浅い、集中できない、パンプしない…そのサインを無視して突き進む。</p></div>
+      <div class="case cok"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>Felipe流だと</div><div class="chips"><span class="chip">トレーニング</span><span class="ar">→</span><span class="chip">ディロード</span><span class="ar">→</span><span class="chip">次の成長サイクル</span></div><p>サインが出たら、ケガをする前に重量やセット数を落とす回復週を入れる。</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
+</section>
 <section class="slide dark problem">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">11 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">15 / 21</div>
   <div class="pl">
     <div class="pnum"><span>落とし穴</span><b>⑤</b></div>
     <h2>消化吸収（胃腸のコンディション）を無視して無理に詰め込む</h2>
@@ -285,14 +361,27 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   <div class="pr"><div class="bigic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M26 6v10c0 6-14 8-14 24 0 12 10 18 20 18s22-6 22-18c0-10-8-14-14-12-6 2-6 8-10 8"/><path d="M22 40c3 4 9 6 14 4"/></svg></div><div class="bign">05</div></div>
 </section>
 <section class="slide light fix">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">12 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">16 / 21</div>
   <div class="shead"><span class="kicker">落とし穴⑤　対策</span><h2>Felipe流の対策・基準</h2></div>
   <div class="fixn"><div class="col"><ol class="steps "><li><span class="sn">1</span><p>総カロリーや炭水化物が多いオフシーズン中は、消化負担を抑えるためにタンパク質を適量にコントロールし、1食あたりの摂取量も均等に分散させる。</p></li><li><span class="sn">2</span><p>多品目の野菜・フルーツから様々な種類の食物繊維や消化酵素を摂取して腸内環境を整え、「しっかり消化・吸収できる量」を基準にカロリーを積み上げる。</p></li></ol></div><div class="col vis"><div class="digest">
           <div class="dh">1食あたりの摂取量も均等に分散</div><div class="plates"><div class="pl5"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/></svg><span>1</span></div><div class="pl5"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/></svg><span>2</span></div><div class="pl5"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/></svg><span>3</span></div><div class="pl5"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/></svg><span>4</span></div><div class="pl5"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/></svg><span>5</span></div></div>
           <div class="dh">多品目の野菜・フルーツ</div><div class="fv"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 52C12 24 28 10 54 10c0 26-14 42-42 42z"/><path d="M12 52l26-26"/></svg><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 18c-8-6-22-4-22 12 0 14 10 26 16 26 3 0 4-2 6-2s3 2 6 2c6 0 16-12 16-26 0-16-14-18-22-12z"/><path d="M32 18c0-6 2-10 8-12"/></svg><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 52C12 24 28 10 54 10c0 26-14 42-42 42z"/><path d="M12 52l26-26"/></svg><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 18c-8-6-22-4-22 12 0 14 10 26 16 26 3 0 4-2 6-2s3 2 6 2c6 0 16-12 16-26 0-16-14-18-22-12z"/><path d="M32 18c0-6 2-10 8-12"/></svg></div></div></div></div>
 </section>
+<section class="slide light example">
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">17 / 21</div>
+  <div class="shead"><span class="kicker">落とし穴⑤　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 56V30l14 8v-8l14 8v-8l14 8V14h10v42z"/><path d="M14 48h6M28 48h6M42 48h6"/></svg></div><p>胃腸は<em>「工場」</em>。処理能力を超えて原料を運び込んでも、製品（筋肉）は増えず、<em>さばけない在庫（不調・脂肪）</em>が積み上がるだけ。</p></div>
+    <div class="cases">
+      <div class="exn">例：1日のタンパク質が200gの場合</div>
+      <div class="case cng"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>よくある失敗</div><div class="chips"><span class="chip">2食</span><span class="ar">×</span><span class="chip">100g</span></div><p>1回で詰め込んで胃もたれ・膨満感。消化しきれず、栄養が筋肉に届かない。</p></div>
+      <div class="case cok"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>Felipe流だと</div><div class="chips"><span class="chip">5食</span><span class="ar">×</span><span class="chip">40g</span></div><p>均等に分散して、野菜・フルーツも多品目で。「しっかり消化・吸収できる量」を積み上げる。</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
+</section>
 <section class="slide dark problem">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">13 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">18 / 21</div>
   <div class="pl">
     <div class="pnum"><span>落とし穴</span><b>⑥</b></div>
     <h2>「カロリーさえ足りればOK」とジャンクフードに頼りすぎる</h2>
@@ -301,11 +390,24 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
   <div class="pr"><div class="bigic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30c0-12 10-20 22-20s22 8 22 20z"/><path d="M8 36h48M10 42c4 3 8-3 12 0s8-3 12 0 8-3 12 0 8-3 10 0"/><path d="M10 48h44v2a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"/><path d="M22 20h.1M32 17h.1M42 20h.1"/></svg></div><div class="bign">06</div></div>
 </section>
 <section class="slide light fix">
-  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">14 / 15</div>
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">19 / 21</div>
   <div class="shead"><span class="kicker">落とし穴⑥　対策</span><h2>Felipe流の対策・基準</h2></div>
   <div class="fixn"><div class="col"><ol class="steps "><li><span class="sn">1</span><p>白米・オートミール・パスタ・良質なタンパク源・野菜・フルーツといった消化しやすく栄養価の高いクリーンな食材を食事のベースにする。</p></li><li><span class="sn">2</span><p>クリーンな食事と適度な有酸素運動を組み合わせることで、増量期でもインスリン感受性を高く保ち、効率よく筋肉を増やしていく。</p></li></ol></div><div class="col vis"><div class="vs">
           <div class="vj"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30c0-12 10-20 22-20s22 8 22 20z"/><path d="M8 36h48M10 42c4 3 8-3 12 0s8-3 12 0 8-3 12 0 8-3 10 0"/><path d="M10 48h44v2a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"/><path d="M22 20h.1M32 17h.1M42 20h.1"/></svg><b>ジャンクフード中心</b><span>脂質と精製糖質が過剰</span><svg class="ic badge" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg></div>
           <div class="vc"><div class="vch"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>クリーンな食材をベースに</div><div class="cgrid"><div class="cf"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30h48a24 24 0 0 1-48 0z"/><path d="M14 30c2-8 10-12 18-12s16 4 18 12"/><path d="M24 24h.1M32 22h.1M40 24h.1M28 27h.1M36 27h.1"/><path d="M42 6l8 16M52 6l2 16"/></svg><span>白米</span></div><div class="cf"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30h44a22 22 0 0 1-44 0z"/><ellipse cx="22" cy="24" rx="5" ry="3"/><ellipse cx="34" cy="22" rx="5" ry="3"/><ellipse cx="44" cy="25" rx="4" ry="2.5"/></svg><span>オートミール</span></div><div class="cf"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 32h44a22 22 0 0 1-44 0z"/><path d="M16 32c4-10 8 4 12-6s8 4 12-4 6 6 10 0"/><path d="M40 4l-4 22M48 6l-6 20"/></svg><span>パスタ</span></div><div class="cf"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32c10-14 28-16 40-4 0 0 4-6 12-8-2 6-2 18 0 24-8-2-12-8-12-8-12 12-30 10-40-4z"/><circle cx="18" cy="30" r="2" class="fill"/></svg><span>良質なタンパク源</span></div><div class="cf"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 52C12 24 28 10 54 10c0 26-14 42-42 42z"/><path d="M12 52l26-26"/></svg><span>野菜</span></div><div class="cf"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 18c-8-6-22-4-22 12 0 14 10 26 16 26 3 0 4-2 6-2s3 2 6 2c6 0 16-12 16-26 0-16-14-18-22-12z"/><path d="M32 18c0-6 2-10 8-12"/></svg><span>フルーツ</span></div></div></div></div></div></div>
+</section>
+<section class="slide light example">
+  <div class="sbar"><span class="brand">UNIÃO</span><span class="meta">BONUS 04 ／ 増量期の落とし穴</span></div><div class="pg">20 / 21</div>
+  <div class="shead"><span class="kicker">落とし穴⑥　たとえば</span><h2>イメージでつかむ</h2></div>
+  <div class="ex">
+    <div class="an"><div class="anl">たとえるなら</div><div class="anic"><svg class="ic " viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="28" height="46" rx="4"/><path d="M10 28h28M16 18h16"/><path d="M38 24l10 8v16a4 4 0 0 0 8 0V26l-6-6"/></svg></div><p>ジャンクフードで増やすのは、高性能なエンジンに<em>粗悪な燃料</em>を入れるようなもの。走りはするけど、<em>調子は確実に落ちていく</em>。</p></div>
+    <div class="cases">
+      <div class="exn">例：同じくらいのカロリーを摂るなら</div>
+      <div class="case cng"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M22 22l20 20M42 22L22 42"/></svg>よくある失敗</div><div class="chips"><span class="chip">ハンバーガー</span><span class="ar">＋</span><span class="chip">ポテト</span><span class="ar">＋</span><span class="chip">甘いジュース</span></div><p>脂質と精製糖質が過剰。炎症やインスリン感受性の悪化で、脂肪ばかりがつきやすい。</p></div>
+      <div class="case cok"><div class="case-h"><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M20 33l8 8 16-18"/></svg>Felipe流だと</div><div class="chips"><span class="chip">白米</span><span class="ar">＋</span><span class="chip">良質なタンパク源</span><span class="ar">＋</span><span class="chip">野菜・フルーツ</span></div><p>消化しやすく栄養価が高い。栄養がしっかり筋肉へ運ばれる。</p></div>
+    </div>
+  </div>
+  <div class="exfoot">※ 例・たとえはFelipeの考え方をもとにしたイメージです</div>
 </section>
 <section class="slide dark closing">
   <img class="bg" src="closing-felipe.jpg" alt="">
@@ -316,6 +418,6 @@ body { word-break:auto-phrase; line-break:strict; font-family:'Noto Sans JP',san
     <p>情熱 × 正しい努力 × 継続</p>
     <div class="who">UNIÃO｜IFBB PRO<b>FELIPE FUKAI</b></div>
   </div>
-  <div class="pg">15 / 15</div>
+  <div class="pg">21 / 21</div>
 </section>
 </body></html>
