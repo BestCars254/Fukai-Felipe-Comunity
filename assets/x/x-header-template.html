@@ -5,14 +5,16 @@
 /* X header 3:1. Text sits clear of the back/search buttons, the Dynamic Island and the avatar. */
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1500px;height:500px;overflow:hidden;background:#0E0B0A}
 body{font-family:"NS",sans-serif;color:#fff;position:relative}
-.ph{position:absolute;inset:0;background:url(stage.jpg) 660px -172px/840px auto no-repeat;filter:saturate(.8) contrast(1.08)}
-.fade{position:absolute;inset:0;background:linear-gradient(90deg,#0E0B0A 0,#0E0B0A 665px,rgba(14,11,10,.72) 790px,rgba(14,11,10,.12) 940px,rgba(14,11,10,0) 1040px),linear-gradient(180deg,rgba(14,11,10,.4) 0,rgba(14,11,10,0) 30%,rgba(14,11,10,0) 72%,rgba(14,11,10,.6) 100%)}
-.t{position:absolute;left:388px;top:148px;white-space:nowrap}
+.bolt{position:absolute;left:0;top:0;width:1100px;height:500px;background:linear-gradient(100deg,rgba(10,60,130,.75) 0,rgba(6,38,92,.7) 55%,rgba(6,38,92,.6) 100%),url(bolt.jpg) 0 0/1500px 500px no-repeat;background-blend-mode:screen;filter:saturate(.85) brightness(.92)}
+.ph{position:absolute;inset:0;background:url(stage.jpg) 660px -172px/840px auto no-repeat;filter:saturate(.8) contrast(1.08);-webkit-mask-image:linear-gradient(90deg,transparent 740px,#000 960px);mask-image:linear-gradient(90deg,transparent 740px,#000 960px)}
+.fade{position:absolute;inset:0;background:radial-gradient(ellipse 420px 240px at 640px 310px,rgba(8,10,20,.62) 0,rgba(8,10,20,.42) 55%,rgba(14,11,10,0) 100%),linear-gradient(180deg,rgba(14,11,10,.12) 0,rgba(14,11,10,0) 60%,rgba(14,11,10,.62) 100%)}
+.t{position:absolute;left:388px;top:146px;white-space:nowrap}
+p{text-shadow:0 2px 14px rgba(0,0,0,.9)}
 .lbl{font-family:"BC";font-size:25px;letter-spacing:.3em;color:#D4A94F;line-height:1}
-.h{font-size:88px;font-weight:900;line-height:1.12;letter-spacing:-.01em;margin-top:10px}
+.h{font-size:93px;font-weight:900;line-height:1.12;letter-spacing:-.01em;margin-top:8px}
 .h em{font-style:normal;display:block;text-shadow:0 0 16px rgba(185,58,56,.95),0 0 36px rgba(185,58,56,.6)}
-.tags{font-size:23px;font-weight:700;color:rgba(255,255,255,.8);letter-spacing:.04em;margin-top:14px}
-.u{font-family:"BC";font-size:27px;letter-spacing:.2em;color:#D4A94F;margin-top:10px}
-</style></head><body><div class="ph"></div><div class="fade"></div>
+.tags{font-size:24px;font-weight:700;color:#fff;letter-spacing:.04em;margin-top:8px}
+.u{font-family:"BC";font-size:28px;letter-spacing:.2em;color:#D4A94F;margin-top:10px}
+</style></head><body><div class="bolt"></div><div class="ph"></div><div class="fade"></div>
 <div class="t"><p class="lbl">IFBB PRO FELIPE FUKAI</p><p class="h">理解して、<em>デカくなる。</em></p><p class="tags">筋肥大 ｜ フォーム ｜ トレーニング理論</p><p class="u">UNIÃO</p></div>
 </body></html>
