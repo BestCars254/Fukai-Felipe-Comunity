@@ -49,3 +49,4 @@
 
 - EARLY のリンク（gg01）は 2026-12-25 に停止。
 - 受付時間：12/25 21:00〜24:00、12/26 10:00〜1/3 24:00（JST）。newyear.html の OPEN と Stripe リンクの active を合わせる。
+- 半年・年間リンクの metadata は plan=founder（Whopの初回権限が370日になるため。standard だと35日で切れる）。プランの区別は offer=half/year を見る。Whop側が offer を読むようになったら standard に戻す。
