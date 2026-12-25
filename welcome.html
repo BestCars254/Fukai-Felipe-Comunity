@@ -40,7 +40,7 @@
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','2606382796526025');fbq('track','PageView');
-(function(){var p=new URLSearchParams(location.search).get('plan')||'';var v={founder:66000,early:6980,standard:7980}[p]||0;fbq('track','Purchase',{value:v,currency:'JPY',content_name:'uniao-'+(p||'unknown')});})();
+(function(){var p=new URLSearchParams(location.search).get('plan')||'';var v={founder:66000,early:6980,standard:7980,month:3990,half:39900,year:79800,student:5500}[p]||0;fbq('track','Purchase',{value:v,currency:'JPY',content_name:'uniao-'+(p||'unknown')});})();
 </script>
 </head>
 <body>
@@ -64,7 +64,7 @@ fbq('init','2606382796526025');fbq('track','PageView');
   </div>
 </main>
 <script>
-(function(){var q=new URLSearchParams(location.search);var p=q.get('plan');var n={founder:'FOUNDER',early:'EARLY',standard:'STANDARD',test:'TEST'}[p];if(n)document.getElementById('plan').textContent=n;var sid=q.get('session_id');var j=document.getElementById('join');if(sid&&/^cs_/.test(sid)){j.href='https://uniao.whop.site/welcome?session_id='+encodeURIComponent(sid);}else{j.style.display='none';document.getElementById('nosid').style.display='block';}})();
+(function(){var q=new URLSearchParams(location.search);var p=q.get('plan');var n={founder:'FOUNDER',early:'EARLY',standard:'STANDARD',month:'月額プラン',half:'半年プラン',year:'年間プラン',student:'学生限定プラン',test:'TEST'}[p];if(n)document.getElementById('plan').textContent=n;var sid=q.get('session_id');var j=document.getElementById('join');if(sid&&/^cs_/.test(sid)){j.href='https://uniao.whop.site/welcome?session_id='+encodeURIComponent(sid);}else{j.style.display='none';document.getElementById('nosid').style.display='block';}})();
 </script>
 </body>
 </html>
