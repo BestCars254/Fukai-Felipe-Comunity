@@ -115,6 +115,12 @@
   to = "/ad.html"
   status = 200
 
+# New Year campaign: early information (unlisted)
+[[redirects]]
+  from = "/newyear"
+  to = "/newyear.html"
+  status = 200
+
 # Terms of service (referenced by Stripe Checkout consent)
 [[redirects]]
   from = "/terms"
