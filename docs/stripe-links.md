@@ -42,7 +42,7 @@
 | プラン | 初回 | 次回から | 上限 | リンク | ID |
 |---|---|---|---|---|---|
 | 月額 | ¥3,990 | ¥7,980/月（最低3回） | なし | https://buy.stripe.com/3cI8wQ9G6bIqg0RdLp4gg07?prefilled_promo_code=NY27MONTH | plink_1UqODMIU7RJGxFssmxPB0r51 |
-| 半年 | ¥39,900 | ¥47,880/6ヶ月 | 5 | https://buy.stripe.com/aFa14o7xY5k2bKB6iX4gg08?prefilled_promo_code=NY27HALF | plink_1UqODQIU7RJGxFssfiLsInfF |
-| 年間 | ¥79,800 | ¥95,760/年 | 5 | https://buy.stripe.com/7sY00k05w3bUdSJcHl4gg09?prefilled_promo_code=NY27YEAR | plink_1UqODbIU7RJGxFssxDhnBtif |
+| 半年 | ¥39,900 | 同額（継続中据え置き） | 5 | https://buy.stripe.com/eVqcN65pQ13M4i90YD4gg0b | plink_1UqOcsIU7RJGxFssh5vRONKj |
+| 年間 | ¥79,800 | 同額（継続中据え置き） | 5 | https://buy.stripe.com/eVq3cwg4ubIqdSJ4aP4gg0c | plink_1UqOcuIU7RJGxFsshPJ7XxDj |
 
 学生限定（¥5,500/月）のリンクは学生証の確認後に個別送付。リポジトリには書かない（plink_1UqODnIU7RJGxFssEeM2SoZQ）。
