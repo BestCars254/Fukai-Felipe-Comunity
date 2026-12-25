@@ -46,3 +46,6 @@
 | 年間 | ¥79,800 | 同額（継続中据え置き） | 5 | https://buy.stripe.com/eVq3cwg4ubIqdSJ4aP4gg0c | plink_1UqOcuIU7RJGxFsshPJ7XxDj |
 
 学生限定（¥5,500/月）のリンクは学生証の確認後に個別送付。リポジトリには書かない（plink_1UqODnIU7RJGxFssEeM2SoZQ）。
+
+- EARLY のリンク（gg01）は 2026-12-25 に停止。
+- 受付時間：12/25 21:00〜24:00、12/26 10:00〜1/3 24:00（JST）。newyear.html の OPEN と Stripe リンクの active を合わせる。
