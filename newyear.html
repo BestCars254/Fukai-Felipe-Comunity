@@ -57,6 +57,9 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '2606382796526025');
 fbq('track', 'PageView');
 fbq('track', 'ViewContent', {content_name: 'uniao-newyear'});
+/* /newyear 専用の計測。イベント名で数える（URL別の集計は管理画面以外で取れないため）。流入元は ?from=story など */
+fbq('trackCustom', 'NY_View');
+(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop)(&|$)/.exec(location.search);fbq('trackCustom','NY_From_'+(m?m[1]:'other'))})();
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2606382796526025&ev=PageView&noscript=1" /></noscript>
 </head><body>
@@ -113,7 +116,13 @@ fbq('track', 'ViewContent', {content_name: 'uniao-newyear'});
     else if(next){paint('before'+next[2]);$('cd').textContent=left(next[0]-n)}
     else{paint('closed');$('cd').textContent=''}
   }
-  [].forEach.call(document.querySelectorAll('.buy'),function(a){a.addEventListener('click',function(){var k=a.getAttribute('data-plan');if(a.href&&window.fbq&&k!=='student')fbq('track','InitiateCheckout',{content_name:'uniao-newyear',content_category:k})})});
+  [].forEach.call(document.querySelectorAll('.buy'),function(a){a.addEventListener('click',function(){var k=a.getAttribute('data-plan');if(a.href&&window.fbq&&k!=='student')fbq('track','InitiateCheckout',{content_name:'uniao-newyear',content_category:k});if(a.href&&window.fbq)fbq('trackCustom','NY_Click_'+k)})});
+  /* どこまで見られたか：プラン一覧、条件の枠。無料レッスンと条件リンクのクリック */
+  function ev(n){if(window.fbq)fbq('trackCustom',n)}
+  if('IntersectionObserver' in window)[['.plans','NY_Reach_plans'],['#terms','NY_Reach_terms']].forEach(function(x){
+    var e=document.querySelector(x[0]);if(!e)return;
+    var o=new IntersectionObserver(function(l){if(l[0].isIntersecting){o.disconnect();ev(x[1])}},{rootMargin:'0px 0px -25% 0px'});o.observe(e)});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href');if(h==='#terms')ev('NY_Click_terms');if(h==='/#lesson')ev('NY_Click_lesson')});
   /* 決済画面が開くまで数秒かかるので、押したことが分かるようにする。戻ってきたら元の表示に戻す */
   [].forEach.call(document.querySelectorAll('.buy'),function(a){a.addEventListener('click',function(e){
     if(!a.href||e.metaKey||e.ctrlKey||e.shiftKey||a.getAttribute('data-plan')==='student')return;
