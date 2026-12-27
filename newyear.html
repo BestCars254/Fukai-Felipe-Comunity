@@ -59,7 +59,7 @@ fbq('track', 'PageView');
 fbq('track', 'ViewContent', {content_name: 'uniao-newyear'});
 /* /newyear 専用の計測。イベント名で数える（URL別の集計は管理画面以外で取れないため）。流入元は ?from=story など */
 fbq('trackCustom', 'NY_View');
-(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop)(&|$)/.exec(location.search);fbq('trackCustom','NY_From_'+(m?m[1]:'other'))})();
+(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop|site)(&|$)/.exec(location.search);fbq('trackCustom','NY_From_'+(m?m[1]:'other'))})();
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2606382796526025&ev=PageView&noscript=1" /></noscript>
 </head><body>
