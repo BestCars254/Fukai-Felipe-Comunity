@@ -121,6 +121,12 @@
   to = "/newyear.html"
   status = 200
 
+# Free lesson first, then the offer (reference: post-purchase offer page flow)
+[[redirects]]
+  from = "/start"
+  to = "/start.html"
+  status = 200
+
 # Terms of service (referenced by Stripe Checkout consent)
 [[redirects]]
   from = "/terms"
