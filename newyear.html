@@ -26,6 +26,7 @@ h1{white-space:nowrap;font-size:clamp(26px,8.5vw,62px);font-weight:900;line-heig
 .nt{font-size:14px;color:var(--ink2);line-height:1.65;margin-top:6px}
 .bon{margin-top:34px;border-top:1px solid var(--line);padding-top:26px}.bon h2{font-size:23px;font-weight:900}.bon ul{list-style:none;margin-top:10px}.bon li{display:grid;grid-template-columns:62px 1fr;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:700}.bon li b{color:var(--gold);font-size:14px}
 .btn{display:block;text-align:center;background:#fff;color:#0E0B0A;text-decoration:none;font-weight:900;font-size:16px;padding:15px;border-radius:6px;margin-top:18px}.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.dg{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:20px;border:1.5px solid rgba(255,255,255,.4);border-radius:6px;padding:12px 16px;text-decoration:none;color:var(--ink2);font-size:14px;line-height:1.6}.dg b{display:block;color:#fff;font-size:17px;font-weight:900}.dg i{font-style:normal;font-size:20px;color:var(--gold)}.dg:hover{border-color:var(--gold)}
 .fine{font-size:12.5px;color:var(--ink3);line-height:1.8;margin-top:18px}.foot{text-align:center;font-size:12.5px;color:var(--ink3);padding:26px 0 40px}.foot a{color:var(--ink2)}
 .plan.main{position:relative;background:linear-gradient(165deg,#3A1512 0,#211210 46%,#1A1513 100%);border:2px solid var(--gold);padding:22px 20px 20px;box-shadow:0 0 0 1px rgba(0,0,0,.5),0 18px 50px rgba(156,48,46,.34)}
 .rec{background:var(--gold);color:#0E0B0A;font-weight:900;font-size:13.5px;padding:3px 11px 4px;white-space:nowrap}
@@ -59,7 +60,7 @@ fbq('track', 'PageView');
 fbq('track', 'ViewContent', {content_name: 'uniao-newyear'});
 /* /newyear 専用の計測。イベント名で数える（URL別の集計は管理画面以外で取れないため）。流入元は ?from=story など */
 fbq('trackCustom', 'NY_View');
-(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop|site|mail|lp)(&|$)/.exec(location.search);fbq('trackCustom','NY_From_'+(m?m[1]:'other'))})();
+(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop|site|mail|lp|check)(&|$)/.exec(location.search);fbq('trackCustom','NY_From_'+(m?m[1]:'other'))})();
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2606382796526025&ev=PageView&noscript=1" /></noscript>
 </head><body>
@@ -68,6 +69,7 @@ fbq('trackCustom', 'NY_View');
 <main class="w"><section class="lead"><h2>2027年も、<br><span>同じトレーニングを</span><span>続けますか？</span></h2>
 <p>目標を変えるだけでは、結果は変わらない。<br><span>変えるべきは、</span><span>そこにたどり着くまでの過程です。</span></p>
 <p class="to">2027年、本気で成長したいあなたへ。</p></section>
+<a class="dg" href="/check?from=newyear"><span>その基礎、本当にできていますか？<b>8問でトレーニング基礎診断</b></span><i aria-hidden="true">→</i></a>
 <ul class="plans"><li class="plan main"><div class="ph wrap"><h2>月額プラン</h2><span class="rec">初めての方におすすめ</span></div>
 <p class="msg">2027年、まずは3ヶ月。<br><span>自分のトレーニングを</span><span>徹底的に見直す。</span></p>
 <div class="big"><p class="half"><b>50<i>%</i></b><small>OFF</small></p><p class="mp"><span>初月</span><s>¥7,980</s><small>税込</small><b>¥3,990</b></p></div>
@@ -122,7 +124,7 @@ fbq('trackCustom', 'NY_View');
   if('IntersectionObserver' in window)[['.plans','NY_Reach_plans'],['#terms','NY_Reach_terms']].forEach(function(x){
     var e=document.querySelector(x[0]);if(!e)return;
     var o=new IntersectionObserver(function(l){if(l[0].isIntersecting){o.disconnect();ev(x[1])}},{rootMargin:'0px 0px -25% 0px'});o.observe(e)});
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href');if(h==='#terms')ev('NY_Click_terms');if(h==='/#lesson')ev('NY_Click_lesson')});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href');if(h==='#terms')ev('NY_Click_terms');if(h==='/#lesson')ev('NY_Click_lesson');if(/^\/check/.test(h))ev('NY_Click_check')});
   /* 決済画面が開くまで数秒かかるので、押したことが分かるようにする。戻ってきたら元の表示に戻す */
   [].forEach.call(document.querySelectorAll('.buy'),function(a){a.addEventListener('click',function(e){
     if(!a.href||e.metaKey||e.ctrlKey||e.shiftKey||a.getAttribute('data-plan')==='student')return;

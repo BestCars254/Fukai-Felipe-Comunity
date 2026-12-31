@@ -40,7 +40,6 @@ h1{font-size:clamp(24px,7.9vw,48px);font-weight:900;line-height:1.42;letter-spac
 .lt .big{font-size:21px;font-weight:900;line-height:1.7}.lt .q{border-left:4px solid var(--red);padding-left:16px;font-weight:700}
 /* free */
 .yt{position:relative;aspect-ratio:16/9;margin:24px -20px 0;background:#000 url(/assets/start/l-sideraise.webp) 50%/cover}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.ck{margin-top:24px;border-top:1px solid var(--ln)}.ck label{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid var(--ln);padding:14px 2px;font-weight:700;line-height:1.6;cursor:pointer}.ck input{appearance:none;flex:none;width:26px;height:26px;margin:1px 0 0;border:2px solid var(--ink);background:#fff;cursor:pointer;display:grid;place-content:center}.ck input:checked{background:var(--red);border-color:var(--red)}.ck input:checked:after{content:"";width:13px;height:7px;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(-45deg) translate(1px,-1px)}
 .rs{margin-top:22px;background:var(--ink);color:#fff;padding:20px;font-weight:700;line-height:1.75;text-align:center}.rs .num{font-size:34px;line-height:1;color:var(--gold);margin:0 3px;vertical-align:-3px}
 /* 3 about */
 .df{font-size:clamp(20px,5.6vw,28px);font-weight:900;line-height:1.65;margin-top:22px}
@@ -103,7 +102,7 @@ fbq('track', 'PageView');
 fbq('track','ViewContent',{content_name:'uniao-start'});
 /* /start 専用の計測。イベント名で数える。流入元は ?from=story など */
 fbq('trackCustom','LP_View');
-(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop|site|mail)(&|$)/.exec(location.search);fbq('trackCustom','LP_From_'+(m?m[1]:'other'))})();
+(function(){var m=/[?&]from=(story|channel|reel|bio|x|line|youtube|whop|site|mail|check)(&|$)/.exec(location.search);fbq('trackCustom','LP_From_'+(m?m[1]:'other'))})();
 </script>
 </head><body>
 <div class="bar" data-ny>年末年始キャンペーン 終了まで<b id="cd"></b></div>
@@ -118,6 +117,7 @@ fbq('trackCustom','LP_View');
 <p class="pt" data-ny><s>通常 月額7,980円</s><b>初月<span class="num">3,990</span>円<small style="font-size:14px">（税込）</small></b></p>
 <p class="pt" data-std hidden><b>月額<span class="num">7,980</span>円<small style="font-size:14px">（税込）</small></b></p>
 <a class="buy cta" href="#price" data-cta="top"><span><span data-ny>初月3,990円で始める</span><span data-std hidden>月額7,980円で始める</span></span><i>｜</i><span>詳細を見る →</span></a>
+<a class="go" id="dg2" href="/check?from=lp" style="justify-content:space-between"><span>その基礎、本当にできていますか？<b>8問でトレーニング基礎診断</b></span><span aria-hidden="true">→</span></a>
 <a class="fre" href="#free">先に無料講座を1本見てみる</a>
 </div></section>
 
@@ -139,10 +139,10 @@ fbq('trackCustom','LP_View');
 <p class="cap">メンバー向けの講座を、そのまま公開しています。登録は不要です。</p><a class="buy cta" href="#price" data-cta="free"><span><span data-ny>初月3,990円で始める</span><span data-std hidden>月額7,980円で始める</span></span><i>｜</i><span>詳細を見る →</span></a></div></section>
 
 <!-- 気づき -->
-<section class="s pp" id="check"><div class="w"><h2>自己流から抜け出す<br><em>8つのセルフチェック</em></h2>
-<p class="ld">自信を持って「はい」と言えるものに、チェックを入れてみてください。</p>
-<div class="ck" id="ck"><label><input type="checkbox">その種目を選んでいる理由を、説明できる</label><label><input type="checkbox">自分の骨格に合うフォームが分かる</label><label><input type="checkbox">重量を上げるタイミングに、基準がある</label><label><input type="checkbox">回数を、種目の特性から決めている</label><label><input type="checkbox">どこまで追い込むか、線引きがある</label><label><input type="checkbox">種目の順番と、1週間のメニューを自分で組める</label><label><input type="checkbox">疲労が溜まったとき、何を減らすか決められる</label><label><input type="checkbox">種目ごとの特性の違いを知っている</label></div>
-<p class="rs" id="rs" aria-live="polite">チェックが付かなかったところに、<br>まだ伸びしろがあります。</p></div></section>
+<section class="s pp" id="check"><div class="w"><h2>その基礎、<br><em>本当にできていますか？</em></h2>
+<p class="ld">「基礎はもうできている」。そう思ったところから、自分のトレーニングを見直さなくなります。知っていることと、できていることは違います。</p>
+<p class="rs">現役IFBB PROの基準で、<br><span class="num">8</span>問・約<span class="num">1</span>分でチェックできます。</p>
+<a class="buy" id="dg" href="/check?from=lp">基礎を診断する</a></div></section>
 
 <!-- 3 UNIÃOとは -->
 <section class="s dk" id="about"><div class="w"><h2>その「なぜ？」を<br>学ぶ場所が、<em>UNIÃO</em>です。</h2>
@@ -266,9 +266,8 @@ fbq('trackCustom','LP_View');
     window.onYouTubeIframeAPIReady=function(){pl=new YT.Player('yt',{events:{onStateChange:function(e){clearInterval(tm);
       if(e.data===1){mv.pause();if(!started){started=true;ev('LP_VideoStart')}tm=setInterval(prog,1000)}if(e.data===0)mark(100)}}})};
     var sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';document.head.appendChild(sc)}
-  /* 8つの判断 */
-  var cb=Z('#ck input'),ct=false;cb.forEach(function(c){c.addEventListener('change',function(){if(!ct){ct=true;ev('LP_Check')}
-    var n=cb.filter(function(x){return x.checked}).length,r=$('rs');r.innerHTML=n===8?'8つすべてに、自信がある。<br>その基準を、プロの基準と比べてみてください。':n?'8つのうち、自信があるのは<span class="num">'+n+'</span>つ。<br>残りの<span class="num">'+(8-n)+'</span>つが、あなたの伸びしろです。':'チェックが付かなかったところに、<br>まだ伸びしろがあります。'})});
+  /* 基礎診断へのリンク */
+  $('dg').addEventListener('click',function(){ev('LP_Click_check')});$('dg2').addEventListener('click',function(){ev('LP_Click_check')});
   if('IntersectionObserver' in window){
     var y=new IntersectionObserver(function(l){if(l[0].isIntersecting){y.disconnect();yt()}},{rootMargin:'900px 0px'});y.observe($('vid'));
     [['letter','LP_Reach_letter'],['about','LP_Reach_about'],['lessons','LP_Reach_lessons'],['voices','LP_Reach_voices'],['grow','LP_Reach_grow'],['price','LP_Reach_offer'],['terms','LP_Reach_terms']].forEach(function(x){var o=new IntersectionObserver(function(l){if(l[0].isIntersecting){o.disconnect();ev(x[1])}},{rootMargin:'0px 0px -25% 0px'});o.observe($(x[0]))});

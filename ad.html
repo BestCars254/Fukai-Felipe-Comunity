@@ -229,6 +229,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto S
 .nyb b { color: #FFE2A0; font-size: 16px; }
 .nyb span { display: inline-block; }
 .nyb u { text-underline-offset: 3px; margin-left: .5em; }
+.dg{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:20px auto 0;max-width:560px;border:1.5px solid rgba(212,169,79,.7);border-radius:6px;padding:12px 16px;text-align:left;text-decoration:none;color:inherit;font-size:14px;line-height:1.6}.dg b{display:block;font-size:17px;font-weight:900}.dg i{font-style:normal;font-size:20px;color:#D4A94F}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -265,6 +266,8 @@ b.addEventListener('click',function(){if(window.fbq)fbq('trackCustom','Banner_ne
   <!-- 01 hero: headline first -->
   <section class="hero top">
     <h1>成長の差は、<br />トレーニングの<br /><mark>判断</mark>にある。</h1>
+    <a class="dg" id="dg" href="/check?from=site"><span>その基礎、本当にできていますか？<b>8問でトレーニング基礎診断</b></span><i aria-hidden="true">→</i></a>
+    <script>document.getElementById('dg').addEventListener('click',function(){if(window.fbq)fbq('trackCustom','Banner_check')})</script>
   </section>
 </div>
 
