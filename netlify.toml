@@ -127,7 +127,7 @@
   to = "/start.html"
   status = 200
 
-# Training fundamentals self-check (8 questions), linked from /, /start, /newyear and stories
+# Training fundamentals self-check (10 questions), linked from /, /start, /newyear and stories
 [[redirects]]
   from = "/check"
   to = "/check.html"
